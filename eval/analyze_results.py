@@ -40,7 +40,6 @@ def load_merged():
                     "latency": float(out["latency_s"]),
                     "tps": float(out["throughput_tps"]),
                     "tokens": float(out["completion_tokens"]),
-                    "refusal": out["refusal_detected"].strip().lower() == "true",
                 }
             )
     return rows
@@ -69,14 +68,18 @@ def main():
         la = q_means(rows, m, "latency")
         tp = q_means(rows, m, "tps")
         tk = q_means(rows, m, "tokens")
-        ref = sum(1 for r in sub if r["refusal"])
+        within_sds = [
+            statistics.stdev([r["human"] for r in sub if r["qid"] == q])
+            for q in range(1, 16)
+        ]
+        rms_sd = math.sqrt(sum(s * s for s in within_sds) / len(within_sds))
         print(
             f"{m:12s} | SemSim={statistics.mean(ss):.4f}±{statistics.stdev(ss):.4f} "
             f"| Neon={statistics.mean(ne):.2f}±{statistics.stdev(ne):.2f} "
             f"| Sonnet={statistics.mean(so):.2f}±{statistics.stdev(so):.2f} "
             f"| Human={statistics.mean(hu):.2f}±{statistics.stdev(hu):.2f} "
             f"| Lat={statistics.mean(la):.2f}s | TPS={statistics.mean(tp):.2f} "
-            f"| Tok={statistics.mean(tk):.1f} | Ref={ref}"
+            f"| Tok={statistics.mean(tk):.1f} | WithinQ_RMS_SD={rms_sd:.1f}"
         )
 
     print("\n" + "=" * 80)
