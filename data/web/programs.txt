@@ -1,0 +1,25 @@
+# Program Studi Pradita University
+
+## DAFTAR LENGKAP PROGRAM STUDI (JURUSAN)
+Pradita University menawarkan berbagai program studi pada jenjang Sarjana (S1), Diploma (D3), dan Magister (S2):
+
+### Jenjang Sarjana (S1):
+1. Arsitektur (Architecture)
+2. Perencanaan Wilayah dan Kota / Perencanaan Kota (Urban Planning)
+3. Teknik Sipil (Civil Engineering)
+4. Desain Interior (Interior Design)
+5. Desain Komunikasi Visual (DKV / Visual Communication Design)
+6. Akuntansi (Accounting)
+7. Manajemen / Manajemen Bisnis (Business Management)
+8. Teknik Informatika / Informatika (Informatics / Information Technology)
+9. Sistem Informasi Bisnis / Sistem Informasi (Business Information System)
+10. Perhotelan & Pariwisata / Hospitality & Tourism
+11. Food & Beverage
+
+### Jenjang Diploma (D3):
+1. Seni Kuliner (Culinary Arts)
+
+### Jenjang Magister (S2):
+1. Teknologi Informasi (Information Technology)
+
+Total program studi di Pradita University mencakup program S1 (Sarjana), D3 (Diploma), dan S2 (Magister).

@@ -1,0 +1,24 @@
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+
+# Local environment & secrets
+.env
+
+# Local vector database (rebuilt via ingest.py)
+chroma_db/
+chroma_db_backup*/
+
+# Restricted institutional timetable PDFs & extracted schedule text
+data/jadwal/*.pdf
+data/jadwal_ocr/
+
+# IDE & OS artifacts
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

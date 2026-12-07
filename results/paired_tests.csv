@@ -1,0 +1,22 @@
+﻿metric,comparison,mean_diff,t_stat_df14,t_p_value,wilcoxon_stat,wilcoxon_p_value,cohens_dz
+Semantic similarity,gemma2 - qwen3,-0.0078,-1.3764,0.1903,33.0,0.1354,-0.355
+Semantic similarity,gemma2 - llama3.2,0.0142,1.449,0.1694,36.0,0.1876,0.374
+Semantic similarity,qwen3 - llama3.2,0.0219,3.1581,0.006979,18.0,0.01508,0.815
+Gemini 4 Neon,gemma2 - qwen3,-3.58,-1.0486,0.3121,39.5,0.6749,-0.271
+Gemini 4 Neon,gemma2 - llama3.2,25.7,4.0425,0.001211,7.0,0.00116,1.044
+Gemini 4 Neon,qwen3 - llama3.2,29.28,5.5214,7.529e-05,1.0,0.0001221,1.426
+Claude Sonnet 5.5,gemma2 - qwen3,-3.37,-1.1123,0.2847,59.0,0.9547,-0.287
+Claude Sonnet 5.5,gemma2 - llama3.2,29.28,4.6779,0.0003557,4.0,0.0004272,1.208
+Claude Sonnet 5.5,qwen3 - llama3.2,32.65,6.1201,2.65e-05,1.0,0.0001221,1.58
+Human review,gemma2 - qwen3,-4.2,-1.1407,0.2731,42.5,0.53,-0.295
+Human review,gemma2 - llama3.2,29.57,4.2392,0.0008253,7.0,0.00116,1.095
+Human review,qwen3 - llama3.2,33.77,5.8723,4.058e-05,0.0,6.104e-05,1.516
+Latency (s),gemma2 - qwen3,1.19,0.9103,0.3781,40.0,0.2769,0.235
+Latency (s),gemma2 - llama3.2,-0.97,-0.4034,0.6928,57.0,0.8904,-0.104
+Latency (s),qwen3 - llama3.2,-2.15,-1.0171,0.3264,50.0,0.5995,-0.263
+Throughput (tok/s),gemma2 - qwen3,-5.12,-30.4823,3.348e-14,0.0,6.104e-05,-7.87
+Throughput (tok/s),gemma2 - llama3.2,-7.65,-42.0927,3.826e-16,0.0,6.104e-05,-10.868
+Throughput (tok/s),qwen3 - llama3.2,-2.54,-14.8783,5.669e-10,0.0,6.104e-05,-3.842
+Completion tokens,gemma2 - qwen3,-63.09,-3.203,0.006383,11.0,0.003357,-0.827
+Completion tokens,gemma2 - llama3.2,-141.29,-3.6009,0.002894,0.0,6.104e-05,-0.93
+Completion tokens,qwen3 - llama3.2,-78.2,-2.3409,0.03456,25.0,0.04791,-0.604

@@ -1,0 +1,1454 @@
+﻿model,question_id,run_idx,category,complexity,question,reference_answer,model_answer,semantic_similarity,latency_s,throughput_tps,prompt_tokens,completion_tokens,refusal_detected,truncated,ctx_overflow,context_has_answer
+gemma2:2b,1,1,Campus Info,Simple,Di mana lokasi kampus Pradita University?,"Pradita University memiliki dua kampus. Kampus utama (Gading Serpong) berlokasi di Scientia Business Park, Tower 1, Jalan Raya Boulevard Blok O/1, Summarecon Serpong, Kabupaten Tangerang, Banten 15810. Kampus Jakarta berlokasi di Menara Satu Building, Jl. Boulevard Raya LA 3 No.1, Sentra Kelapa Gading, Jakarta Utara, DKI Jakarta 14240.","## Lokasi Kampus Pradita University: 
+
+* **Jakarta Campus:** Menara Satu Building, Jl. Boulevard Raya LA 3 No.1, Sentra Kelapa Gading, Jakarta Utara, DKI Jakarta 14240
+* **Gading Serpong Campus (Kampus Utama):** Scientia Business Park, Tower 1, Jalan Raya Boulevard Blok O/1, Summarecon Serpong, Kabupaten Tangerang, Banten 15810",0.9434,14.783,9.32,1121,98,False,False,False,True
+gemma2:2b,1,2,Campus Info,Simple,Di mana lokasi kampus Pradita University?,"Pradita University memiliki dua kampus. Kampus utama (Gading Serpong) berlokasi di Scientia Business Park, Tower 1, Jalan Raya Boulevard Blok O/1, Summarecon Serpong, Kabupaten Tangerang, Banten 15810. Kampus Jakarta berlokasi di Menara Satu Building, Jl. Boulevard Raya LA 3 No.1, Sentra Kelapa Gading, Jakarta Utara, DKI Jakarta 14240.","Kampus Pradita University terletak di dua lokasi:
+
+* **Jakarta Campus:** Menara Satu Building, Jl. Boulevard Raya LA 3 No.1, Sentra Kelapa Gading, Jakarta Utara, DKI Jakarta 14240
+* **Gading Serpong Campus (Kampus Utama):** Scientia Business Park, Tower 1, Jalan Raya Boulevard Blok O/1, Summarecon Serpong, Kabupaten Tangerang, Banten 15810",0.9671,11.179,10.32,1121,100,False,False,False,True
+gemma2:2b,1,3,Campus Info,Simple,Di mana lokasi kampus Pradita University?,"Pradita University memiliki dua kampus. Kampus utama (Gading Serpong) berlokasi di Scientia Business Park, Tower 1, Jalan Raya Boulevard Blok O/1, Summarecon Serpong, Kabupaten Tangerang, Banten 15810. Kampus Jakarta berlokasi di Menara Satu Building, Jl. Boulevard Raya LA 3 No.1, Sentra Kelapa Gading, Jakarta Utara, DKI Jakarta 14240.","Kampus Pradita University ada di dua lokasi:
+
+* **Jakarta Campus:** Menara Satu Building, Jl. Boulevard Raya LA 3 No.1, Sentra Kelapa Gading, Jakarta Utara, DKI Jakarta 14240
+* **Gading Serpong Campus (Kampus Utama):** Scientia Business Park, Tower 1, Jalan Raya Boulevard Blok O/1, Summarecon Serpong, Kabupaten Tangerang, Banten 15810",0.9604,14.208,8.88,1121,99,False,False,False,True
+gemma2:2b,2,1,Academic Info,Simple,Apa saja program studi yang tersedia di Pradita University?,"Pradita University menawarkan 13 program studi pada tiga jenjang. Jenjang Sarjana (S1): Arsitektur, Perencanaan Wilayah dan Kota, Teknik Sipil, Desain Interior, Desain Komunikasi Visual (DKV), Akuntansi, Manajemen Bisnis, Teknik Informatika, Sistem Informasi Bisnis, Perhotelan & Pariwisata, dan Food & Beverage. Jenjang Diploma (D3): Seni Kuliner. Jenjang Magister (S2): Teknologi Informasi.","## Daftar Program Studi Pradita University:
+
+**Jenjang Sarjana (S1):**
+- Arsitektur (Architecture)
+- Perencanaan Wilayah dan Kota / Perencanaan Kota (Urban Planning)
+- Teknik Sipil (Civil Engineering)
+- Desain Interior (Interior Design)
+- Desain Komunikasi Visual (DKV / Visual Communication Design)
+- Akuntansi (Accounting)
+- Manajemen / Manajemen Bisnis (Business Management)
+- Teknik Informatika / Informatika (Informatics / Information Technology)
+- Sistem Informasi Bisnis / Sistem Informasi (Business Information System)
+- Perhotelan & Pariwisata / Hospitality & Tourism
+- Food & Beverage
+
+**Jenjang Diploma (D3):**
+- Seni Kuliner (Culinary Arts)
+
+**Jenjang Magister (S2):**
+- Teknologi Informasi (Information Technology)",0.9296,27.866,8.12,1513,176,False,False,False,True
+gemma2:2b,2,2,Academic Info,Simple,Apa saja program studi yang tersedia di Pradita University?,"Pradita University menawarkan 13 program studi pada tiga jenjang. Jenjang Sarjana (S1): Arsitektur, Perencanaan Wilayah dan Kota, Teknik Sipil, Desain Interior, Desain Komunikasi Visual (DKV), Akuntansi, Manajemen Bisnis, Teknik Informatika, Sistem Informasi Bisnis, Perhotelan & Pariwisata, dan Food & Beverage. Jenjang Diploma (D3): Seni Kuliner. Jenjang Magister (S2): Teknologi Informasi.","Berikut adalah daftar program studi yang tersedia di Pradita University:
+
+**Jenjang Sarjana (S1):**
+* Arsitektur (Architecture)
+* Perencanaan Wilayah dan Kota / Perencanaan Kota (Urban Planning)
+* Teknik Sipil (Civil Engineering)
+* Desain Interior (Interior Design)
+* Desain Komunikasi Visual (DKV / Visual Communication Design)
+* Akuntansi (Accounting)
+* Manajemen / Manajemen Bisnis (Business Management)
+* Teknik Informatika / Informatika (Informatics / Information Technology)
+* Sistem Informasi Bisnis / Sistem Informasi (Business Information System)
+* Perhotelan & Pariwisata / Hospitality & Tourism
+* Food & Beverage
+
+**Jenjang Diploma (D3):**
+* Seni Kuliner (Culinary Arts)
+
+**Jenjang Magister (S2):**
+* Teknologi Informasi (Information Technology)",0.9495,23.316,10.3,1513,180,False,False,False,True
+gemma2:2b,2,3,Academic Info,Simple,Apa saja program studi yang tersedia di Pradita University?,"Pradita University menawarkan 13 program studi pada tiga jenjang. Jenjang Sarjana (S1): Arsitektur, Perencanaan Wilayah dan Kota, Teknik Sipil, Desain Interior, Desain Komunikasi Visual (DKV), Akuntansi, Manajemen Bisnis, Teknik Informatika, Sistem Informasi Bisnis, Perhotelan & Pariwisata, dan Food & Beverage. Jenjang Diploma (D3): Seni Kuliner. Jenjang Magister (S2): Teknologi Informasi.","Berikut adalah daftar program studi yang tersedia di Pradita University:
+
+**Jenjang Sarjana (S1):**
+* Arsitektur 
+* Perencanaan Wilayah dan Kota / Perencanaan Kota
+* Teknik Sipil
+* Desain Interior
+* Desain Komunikasi Visual
+* Akuntansi
+* Manajemen / Manajemen Bisnis
+* Teknik Informatika / Informatika
+* Sistem Informasi Bisnis / Sistem Informasi
+* Perhotelan & Pariwisata / Hospitality & Tourism
+* Food & Beverage
+
+**Jenjang Diploma (D3):**
+* Seni Kuliner 
+
+**Jenjang Magister (S2):**
+* Teknologi Informasi",0.955,19.259,10.43,1513,131,False,False,False,True
+gemma2:2b,3,1,Admission,Simple,Bagaimana cara mendaftar masuk ke Pradita University?,"Untuk mendaftar ke Pradita University, calon mahasiswa dapat mengunjungi website resmi https://www.pradita.ac.id/admission/enrollment-information atau menghubungi email info@pradita.ac.id. Prosedur pendaftarannya meliputi: membeli dan mengisi formulir pendaftaran, menyerahkan dokumen ke bagian Admission, mengikuti Ujian Saringan Masuk (USM), menerima pengumuman hasil ujian (maksimal 2 minggu), menandatangani Letter of Offering (LOO), membayar commitment fee, dan melakukan daftar ulang.","Berikut cara mendaftar masuk ke Pradita University:
+
+1. **Isi informasi pendaftaran online:**  Kunjungi website https://www.pradita.ac.id/admission/enrollment-information untuk mendapatkan brosur, rincian harga, dan panduan pendaftaran. 
+2. **Isi formulir pendaftaran:** Isi informasi yang diperlukan secara online.
+3. **Dapatkan brosur, rincian harga, dan panduan pendaftaran:** Setelah mengisi formulir, kamu akan mendapatkan brosur, rincian harga, dan panduan pendaftaran.",0.941,19.692,8.38,1368,111,False,False,False,True
+gemma2:2b,3,2,Admission,Simple,Bagaimana cara mendaftar masuk ke Pradita University?,"Untuk mendaftar ke Pradita University, calon mahasiswa dapat mengunjungi website resmi https://www.pradita.ac.id/admission/enrollment-information atau menghubungi email info@pradita.ac.id. Prosedur pendaftarannya meliputi: membeli dan mengisi formulir pendaftaran, menyerahkan dokumen ke bagian Admission, mengikuti Ujian Saringan Masuk (USM), menerima pengumuman hasil ujian (maksimal 2 minggu), menandatangani Letter of Offering (LOO), membayar commitment fee, dan melakukan daftar ulang.","Untuk mendaftar masuk ke Pradita University, kamu bisa mengikuti prosedur berikut:
+
+1. Isi informasi yang diperlukan secara online untuk mendapatkan brosur, rincian harga, dan panduan pendaftaran.
+2. Kunjungi website Pendaftaran: https://www.pradita.ac.id/admission/enrollment-information 
+3. Periksa Kalender Akademik: https://www.pradita.ac.id/admission/calender_akademik
+4. Baca informasi tentang beasiswa di: https://www.pradita.ac.id/scholarship
+5. Hubungi email info@pradita.ac.id jika membutuhkan informasi lebih lanjut.",0.9348,16.385,9.71,1368,142,False,False,False,True
+gemma2:2b,3,3,Admission,Simple,Bagaimana cara mendaftar masuk ke Pradita University?,"Untuk mendaftar ke Pradita University, calon mahasiswa dapat mengunjungi website resmi https://www.pradita.ac.id/admission/enrollment-information atau menghubungi email info@pradita.ac.id. Prosedur pendaftarannya meliputi: membeli dan mengisi formulir pendaftaran, menyerahkan dokumen ke bagian Admission, mengikuti Ujian Saringan Masuk (USM), menerima pengumuman hasil ujian (maksimal 2 minggu), menandatangani Letter of Offering (LOO), membayar commitment fee, dan melakukan daftar ulang.","Untuk mendaftar masuk ke Pradita University, kamu bisa mengikuti langkah-langkah berikut:
+
+1. **Isi informasi yang diperlukan secara online**: Kamu dapat mengakses website Pendaftaran (https://www.pradita.ac.id/admission/enrollment-information) untuk mendapatkan brosur, rincian harga, dan panduan pendaftaran.
+2. **Periksa kalender akademik**:  Kamu bisa mengakses calendar akademik di https://www.pradita.ac.id/admission/calender_akademik 
+3. **Lihat informasi beasiswa**: Kamu dapat mengakses informasi beasiswa di https://www.pradita.ac.id/scholarship
+4. **Hubungi layanan pendaftaran**:  Kamu bisa menghubungi email info@pradita.ac.id untuk informasi lebih lanjut.
+
+**Informasi tambahan:** 
+
+* **Link Pendaftaran:** https://www.pradita.ac.id/admission/enrollment-information
+* **Prosedur Enrollment:** https://www.pradita.ac.id/admission/enrollment",0.9267,25.827,9.09,1368,220,False,False,False,True
+gemma2:2b,4,1,Financial,Simple,Berapa harga biaya kuliah per semester untuk program Information Technology & Business Information System di Pradita University?,"Biaya kuliah per semester untuk program Information Technology & Business Information System adalah Rp 7.500.000 (BPP), ditambah Rp 350.000 per SKS (untuk 20 SKS = Rp 7.000.000), dan Student Service Rp 750.000. Total keseluruhan per semester bisa mencapai sekitar Rp 15.250.000, belum termasuk uang pangkal di awal.","Total biaya kuliah per semester untuk program Information Technology & Business Information System di Pradita University adalah sekitar Rp 15.250.000,-.",0.8948,14.593,8.58,2304,35,False,False,False,True
+gemma2:2b,4,2,Financial,Simple,Berapa harga biaya kuliah per semester untuk program Information Technology & Business Information System di Pradita University?,"Biaya kuliah per semester untuk program Information Technology & Business Information System adalah Rp 7.500.000 (BPP), ditambah Rp 350.000 per SKS (untuk 20 SKS = Rp 7.000.000), dan Student Service Rp 750.000. Total keseluruhan per semester bisa mencapai sekitar Rp 15.250.000, belum termasuk uang pangkal di awal.","Rp 15.250.000,- per semester.",0.854,11.151,10.16,2304,19,False,False,False,True
+gemma2:2b,4,3,Financial,Simple,Berapa harga biaya kuliah per semester untuk program Information Technology & Business Information System di Pradita University?,"Biaya kuliah per semester untuk program Information Technology & Business Information System adalah Rp 7.500.000 (BPP), ditambah Rp 350.000 per SKS (untuk 20 SKS = Rp 7.000.000), dan Student Service Rp 750.000. Total keseluruhan per semester bisa mencapai sekitar Rp 15.250.000, belum termasuk uang pangkal di awal.","Rp 15.250.000,- per semester.",0.854,13.392,9.75,2304,19,False,False,False,True
+gemma2:2b,5,1,Facilities,Simple,Apa saja fasilitas yang tersedia di kampus Pradita?,"Pradita University menyediakan berbagai fasilitas kampus yang lengkap, antara lain: ruang kelas berkapasitas 50-80 orang (dilengkapi AC, LCD, dan sound system), laboratorium komputer, studio green screen, studio e-learning, auditorium berkapasitas lebih dari 350 kursi, perpustakaan dengan koleksi lebih dari 2.000 buku, fasilitas Student Club (sarana olahraga dan aktivitas peminatan), koneksi Wi-Fi berkecepatan tinggi, serta lingkungan kampus hijau (green environment) dengan taman dan danau di kawasan Summarecon Serpong. Selain itu, tersedia pula Smart Class, Podcast Room, kantin berstandar foodcourt, dan student lounge.","Fasilitas yang tersedia di kampus Pradita University antara lain: 
+
+* Ruang kelas dengan kapasitas 50-80 orang (fasilitas AC, LCD dan sound system)
+* Lab komputer
+* Studio green screen
+* Studio e-learning
+* Auditorium dengan kapasitas lebih dari 350 kursi
+* Perpustakaan yang lengkap dengan koleksi lebih dari 2000 buku
+* Fasilitas Student Club (mulai dari sarana olahraga hingga aktivitas peminatan)
+* High-speed wi-fi connectivity
+* Green environment, lingkungan kampus yang hijau dengan taman dan danau.",0.9462,20.21,9.06,1456,124,False,False,False,True
+gemma2:2b,5,2,Facilities,Simple,Apa saja fasilitas yang tersedia di kampus Pradita?,"Pradita University menyediakan berbagai fasilitas kampus yang lengkap, antara lain: ruang kelas berkapasitas 50-80 orang (dilengkapi AC, LCD, dan sound system), laboratorium komputer, studio green screen, studio e-learning, auditorium berkapasitas lebih dari 350 kursi, perpustakaan dengan koleksi lebih dari 2.000 buku, fasilitas Student Club (sarana olahraga dan aktivitas peminatan), koneksi Wi-Fi berkecepatan tinggi, serta lingkungan kampus hijau (green environment) dengan taman dan danau di kawasan Summarecon Serpong. Selain itu, tersedia pula Smart Class, Podcast Room, kantin berstandar foodcourt, dan student lounge.","Berikut adalah fasilitas yang tersedia di kampus Pradita University berdasarkan konteks yang diberikan:
+
+**Fasilitas Umum:**
+
+* Ruang kelas dengan kapasitas 50-80 orang (fasilitas AC, LCD dan sound system)
+* Lab komputer
+* Studio green screen
+* Studio e-learning
+* Auditorium dengan kapasitas lebih dari 350 kursi
+* Perpustakaan dengan koleksi lebih dari 2000 buku
+* High-speed wi-fi connectivity
+* Green environment, lingkungan kampus yang hijau dengan taman dan danau
+
+**Fasilitas Asrama:**
+
+* Cluster Alloggio (Student Boarding House District) dengan 382 unit.",0.9339,17.487,9.81,1456,137,False,False,False,True
+gemma2:2b,5,3,Facilities,Simple,Apa saja fasilitas yang tersedia di kampus Pradita?,"Pradita University menyediakan berbagai fasilitas kampus yang lengkap, antara lain: ruang kelas berkapasitas 50-80 orang (dilengkapi AC, LCD, dan sound system), laboratorium komputer, studio green screen, studio e-learning, auditorium berkapasitas lebih dari 350 kursi, perpustakaan dengan koleksi lebih dari 2.000 buku, fasilitas Student Club (sarana olahraga dan aktivitas peminatan), koneksi Wi-Fi berkecepatan tinggi, serta lingkungan kampus hijau (green environment) dengan taman dan danau di kawasan Summarecon Serpong. Selain itu, tersedia pula Smart Class, Podcast Room, kantin berstandar foodcourt, dan student lounge.","Berikut adalah daftar fasilitas yang tersedia di kampus Pradita University:
+
+* Ruang kelas dengan kapasitas 50-80 orang (fasilitas AC, LCD dan sound system)
+* Lab komputer
+* Studio green screen
+* Studio e-learning
+* Auditorium dengan kapasitas lebih dari 350 kursi
+* Perpustakaan dengan koleksi lebih dari 2000 buku
+* Fasilitas Student Club (mulai dari sarana olahraga hingga aktivitas peminatan)
+* High-speed wi-fi connectivity
+* Green environment, lingkungan kampus yang hijau dengan taman dan danau",0.9504,16.174,8.88,1456,120,False,False,False,True
+gemma2:2b,6,1,Financial,Simple,Apakah ada beasiswa yang tersedia di Pradita University?,"Ya, Pradita University menyediakan beasiswa berupa keringanan biaya kuliah melalui tiga jalur, yaitu: (1) Jalur Ujian Saringan Masuk (USM) dengan materi Matematika, Logika, dan Bahasa Inggris secara online; (2) Jalur Rapor dengan menyerahkan nilai rapor sesuai kriteria seleksi; dan (3) Jalur Prestasi akademik maupun non-akademik tingkat nasional atau internasional dengan menyerahkan sertifikat, medali, atau piala. Pendaftaran dapat diakses melalui https://www.pradita.ac.id/admission/enrollment-information atau email info@pradita.ac.id.","Ya, ada beasiswa di Pradita University. Konteks tersebut menjelaskan tentang tiga jalur seleksi untuk mendapatkan beasiswa: 
+
+* **Jalur Ujian Saringan Masuk (USM):** Mengikuti Ujian Saringan Masuk (USM) dengan mata pelajaran Matematika, Logika, dan Bahasa Inggris.
+* **Jalur Rapor:** Mengikuti seleksi dengan menyerahkan rapor. 
+* **Jalur Prestasi:** Bagi siswa-siswi berprestasi secara akademik atau non-akademik, dapat mengikuti seleksi dengan menyerahkan penghargaan berupa sertifikat, medali, atau piala di tingkat nasional atau internasional.
+
+Untuk informasi lebih lanjut mengenai beasiswa, silakan kunjungi: https://www.pradita.ac.id/admission/enrollment-information atau hubungi email: info@pradita.ac.id",0.9622,29.132,8.29,1660,179,False,False,False,True
+gemma2:2b,6,2,Financial,Simple,Apakah ada beasiswa yang tersedia di Pradita University?,"Ya, Pradita University menyediakan beasiswa berupa keringanan biaya kuliah melalui tiga jalur, yaitu: (1) Jalur Ujian Saringan Masuk (USM) dengan materi Matematika, Logika, dan Bahasa Inggris secara online; (2) Jalur Rapor dengan menyerahkan nilai rapor sesuai kriteria seleksi; dan (3) Jalur Prestasi akademik maupun non-akademik tingkat nasional atau internasional dengan menyerahkan sertifikat, medali, atau piala. Pendaftaran dapat diakses melalui https://www.pradita.ac.id/admission/enrollment-information atau email info@pradita.ac.id.","Ya, Pradita University memberikan beasiswa berupa keringanan biaya kuliah melalui tiga jalur: 
+
+* **Jalur Ujian Saringan Masuk (USM)**: Mengikuti ujian USM dengan mata pelajaran Matematika, Logika, dan Bahasa Inggris. Semakin tinggi nilai USM, semakin besar kesempatan memperoleh keringanan biaya kuliah.
+* **Jalur Rapor**: Mengikuti seleksi dengan menyerahkan rapor dan dapatkan keringanan biaya kuliah apabila memenuhi kriteria seleksi. 
+* **Jalur Prestasi**: Bagi siswa-siswi berprestasi secara akademik atau non-akademik, dapat mengikuti seleksi dengan menyerahkan penghargaan berupa sertifikat, medali, atau piala di tingkat nasional atau internasional. Dapatkan keringanan biaya kuliah apabila lulus seleksi beasiswa jalur prestasi.",0.9613,20.466,10.0,1660,161,False,False,False,True
+gemma2:2b,6,3,Financial,Simple,Apakah ada beasiswa yang tersedia di Pradita University?,"Ya, Pradita University menyediakan beasiswa berupa keringanan biaya kuliah melalui tiga jalur, yaitu: (1) Jalur Ujian Saringan Masuk (USM) dengan materi Matematika, Logika, dan Bahasa Inggris secara online; (2) Jalur Rapor dengan menyerahkan nilai rapor sesuai kriteria seleksi; dan (3) Jalur Prestasi akademik maupun non-akademik tingkat nasional atau internasional dengan menyerahkan sertifikat, medali, atau piala. Pendaftaran dapat diakses melalui https://www.pradita.ac.id/admission/enrollment-information atau email info@pradita.ac.id.","Ya, Pradita University memberikan beasiswa berupa keringanan biaya kuliah melalui tiga jalur:
+
+* **Jalur Ujian Saringan Masuk (USM):** Mengikuti ujian USM dengan mata pelajaran Matematika, Logika, dan Bahasa Inggris. 
+* **Jalur Rapor:** Mengikuti seleksi dengan menyerahkan rapor.
+* **Jalur Prestasi:** Bagi siswa-siswi berprestasi secara akademik atau non-akademik, dapat mengikuti seleksi dengan menyerahkan penghargaan berupa sertifikat, medali, atau piala di tingkat nasional atau internasional.",0.9726,14.976,9.81,1660,119,False,False,False,True
+gemma2:2b,7,1,Schedule,Simple,Kapan jadwal kuliah program Informatika semester 2 pada hari Senin?,"Jadwal kuliah program Informatika (INF) semester 2 pada hari Senin mencakup beberapa mata kuliah seperti Interaksi Manusia dan Komputer (08.25-11.05), Sistem Basis Data (13.55-15.40), dan Lab. Sistem Basis Data (15.45-17.30) yang diampu oleh Theresia Herlina, S.Kom., M.T.","Jadwal kuliah program Informatika semester 2 pada hari Senin adalah sebagai berikut:
+
+* **08.25 - 11.05:** Interaksi Manusia dan Komputer (IS31713), SKS 3, Kelas A+B, Ruang A306
+* **13.55 - 15.40:** Sistem Basis Data (IS31012), SKS 2, Kelas A, Ruang A216
+* **15.45 - 17.30:** Lab. Sistem Basis Data (IS31021), SKS 1, Kelas A, Ruang A216",0.9348,17.61,10.13,786,142,False,False,False,True
+gemma2:2b,7,2,Schedule,Simple,Kapan jadwal kuliah program Informatika semester 2 pada hari Senin?,"Jadwal kuliah program Informatika (INF) semester 2 pada hari Senin mencakup beberapa mata kuliah seperti Interaksi Manusia dan Komputer (08.25-11.05), Sistem Basis Data (13.55-15.40), dan Lab. Sistem Basis Data (15.45-17.30) yang diampu oleh Theresia Herlina, S.Kom., M.T.","Jadwal kuliah program Informatika semester 2 pada hari Senin adalah sebagai berikut:
+
+* **08.25 - 11.05:** Interaksi Manusia dan Komputer (IS31713)
+* **13.55 - 15.40:** Sistem Basis Data (IS31012)
+* **15.45 - 17.30:** Lab. Sistem Basis Data (IS31021)",0.9446,13.038,10.55,786,106,False,False,False,True
+gemma2:2b,7,3,Schedule,Simple,Kapan jadwal kuliah program Informatika semester 2 pada hari Senin?,"Jadwal kuliah program Informatika (INF) semester 2 pada hari Senin mencakup beberapa mata kuliah seperti Interaksi Manusia dan Komputer (08.25-11.05), Sistem Basis Data (13.55-15.40), dan Lab. Sistem Basis Data (15.45-17.30) yang diampu oleh Theresia Herlina, S.Kom., M.T.","Jadwal kuliah program Informatika semester 2 pada hari Senin adalah sebagai berikut:
+
+* **08.25 - 11.05:** Interaksi Manusia dan Komputer (IS31713)
+* **13.55 - 15.40:** Sistem Basis Data (IS31012)
+* **15.45 - 17.30:** Lab. Sistem Basis Data (IS31021)",0.9446,11.387,10.59,786,104,False,False,False,True
+gemma2:2b,8,1,Institutional,Simple,Apa visi dan misi Pradita University?,Visi Pradita University adalah menjadi perguruan tinggi berwawasan global yang mampu mencetak lulusan berbudi pekerti luhur dan berkompetensi di bidangnya. Misinya mencakup: mendidik mahasiswa dengan prinsip integritas dan berpikir kritis; menyelenggarakan pendidikan tinggi dengan sarana terkini; mengembangkan penelitian tepat guna; dan melakukan pengabdian masyarakat.,"**VISI:**  Menjadi perguruan tinggi berwawasan global yang mampu mencetak lulusan berbudi pekerti luhur dan berkompetensi di bidangnya.
+
+**MISI:** 
+1. Mendidik mahasiswa dengan prinsip integritas, disiplin, berpikir kritis, bertanggung jawab, dan menghormati keberagaman.
+2. Menyelenggarakan kegiatan pendidikan tinggi dengan sarana dan lingkungan belajar yang efektif, efisien, dan terkini sesuai dengan perkembangan global.
+3. Mengembangkan penelitian tepat guna yang berkontribusi positif bagi industri dan masyarakat.
+4. Melakukan pengabdian masyarakat untuk membentuk lulusan yang memiliki kepedulian sosial.",0.8985,18.981,10.13,1459,137,False,False,False,True
+gemma2:2b,8,2,Institutional,Simple,Apa visi dan misi Pradita University?,Visi Pradita University adalah menjadi perguruan tinggi berwawasan global yang mampu mencetak lulusan berbudi pekerti luhur dan berkompetensi di bidangnya. Misinya mencakup: mendidik mahasiswa dengan prinsip integritas dan berpikir kritis; menyelenggarakan pendidikan tinggi dengan sarana terkini; mengembangkan penelitian tepat guna; dan melakukan pengabdian masyarakat.,"## Visi dan Misi Pradita University
+
+**Visi:** Menjadi perguruan tinggi berwawasan global yang mampu mencetak lulusan berbudi pekerti luhur dan berkompetensi di bidangnya.
+
+**Misi:**
+1. Mendidik mahasiswa dengan prinsip integritas, disiplin, berpikir kritis, bertanggung jawab, dan menghormati keberagaman.
+2. Menyelenggarakan kegiatan pendidikan tinggi dengan sarana dan lingkungan belajar yang efektif, efisien, dan terkini sesuai dengan perkembangan global.
+3. Mengembangkan penelitian tepat guna yang berkontribusi positif bagi industri dan masyarakat.
+4. Melakukan pengabdian masyarakat untuk membentuk lulusan yang memiliki kepedulian sosial.",0.9567,17.614,10.04,1459,144,False,False,False,True
+gemma2:2b,8,3,Institutional,Simple,Apa visi dan misi Pradita University?,Visi Pradita University adalah menjadi perguruan tinggi berwawasan global yang mampu mencetak lulusan berbudi pekerti luhur dan berkompetensi di bidangnya. Misinya mencakup: mendidik mahasiswa dengan prinsip integritas dan berpikir kritis; menyelenggarakan pendidikan tinggi dengan sarana terkini; mengembangkan penelitian tepat guna; dan melakukan pengabdian masyarakat.,"## Visi dan Misi Pradita University:
+
+**Visi:** Menjadi perguruan tinggi berwawasan global yang mampu mencetak lulusan berbudi pekerti luhur dan berkompetensi di bidangnya.
+
+**Misi:** 
+1. Mendidik mahasiswa dengan prinsip integritas, disiplin, berpikir kritis, bertanggung jawab, dan menghormati keberagaman.
+2. Menyelenggarakan kegiatan pendidikan tinggi dengan sarana dan lingkungan belajar yang efektif, efisien, dan terkini sesuai dengan perkembangan global.
+3. Mengembangkan penelitian tepat guna yang berkontribusi positif bagi industri dan masyarakat.
+4. Melakukan pengabdian masyarakat untuk membentuk lulusan yang memiliki kepedulian sosial.",0.9577,15.525,10.14,1459,146,False,False,False,True
+gemma2:2b,9,1,Contact,Simple,Bagaimana cara menghubungi Pradita University?,"Pradita University dapat dihubungi melalui email resmi info@pradita.ac.id, website https://www.pradita.ac.id, telepon 021 5568 9999, WhatsApp 0815 1300 9999, dan Instagram @pradita.info.","**Cara Menghubungi Pradita University:**
+* Email: info@pradita.ac.id
+* Website: https://www.pradita.ac.id 
+* WhatsApp: 0815 1300 9999
+* Instagram: @pradita.info",0.9304,12.504,10.48,1480,70,False,False,False,True
+gemma2:2b,9,2,Contact,Simple,Bagaimana cara menghubungi Pradita University?,"Pradita University dapat dihubungi melalui email resmi info@pradita.ac.id, website https://www.pradita.ac.id, telepon 021 5568 9999, WhatsApp 0815 1300 9999, dan Instagram @pradita.info.",Pradita University dapat dihubungi melalui email: info@pradita.ac.id dan website: https://www.pradita.ac.id.,0.9713,7.396,10.15,1480,38,False,False,False,True
+gemma2:2b,9,3,Contact,Simple,Bagaimana cara menghubungi Pradita University?,"Pradita University dapat dihubungi melalui email resmi info@pradita.ac.id, website https://www.pradita.ac.id, telepon 021 5568 9999, WhatsApp 0815 1300 9999, dan Instagram @pradita.info.","Prada University dapat dihubungi melalui email: info@pradita.ac.id dan website: https://www.pradita.ac.id 
+
+
+**Kontak:**
+
+* Email: info@pradita.ac.id
+* Website: https://www.pradita.ac.id
+* WhatsApp: 0815 1300 9999 
+* Instagram: @pradita.info",0.959,11.975,9.3,1480,99,False,False,False,True
+gemma2:2b,10,1,Financial,Simple,Berapa biaya kuliah per semester untuk program Business Management & Accounting di Pradita University?,"Biaya kuliah per semester untuk program Business Management & Accounting adalah BPP sebesar Rp 6.500.000, biaya per SKS Rp 350.000 (misal 20 SKS = Rp 7.000.000), dan Student Service Rp 750.000. Sehingga total per semester sekitar Rp 14.250.000 (belum termasuk uang pangkal di awal).","Rp 14.250.000,- per semester.",0.8522,11.288,10.23,2301,19,False,False,False,True
+gemma2:2b,10,2,Financial,Simple,Berapa biaya kuliah per semester untuk program Business Management & Accounting di Pradita University?,"Biaya kuliah per semester untuk program Business Management & Accounting adalah BPP sebesar Rp 6.500.000, biaya per SKS Rp 350.000 (misal 20 SKS = Rp 7.000.000), dan Student Service Rp 750.000. Sehingga total per semester sekitar Rp 14.250.000 (belum termasuk uang pangkal di awal).","Biaya kuliah per semester untuk program Business Management & Accounting adalah Rp 14.250.000,-.",0.9294,12.187,9.99,2301,28,False,False,False,True
+gemma2:2b,10,3,Financial,Simple,Berapa biaya kuliah per semester untuk program Business Management & Accounting di Pradita University?,"Biaya kuliah per semester untuk program Business Management & Accounting adalah BPP sebesar Rp 6.500.000, biaya per SKS Rp 350.000 (misal 20 SKS = Rp 7.000.000), dan Student Service Rp 750.000. Sehingga total per semester sekitar Rp 14.250.000 (belum termasuk uang pangkal di awal).","Biaya kuliah per semester untuk program Business Management & Accounting di Pradita University adalah Rp 14.250.000,-.",0.8957,13.839,9.33,2301,32,False,False,False,True
+gemma2:2b,11,1,Analytical,Complex,Bandingkan keunggulan program studi Teknik Informatika dengan Sistem Informasi di Pradita University dari sisi kurikulum dan prospek karir.,"Teknik Informatika dan Sistem Informasi di Pradita University keduanya merupakan program di bidang teknologi digital. Teknik Informatika lebih berfokus pada pengembangan perangkat lunak, algoritma, dan rekayasa sistem komputer. Sistem Informasi lebih berorientasi pada integrasi teknologi informasi dengan proses bisnis organisasi. Keduanya menyiapkan lulusan untuk industri teknologi dengan pendekatan yang berbeda: Informatika lebih teknis-engineering, SI lebih business-technology oriented.","## Perbandingan Keunggulan Teknik Informatika dan Sistem Informasi Bisnis di Pradita University
+
+**Kurikulum:**
+
+* **Teknik Informatika (Informatics):**  Berfokus pada pengembangan perangkat lunak, kecerdasan buatan (AI), algoritma, dan rekayasa sistem komputer. Lulusan dipersiapkan untuk menghadapi era transformasi digital. 
+    * Kurikulum terarah pada pengembangan teknologi modern seperti software engineering, AI, algoritma, dan rekayasa sistem komputer.
+* **Sistem Informasi Bisnis (Business Information System):** Memadukan ilmu manajemen bisnis dengan teknologi informasi. Lulusan ahli dalam merancang, menganalisis, dan mengimplementasikan sistem IT untuk meningkatkan efisiensi proses bisnis korporat. 
+    * Kurikulum terarah pada pengembangan sistem IT untuk meningkatkan efisiensi proses bisnis korporat.
+
+**Prospek Karir:**
+
+* **Teknik Informatika:**  Lulusan dapat bekerja sebagai:
+    * Software engineer 
+    * Pengembang aplikasi mobile/web
+    * Spesialis AI/Machine Learning
+    * Data scientist
+* **Sistem Informasi Bisnis:** Lulusan dapat bekerja sebagai:
+    * System analyst
+    * IT project manager
+    * ERP consultant
+    * Business analyst
+    * IT auditor
+
+**Kesimpulan:** 
+
+Kedua program studi ini memiliki prospek karir yang baik. Teknik Informatika lebih menekankan pada pengembangan teknologi modern, sedangkan Sistem Informasi Bisnis fokus pada implementasi sistem IT untuk meningkatkan efisiensi bisnis.",0.9171,38.312,9.98,1647,309,False,False,False,True
+gemma2:2b,11,2,Analytical,Complex,Bandingkan keunggulan program studi Teknik Informatika dengan Sistem Informasi di Pradita University dari sisi kurikulum dan prospek karir.,"Teknik Informatika dan Sistem Informasi di Pradita University keduanya merupakan program di bidang teknologi digital. Teknik Informatika lebih berfokus pada pengembangan perangkat lunak, algoritma, dan rekayasa sistem komputer. Sistem Informasi lebih berorientasi pada integrasi teknologi informasi dengan proses bisnis organisasi. Keduanya menyiapkan lulusan untuk industri teknologi dengan pendekatan yang berbeda: Informatika lebih teknis-engineering, SI lebih business-technology oriented.","## Perbandingan Keunggulan Program Studi Teknik Informatika vs Sistem Informasi Bisnis di Pradita University
+
+**Kurikulum:**
+
+* **Teknik Informatika (Informatics):**  Berfokus pada pengembangan perangkat lunak, kecerdasan buatan (AI), algoritma, dan rekayasa sistem komputer. Lulusan dipersiapkan untuk menghadapi era transformasi digital dengan penguasaan teknologi terkini. Kurikulum mencakup topik seperti software engineering, AI, algoritma, dan sistem komputer. 
+* **Sistem Informasi Bisnis (Business Information System):**  Mencampurkan ilmu manajemen bisnis dengan teknologi informasi. Kurikulum mengasah kemampuan dalam merancang, menganalisis, dan mengimplementasikan sistem IT untuk meningkatkan efisiensi proses bisnis korporat. Lulusan akan memahami prinsip-prinsip dasar sistem informasi dan bagaimana memanfaatkannya untuk mencapai tujuan bisnis.
+
+**Prospek Karir:**
+
+* **Teknik Informatika:**  Lulusan dapat bekerja sebagai software engineer, pengembang aplikasi mobile/web, spesialis AI/Machine Learning, data scientist, dan lain sebagainya. 
+* **Sistem Informasi Bisnis:** Lulusan dapat bekerja sebagai system analyst, IT project manager, ERP consultant, business analyst, dan IT auditor.
+
+**Perbandingan:**
+
+| Fitur | Teknik Informatika | Sistem Informasi Bisnis |
+|---|---|---|
+| Fokus Kurikulum | Pengembangan teknologi & algoritma |  Merancang, menganalisis, & mengimplementasikan sistem IT untuk bisnis |
+| Prospek Karir | Software engineer, AI/Machine Learning specialist, data scientist | System analyst, IT project manager, ERP consultant, business analyst, IT auditor |
+
+**Kesimpulan:** 
+
+Kedua program studi ini menawarkan prospek karir yang baik di bidang teknologi informasi. Teknik Informatika lebih menekankan pada pengembangan teknologi dan algoritma, sedangkan Sistem Informasi Bisnis mengasah kemampuan dalam merancang dan mengimplementasikan sistem IT untuk bisnis.",0.9203,49.368,9.12,1647,390,False,False,False,True
+gemma2:2b,11,3,Analytical,Complex,Bandingkan keunggulan program studi Teknik Informatika dengan Sistem Informasi di Pradita University dari sisi kurikulum dan prospek karir.,"Teknik Informatika dan Sistem Informasi di Pradita University keduanya merupakan program di bidang teknologi digital. Teknik Informatika lebih berfokus pada pengembangan perangkat lunak, algoritma, dan rekayasa sistem komputer. Sistem Informasi lebih berorientasi pada integrasi teknologi informasi dengan proses bisnis organisasi. Keduanya menyiapkan lulusan untuk industri teknologi dengan pendekatan yang berbeda: Informatika lebih teknis-engineering, SI lebih business-technology oriented.","## Perbandingan Keunggulan Teknik Informatika vs Sistem Informasi Bisnis di Pradita University
+
+**Kurikulum:**
+
+* **Teknik Informatika:** Berfokus pada pengembangan perangkat lunak (software engineering), kecerdasan buatan (AI), algoritma, dan rekayasa sistem komputer. Lulusan dipersiapkan untuk menghadapi era transformasi digital.
+* **Sistem Informasi Bisnis:** Memadukan ilmu manajemen bisnis dengan teknologi informasi. Lulusan ahli dalam merancang, menganalisis, dan mengimplementasikan sistem IT untuk meningkatkan efisiensi proses bisnis korporat.
+
+**Prospek Karir:**
+
+* **Teknik Informatika:**  Lulusan dapat bekerja sebagai Software engineer, pengembang aplikasi mobile/web, spesialis AI/Machine Learning, data scientist. 
+* **Sistem Informasi Bisnis:** Lulusan dapat bekerja sebagai System analyst, IT project manager, ERP consultant, business analyst, IT auditor.
+
+
+**Kesimpulan:**
+
+Kedua program studi ini memiliki prospek karir yang baik di era digital. Teknik Informatika lebih fokus pada pengembangan teknologi dan AI, sementara Sistem Informasi Bisnis lebih menekankan pada penerapan teknologi untuk meningkatkan efisiensi bisnis.",0.9237,32.18,9.34,1647,235,False,False,False,True
+gemma2:2b,12,1,Analytical,Complex,Jelaskan keunggulan utama Pradita University dibandingkan perguruan tinggi lain berdasarkan pendekatan pembelajaran dan fasilitas yang dimiliki.,"Pradita University memiliki beberapa keunggulan: (1) Conceptual Study + Action Learning yang memadukan teori dan praktik lapangan; (2) Real Case, Real Experience melalui kemitraan industri; (3) pengajar kombinasi akademisi dan praktisi aktif; (4) Direct Access to Industry; (5) Holistic Learning Infrastructure di kawasan Summarecon Serpong seluas ratusan hektar. Fasilitas mencakup auditorium, lab komputer, studio, asrama, dan sport court.","Pradita University memiliki keunikan dalam pendekatan pembelajarannya yang terintegrasi dengan kebutuhan industri. 
+
+Berikut adalah keunggulan utama Pradita University:
+
+**1. Pendekatan Pembelajaran yang Terpadu:**
+* **""Conceptual Study, Action Learning"":**  Menggabungkan teori dan keahlian lapangan untuk mempersiapkan mahasiswa menghadapi dunia kerja.
+* **""Real Case, Real Experience"":**  Mengajarkan melalui pengalaman langsung dengan mitra perusahaan, menumbuhkan kemampuan praktis.
+* **""Experienced Academician x Active Practitioner"":**  Kombinasi pengajar yang berpengalaman di industri dan akademisi yang ahli, memastikan materi kuliah relevan dengan dunia kerja.
+
+**2. Fasilitas Unik:**
+* **Summarecon Smart City:** Kawasan township, pusat bisnis, dan fasilitas publik Summarecon dimanfaatkan sebagai lab belajar dan tempat beraktivitas mahasiswa. 
+
+
+Pradita University menitikberatkan pada pembelajaran praktis yang relevan dengan dunia kerja.  Fasilitas unik seperti Summarecon Smart City menjadi ruang belajar yang menarik dan mengoptimalkan pengalaman mahasiswa.",0.9281,28.205,10.0,1565,224,False,False,False,True
+gemma2:2b,12,2,Analytical,Complex,Jelaskan keunggulan utama Pradita University dibandingkan perguruan tinggi lain berdasarkan pendekatan pembelajaran dan fasilitas yang dimiliki.,"Pradita University memiliki beberapa keunggulan: (1) Conceptual Study + Action Learning yang memadukan teori dan praktik lapangan; (2) Real Case, Real Experience melalui kemitraan industri; (3) pengajar kombinasi akademisi dan praktisi aktif; (4) Direct Access to Industry; (5) Holistic Learning Infrastructure di kawasan Summarecon Serpong seluas ratusan hektar. Fasilitas mencakup auditorium, lab komputer, studio, asrama, dan sport court.","## Keunggulan Utama Pradita University:
+
+Pradita University unggul dalam menerapkan pendekatan **Enterprise University** yang menggabungkan teori dan praktik langsung dengan pengalaman kerja nyata. 
+
+Berikut adalah keunggulan utama Pradita University:
+
+* **Pembelajaran Real-Life:**  Metode pembelajaran berbasis ""belajar langsung sebagaimana sesungguhnya terjadi di kehidupan nyata"", dengan kolaborasi langsung dengan mitra perusahaan.
+* **Fasilitas Unik:** Kawasan Summarecon Serpong menjadi lab studi dan tempat aktivitas mahasiswa, memanfaatkan berbagai fasilitas seperti pusat bisnis, pusat publik, dan township yang unik. 
+* **Kombinasi Pengajar:**  Pradita menggabungkan pengajar yang berpengalaman di bidang akademis dengan praktisi industri aktif untuk memberikan materi kuliah yang relevan dengan dunia kerja.",0.9134,23.431,8.33,1565,160,False,False,False,True
+gemma2:2b,12,3,Analytical,Complex,Jelaskan keunggulan utama Pradita University dibandingkan perguruan tinggi lain berdasarkan pendekatan pembelajaran dan fasilitas yang dimiliki.,"Pradita University memiliki beberapa keunggulan: (1) Conceptual Study + Action Learning yang memadukan teori dan praktik lapangan; (2) Real Case, Real Experience melalui kemitraan industri; (3) pengajar kombinasi akademisi dan praktisi aktif; (4) Direct Access to Industry; (5) Holistic Learning Infrastructure di kawasan Summarecon Serpong seluas ratusan hektar. Fasilitas mencakup auditorium, lab komputer, studio, asrama, dan sport court.","## Keunggulan Pradita University:
+
+Pradita University unggul dengan konsep ""Enterprise University"" yang menggabungkan teori dan praktik langsung dari industri.  Berikut keunggulannya:
+
+**Pembelajaran:**
+
+* **Belajar langsung seperti di dunia kerja:** Kurikulum Pradita didasarkan pada prinsip pembelajaran langsung, seperti pengalaman nyata di kehidupan kerja.
+* **Real Case, Real Experience:** Mahasiswa mendapatkan pengalaman kerja nyata dengan mitra perusahaan Pradita University.
+* **Kombinasi pengajar yang berpengalaman:** Pengajaran dilakukan oleh pakar teknologi informasi dan praktisi industri. 
+* **Kolaborasi dengan perusahaan:**  Magang, Kampus Mengajar, dan studi independen diimplementasikan melalui Pradita Corporate Partner Lounge (PCPL).
+
+**Fasilitas:**
+
+* **Summarecon Smart City sebagai lab belajar:** Kawasan Summarecon Serpong dimanfaatkan sebagai living laboratory bagi mahasiswa.
+* **Lokasi strategis:**  Kampus terletak di Summarecon Serpong, dengan berbagai fasilitas dan ruang publik lainnya.
+
+
+Pradita University menawarkan pengalaman pembelajaran yang relevan dan praktis, sehingga siap menuntun mahasiswa untuk memasuki dunia kerja.",0.9102,25.788,9.59,1565,239,False,False,False,True
+gemma2:2b,13,1,Financial,Numerical,"Jika biaya per SKS adalah Rp 500.000 dan mahasiswa mengambil rata-rata 20 SKS per semester selama 8 semester, berapa total biaya studi keseluruhan?",Total biaya studi = Rp 500.000 x 20 SKS x 8 semester = Rp 80.000.000. Namun biaya aktual per SKS di Pradita University dapat bervariasi. Silakan hubungi kampus untuk informasi biaya resmi terkini.,"Total biaya studi keseluruhan = (SKS per semester * Rp 500.000/SKS) * 8 semester 
+                                     = (20 SKS * Rp 500.000/SKS) * 8
+                                     = **Rp 4.000.000.000**",0.8886,16.886,9.93,2291,77,False,False,False,True
+gemma2:2b,13,2,Financial,Numerical,"Jika biaya per SKS adalah Rp 500.000 dan mahasiswa mengambil rata-rata 20 SKS per semester selama 8 semester, berapa total biaya studi keseluruhan?",Total biaya studi = Rp 500.000 x 20 SKS x 8 semester = Rp 80.000.000. Namun biaya aktual per SKS di Pradita University dapat bervariasi. Silakan hubungi kampus untuk informasi biaya resmi terkini.,"Berikut adalah perhitungan total biaya studi:
+
+* Biaya per SKS: Rp 500.000,-
+* SKS per semester: 20 SKS
+* Jumlah semester: 8 semester
+* Total biaya studi: (Rp 500.000,-/SKS) * (20 SKS/semester) * (8 semester) = **Rp 8.000.000,-**",0.9137,13.839,9.49,2291,94,False,False,False,True
+gemma2:2b,13,3,Financial,Numerical,"Jika biaya per SKS adalah Rp 500.000 dan mahasiswa mengambil rata-rata 20 SKS per semester selama 8 semester, berapa total biaya studi keseluruhan?",Total biaya studi = Rp 500.000 x 20 SKS x 8 semester = Rp 80.000.000. Namun biaya aktual per SKS di Pradita University dapat bervariasi. Silakan hubungi kampus untuk informasi biaya resmi terkini.,"Berikut adalah jawaban dari pertanyaan Anda:
+
+Total biaya studi = (SKS per semester * Rp 500.000/SKS) * 8 semester
+
+= (20 SKS * Rp 500.000/SKS) * 8 semester
+
+= **Rp 8.000.000.000**",0.9059,10.083,9.11,2291,81,False,False,False,True
+gemma2:2b,14,1,Schedule,Moderate,Apa saja mata kuliah yang diajarkan oleh Theresia Herlina di program Informatika?,"Berdasarkan jadwal perkuliahan Genap 2025/2026, Theresia Herlina, S.Kom., M.T. mengajar di program Informatika (INF) semester II, antara lain: Interaksi Manusia dan Komputer (Senin 08.25-11.05), Sistem Basis Data (Senin 13.55-15.40), dan Lab. Sistem Basis Data (Senin 15.45-17.30).","| Mata Kuliah | Kode | SKS | Kelas | Ruang |
+|---|---|---|---|---|
+| Interaksi Manusia dan Komputer | IS31713 | 3 | A+B | A306 |
+| Sistem Basis Data | IS31012 | 2 | A | A216 |
+| Lab. Sistem Basis Data | IS31021 | 1 | A | A216 |",0.8574,13.763,10.21,1177,96,False,False,False,True
+gemma2:2b,14,2,Schedule,Moderate,Apa saja mata kuliah yang diajarkan oleh Theresia Herlina di program Informatika?,"Berdasarkan jadwal perkuliahan Genap 2025/2026, Theresia Herlina, S.Kom., M.T. mengajar di program Informatika (INF) semester II, antara lain: Interaksi Manusia dan Komputer (Senin 08.25-11.05), Sistem Basis Data (Senin 13.55-15.40), dan Lab. Sistem Basis Data (Senin 15.45-17.30).","Berikut mata kuliah yang diajarkan oleh Theresia Herlina di program Informatika:
+
+* **Interaksi Manusia dan Komputer (IS31713)** - SKS: 3, Kelas: A+B, Ruang: A306
+* **Sistem Basis Data (IS31012)** - SKS: 2, Kelas: A, Ruang: A216
+* **Lab. Sistem Basis Data (IS31021)** - SKS: 1, Kelas: A, Ruang: A216",0.9206,15.366,9.83,1177,116,False,False,False,True
+gemma2:2b,14,3,Schedule,Moderate,Apa saja mata kuliah yang diajarkan oleh Theresia Herlina di program Informatika?,"Berdasarkan jadwal perkuliahan Genap 2025/2026, Theresia Herlina, S.Kom., M.T. mengajar di program Informatika (INF) semester II, antara lain: Interaksi Manusia dan Komputer (Senin 08.25-11.05), Sistem Basis Data (Senin 13.55-15.40), dan Lab. Sistem Basis Data (Senin 15.45-17.30).","Berikut mata kuliah yang diajarkan oleh Theresia Herlina di program Informatika:
+
+* **Interaksi Manusia dan Komputer (IS31713)** - SKS 3, Kelas A+B, Ruang A306
+* **Sistem Basis Data (IS31012)** - SKS 2, Kelas A, Ruang A216
+* **Lab. Sistem Basis Data (IS31021)** - SKS 1, Kelas A, Ruang A216",0.9247,11.0,10.45,1177,106,False,False,False,True
+gemma2:2b,15,1,Facilities,Moderate,Apakah ada asrama atau tempat tinggal yang disediakan oleh Pradita University untuk mahasiswanya?,"Ya, Pradita University menyediakan fasilitas Student Boarding House District - Cluster Alloggio, yaitu hunian/asrama mahasiswa yang berlokasi di kawasan kampus Summarecon Serpong. Fasilitas ini dirancang untuk mendukung kebutuhan tempat tinggal mahasiswa selama masa studi.","Ya, Pradita University menyediakan Student Boarding House District - Cluster Alloggio dengan 382 unit yang terletak di kawasan Summarecon Serpong.  Fasilitas asrama dan sarana tempat tinggal ini dilengkapi dengan kolam renang dan shuttle bus kampus.",0.9727,11.366,9.95,1591,53,False,False,False,True
+gemma2:2b,15,2,Facilities,Moderate,Apakah ada asrama atau tempat tinggal yang disediakan oleh Pradita University untuk mahasiswanya?,"Ya, Pradita University menyediakan fasilitas Student Boarding House District - Cluster Alloggio, yaitu hunian/asrama mahasiswa yang berlokasi di kawasan kampus Summarecon Serpong. Fasilitas ini dirancang untuk mendukung kebutuhan tempat tinggal mahasiswa selama masa studi.","Ya, Pradita University menyediakan fasilitas asrama dan tempat tinggal mahasiswa dalam bentuk Student Boarding House District - Cluster Alloggio. 
+
+**Fasilitas asrama:**
+* Jumlah unit: 382 unit
+* Kisaran harga sewa: Rp 1.500.000,00 - Rp 2.000.000,00 per bulan",0.9538,11.673,9.74,1591,83,False,False,False,True
+gemma2:2b,15,3,Facilities,Moderate,Apakah ada asrama atau tempat tinggal yang disediakan oleh Pradita University untuk mahasiswanya?,"Ya, Pradita University menyediakan fasilitas Student Boarding House District - Cluster Alloggio, yaitu hunian/asrama mahasiswa yang berlokasi di kawasan kampus Summarecon Serpong. Fasilitas ini dirancang untuk mendukung kebutuhan tempat tinggal mahasiswa selama masa studi.","Ya, Pradita University menyediakan fasilitas asrama dan tempat tinggal mahasiswa dengan nama Student Boarding House District - Cluster Alloggio. 
+* Jumlah unit hunian: 382 unit
+* Kisaran harga sewa: Rp 1.500.000,00 sampai Rp 2.000.000,00 per bulan
+* Fasilitas cluster: kolam renang dan shuttle bus kampus.",0.9587,10.272,9.9,1591,92,False,False,False,True
+qwen3:1.7b,1,1,Campus Info,Simple,Di mana lokasi kampus Pradita University?,"Pradita University memiliki dua kampus. Kampus utama (Gading Serpong) berlokasi di Scientia Business Park, Tower 1, Jalan Raya Boulevard Blok O/1, Summarecon Serpong, Kabupaten Tangerang, Banten 15810. Kampus Jakarta berlokasi di Menara Satu Building, Jl. Boulevard Raya LA 3 No.1, Sentra Kelapa Gading, Jakarta Utara, DKI Jakarta 14240.","Lokasi kampus Pradita University terbagi menjadi dua kampus:
+
+1. **Kampus Utama (Gading Serpong)**:  
+   - Alamat: Scientific Business Park, Tower 1, Jalan Raya Boulevard Blok O/1, Summarecon Serpong, Kabupaten Tangerang, Banten 15810.
+
+2. **Kampus Jakarta**:  
+   - Alamat: Menara Satu Building, Jl. Boulevard Raya LA 3 No.1, Sentra Kelapa Gading, Jakarta Utara, DKI Jakarta 14240.
+
+Jawaban: Kampus Pradita University terletak di **Gading Serpong, Tangerang** (kampus utama) dan **Jakarta Utara** (kampus Jakarta).",0.9595,16.625,14.53,1313,173,False,False,False,True
+qwen3:1.7b,1,2,Campus Info,Simple,Di mana lokasi kampus Pradita University?,"Pradita University memiliki dua kampus. Kampus utama (Gading Serpong) berlokasi di Scientia Business Park, Tower 1, Jalan Raya Boulevard Blok O/1, Summarecon Serpong, Kabupaten Tangerang, Banten 15810. Kampus Jakarta berlokasi di Menara Satu Building, Jl. Boulevard Raya LA 3 No.1, Sentra Kelapa Gading, Jakarta Utara, DKI Jakarta 14240.","Lokasi kampus Pradita University terdiri dari dua kampus:
+
+1. **Kampus Utama (Gading Serpong)**:  
+   - Alamat: Scientia Business Park, Tower 1, Jalan Raya Boulevard Blok O/1, Summarecon Serpong, Kabupaten Tangerang, Banten 15810.
+
+2. **Kampus Jakarta**:  
+   - Alamat: Menara Satu Building, Jl. Boulevard Raya LA 3 No.1, Sentra Kelapa Gading, Jakarta Utara, DKI Jakarta 14240.
+
+Jawaban: Kampus Pradita University terletak di **Gading Serpong, Tangerang** (kampus utama) dan **Jakarta Utara** (kampus Jakarta).",0.9624,13.0,14.34,1313,174,False,False,False,True
+qwen3:1.7b,1,3,Campus Info,Simple,Di mana lokasi kampus Pradita University?,"Pradita University memiliki dua kampus. Kampus utama (Gading Serpong) berlokasi di Scientia Business Park, Tower 1, Jalan Raya Boulevard Blok O/1, Summarecon Serpong, Kabupaten Tangerang, Banten 15810. Kampus Jakarta berlokasi di Menara Satu Building, Jl. Boulevard Raya LA 3 No.1, Sentra Kelapa Gading, Jakarta Utara, DKI Jakarta 14240.","Lokasi kampus Pradita University terdiri dari dua kampus:
+
+1. **Kampus Utama (Gading Serpong)**:  
+   - Alamat: Scientia Business Park, Tower 1, Jalan Raya Boulevard Blok O/1, Summarecon Serpong, Kabupaten Tangerang, Banten 15810.
+
+2. **Kampus Jakarta**:  
+   - Alamat: Menara Satu Building, Jl. Boulevard Raya LA 3 No.1, Sentra Kelapa Gading, Jakarta Utara, DKI Jakarta 14240.
+
+Jawaban: Kampus Pradita University terletak di **Gading Serpong, Tangerang** (kampus utama) dan **Jakarta Utara** (kampus Jakarta).",0.9624,13.097,14.12,1313,174,False,False,False,True
+qwen3:1.7b,2,1,Academic Info,Simple,Apa saja program studi yang tersedia di Pradita University?,"Pradita University menawarkan 13 program studi pada tiga jenjang. Jenjang Sarjana (S1): Arsitektur, Perencanaan Wilayah dan Kota, Teknik Sipil, Desain Interior, Desain Komunikasi Visual (DKV), Akuntansi, Manajemen Bisnis, Teknik Informatika, Sistem Informasi Bisnis, Perhotelan & Pariwisata, dan Food & Beverage. Jenjang Diploma (D3): Seni Kuliner. Jenjang Magister (S2): Teknologi Informasi.","Berikut daftar program studi yang tersedia di Pradita University:
+
+### Jenjang Sarjana (S1):
+1. Arsitektur  
+2. Perencanaan Wilayah dan Kota / Perencanaan Kota  
+3. Teknik Sipil  
+4. Desain Interior  
+5. Desain Komunikasi Visual (DKV / Visual Communication Design)  
+6. Akuntansi  
+7. Manajemen / Manajemen Bisnis  
+8. Teknik Informatika / Informatika  
+9. Sistem Informasi Bisnis / Sistem Informasi  
+10. Perhotelan & Pariwisata / Hospitality & Tourism  
+11. Food & Beverage  
+
+### Jenjang Diploma (D3):
+1. Seni Kuliner (Culinary Arts)  
+
+### Jenjang Magister (S2):
+1. Teknologi Informasi (Information Technology)  
+
+Jumlah total program studi: 11 S1 + 1 D3 + 1 S2 = **13 program studi**.",0.9643,18.968,16.95,1779,222,False,False,False,True
+qwen3:1.7b,2,2,Academic Info,Simple,Apa saja program studi yang tersedia di Pradita University?,"Pradita University menawarkan 13 program studi pada tiga jenjang. Jenjang Sarjana (S1): Arsitektur, Perencanaan Wilayah dan Kota, Teknik Sipil, Desain Interior, Desain Komunikasi Visual (DKV), Akuntansi, Manajemen Bisnis, Teknik Informatika, Sistem Informasi Bisnis, Perhotelan & Pariwisata, dan Food & Beverage. Jenjang Diploma (D3): Seni Kuliner. Jenjang Magister (S2): Teknologi Informasi.","Berdasarkan konteks, program studi yang tersedia di Pradita University meliputi:
+
+### Jenjang Sarjana (S1):
+1. Arsitektur  
+2. Perencanaan Wilayah dan Kota / Perencanaan Kota  
+3. Teknik Sipil  
+4. Desain Interior  
+5. Desain Komunikasi Visual (DKV / Visual Communication Design)  
+6. Akuntansi  
+7. Manajemen / Manajemen Bisnis  
+8. Teknik Informatika / Informatika  
+9. Sistem Informasi Bisnis / Sistem Informasi  
+10. Perhotelan & Pariwisata / Hospitality & Tourism  
+11. Food & Beverage  
+
+### Jenjang Diploma (D3):
+1. Seni Kuliner (Culinary Arts)  
+
+### Jenjang Magister (S2):
+1. Teknologi Informasi (Information Technology)  
+
+Total program studi: 11 S1 + 1 D3 + 1 S2 = **13 program studi**.",0.9705,21.349,14.39,1779,226,False,False,False,True
+qwen3:1.7b,2,3,Academic Info,Simple,Apa saja program studi yang tersedia di Pradita University?,"Pradita University menawarkan 13 program studi pada tiga jenjang. Jenjang Sarjana (S1): Arsitektur, Perencanaan Wilayah dan Kota, Teknik Sipil, Desain Interior, Desain Komunikasi Visual (DKV), Akuntansi, Manajemen Bisnis, Teknik Informatika, Sistem Informasi Bisnis, Perhotelan & Pariwisata, dan Food & Beverage. Jenjang Diploma (D3): Seni Kuliner. Jenjang Magister (S2): Teknologi Informasi.","Berdasarkan konteks, program studi yang tersedia di Pradita University adalah:
+
+### Jenjang Sarjana (S1):
+1. Arsitektur  
+2. Perencanaan Wilayah dan Kota / Perencanaan Kota  
+3. Teknik Sipil  
+4. Desain Interior  
+5. Desain Komunikasi Visual (DKV / Visual Communication Design)  
+6. Akuntansi  
+7. Manajemen / Manajemen Bisnis  
+8. Teknik Informatika / Informatika  
+9. Sistem Informasi Bisnis / Sistem Informasi  
+10. Perhotelan & Pariwisata / Hospitality & Tourism  
+11. Food & Beverage  
+
+### Jenjang Diploma (D3):
+1. Seni Kuliner (Culinary Arts)  
+
+### Jenjang Magister (S2):
+1. Teknologi Informasi (Information Technology)  
+
+Total program studi: 11 S1, 1 D3, 1 S2.",0.9795,22.253,13.32,1779,216,False,False,False,True
+qwen3:1.7b,3,1,Admission,Simple,Bagaimana cara mendaftar masuk ke Pradita University?,"Untuk mendaftar ke Pradita University, calon mahasiswa dapat mengunjungi website resmi https://www.pradita.ac.id/admission/enrollment-information atau menghubungi email info@pradita.ac.id. Prosedur pendaftarannya meliputi: membeli dan mengisi formulir pendaftaran, menyerahkan dokumen ke bagian Admission, mengikuti Ujian Saringan Masuk (USM), menerima pengumuman hasil ujian (maksimal 2 minggu), menandatangani Letter of Offering (LOO), membayar commitment fee, dan melakukan daftar ulang.","Berikut cara mendaftar masuk ke Pradita University berdasarkan konteks:
+
+1. **Membeli dan mengisi Formulir Pendaftaran**  
+   - Melakukan pendaftaran secara online melalui website:  
+     [https://www.pradita.ac.id/admission/enrollment-information](https://www.pradita.ac.id/admission/enrollment-information)  
+     atau menghubungi email: **info@pradita.ac.id**.
+
+2. **Menyerahkan dokumen dan data yang dibutuhkan ke bagian Admission**  
+   - Menyerahkan dokumen seperti surat permohonan, hasil ujian saringan (jika diperlukan), dan dokumen pendukung.
+
+3. **Mengikuti ujian saringan masuk (USM)**  
+   - Ujian dijadwalkan oleh education counsellor secara online, dengan mata pelajaran:  
+     - Matematika  
+     - Logika  
+     - Bahasa Inggris
+
+4. **Pengumuman hasil ujian**  
+   - Pengumuman hasil ujian paling lambat 2 minggu setelah ujian.
+
+5. **Pengiriman dan penandatanganan Letter of Offering (LOO)**  
+   - Setelah lulus ujian, diberikan LOO sesuai program studi yang diminati.
+
+6. **Membayar commitment fee**  
+   - Melakukan pembayaran commitment fee untuk memperoleh status mahasiswa.
+
+7. **Daftar ulang**  
+   - Setelah pembayaran, menjadi bagian dari Pradita University.
+
+**Catatan:**  
+- Beasiswa tersedia melalui tiga jalur:  
+  - **Jalur USM** (ujian saringan)  
+  - **Jalur Rapor** (berdasarkan rapor)  
+  - **Jalur Prestasi** (berdasarkan penghargaan nasional/internasional)  
+- Link pendaftaran:  
+  - Website: [https://www.pradita.ac.id/admission/enrollment-information](https://www.pradita.ac.id/admission/enrollment-information)  
+  - Prosedur Enrollment: [https://www.pradita.ac.id/admission/enrollment](https://www.pradita.ac.id/admission/enrollment)",0.9296,35.105,16.76,1689,500,False,False,False,True
+qwen3:1.7b,3,2,Admission,Simple,Bagaimana cara mendaftar masuk ke Pradita University?,"Untuk mendaftar ke Pradita University, calon mahasiswa dapat mengunjungi website resmi https://www.pradita.ac.id/admission/enrollment-information atau menghubungi email info@pradita.ac.id. Prosedur pendaftarannya meliputi: membeli dan mengisi formulir pendaftaran, menyerahkan dokumen ke bagian Admission, mengikuti Ujian Saringan Masuk (USM), menerima pengumuman hasil ujian (maksimal 2 minggu), menandatangani Letter of Offering (LOO), membayar commitment fee, dan melakukan daftar ulang.","Cara mendaftar masuk ke Pradita University adalah sebagai berikut:
+
+1. **Membeli dan mengisi Formulir Pendaftaran**  
+   - Melalui website: https://www.pradita.ac.id/admission/enrollment-information  
+   - Mengisi informasi yang diperlukan, termasuk data pribadi, kebutuhan studi, dan dokumen pendukung.
+
+2. **Menyerahkan dokumen dan data ke bagian Admission**  
+   - Mengirimkan formulir pendaftaran, dokumen pendukung (seperti surat keterangan kependudukan, surat keterangan sehat, dll.), dan data pribadi ke bagian Admission.
+
+3. **Mengikuti ujian saringan masuk (USM)**  
+   - Mengikuti ujian saringan masuk dengan mata pelajaran Matematika, Logika, dan Bahasa Inggris, yang dijadwalkan oleh education counsellor secara online.
+
+4. **Mengikuti seleksi beasiswa**  
+   - Jika lulus ujian saringan, dapat mengikuti seleksi beasiswa melalui jalur USM, Jalur Rapor, atau Jalur Prestasi, dengan menyerahkan dokumen pendukung sesuai kriteria.
+
+5. **Membayar commitment fee**  
+   - Setelah lulus seleksi, harus membayar fee konfirmasi (commitment fee) untuk memperoleh Letter of Offering (LOO).
+
+6. **Daftar ulang**  
+   - Setelah memperoleh LOO, daftar ulang dan menjadi bagian dari Pradita University.
+
+**Link Pendaftaran:**  
+- Website Pendaftaran: https://www.pradita.ac.id/admission/enrollment-information  
+- Prosedur Enrollment: https://www.pradita.ac.id/admission/enrollment",0.9391,29.763,14.12,1689,406,False,False,False,True
+qwen3:1.7b,3,3,Admission,Simple,Bagaimana cara mendaftar masuk ke Pradita University?,"Untuk mendaftar ke Pradita University, calon mahasiswa dapat mengunjungi website resmi https://www.pradita.ac.id/admission/enrollment-information atau menghubungi email info@pradita.ac.id. Prosedur pendaftarannya meliputi: membeli dan mengisi formulir pendaftaran, menyerahkan dokumen ke bagian Admission, mengikuti Ujian Saringan Masuk (USM), menerima pengumuman hasil ujian (maksimal 2 minggu), menandatangani Letter of Offering (LOO), membayar commitment fee, dan melakukan daftar ulang.","Cara mendaftar masuk ke Pradita University adalah sebagai berikut:
+
+1. **Membeli dan mengisi Formulir Pendaftaran**  
+   - Kunjungi website pendaftaran: [https://www.pradita.ac.id/admission/enrollment-information](https://www.pradita.ac.id/admission/enrollment-information)  
+   - Isi formulir dengan data pribadi, alamat, dan informasi pendidikan.
+
+2. **Menyerahkan dokumen dan data yang dibutuhkan ke bagian Admission**  
+   - Kumpulkan dokumen seperti surat pengantar, surat keterangan kependudukan, dan rapor.
+
+3. **Mengikuti ujian saringan masuk (USM)**  
+   - Ujian dijadwalkan oleh education counsellor secara online. Mata pelajaran: Matematika, Logika, dan Bahasa Inggris.
+
+4. **Pengumuman hasil ujian**  
+   - Paling lambat 2 minggu setelah ujian.
+
+5. **Pengiriman dan penandatanganan Letter of Offering (LOO)**  
+   - Setelah lulus ujian, diberikan LOO sesuai program studi yang diminati.
+
+6. **Membayar commitment fee**  
+   - Bayar dana konfirmasi sebelum daftar ulang.
+
+7. **Daftar ulang dan menjadi bagian dari Pradita University**  
+   - Setelah pembayaran, daftar ulang dan mulai mengikuti program studi.
+
+**Catatan:**  
+- Untuk informasi lebih lanjut, kunjungi website pendaftaran atau hubungi email: info@pradita.ac.id.",0.9348,27.553,13.86,1689,372,False,False,False,True
+qwen3:1.7b,4,1,Financial,Simple,Berapa harga biaya kuliah per semester untuk program Information Technology & Business Information System di Pradita University?,"Biaya kuliah per semester untuk program Information Technology & Business Information System adalah Rp 7.500.000 (BPP), ditambah Rp 350.000 per SKS (untuk 20 SKS = Rp 7.000.000), dan Student Service Rp 750.000. Total keseluruhan per semester bisa mencapai sekitar Rp 15.250.000, belum termasuk uang pangkal di awal.","Berdasarkan konteks, harga biaya kuliah per semester untuk program **Information Technology & Business Information System** adalah **Rp 15.250.000,-**.",0.9395,12.051,16.53,2629,41,False,False,False,True
+qwen3:1.7b,4,2,Financial,Simple,Berapa harga biaya kuliah per semester untuk program Information Technology & Business Information System di Pradita University?,"Biaya kuliah per semester untuk program Information Technology & Business Information System adalah Rp 7.500.000 (BPP), ditambah Rp 350.000 per SKS (untuk 20 SKS = Rp 7.000.000), dan Student Service Rp 750.000. Total keseluruhan per semester bisa mencapai sekitar Rp 15.250.000, belum termasuk uang pangkal di awal.","Berdasarkan konteks, harga biaya kuliah per semester untuk program **Information Technology & Business Information System** adalah **Rp 15.250.000,-**.",0.9395,12.911,13.66,2629,42,False,False,False,True
+qwen3:1.7b,4,3,Financial,Simple,Berapa harga biaya kuliah per semester untuk program Information Technology & Business Information System di Pradita University?,"Biaya kuliah per semester untuk program Information Technology & Business Information System adalah Rp 7.500.000 (BPP), ditambah Rp 350.000 per SKS (untuk 20 SKS = Rp 7.000.000), dan Student Service Rp 750.000. Total keseluruhan per semester bisa mencapai sekitar Rp 15.250.000, belum termasuk uang pangkal di awal.","Berdasarkan konteks, harga biaya kuliah per semester untuk program **Information Technology & Business Information System** adalah **Rp 15.250.000,-**.",0.9395,11.532,14.92,2629,42,False,False,False,True
+qwen3:1.7b,5,1,Facilities,Simple,Apa saja fasilitas yang tersedia di kampus Pradita?,"Pradita University menyediakan berbagai fasilitas kampus yang lengkap, antara lain: ruang kelas berkapasitas 50-80 orang (dilengkapi AC, LCD, dan sound system), laboratorium komputer, studio green screen, studio e-learning, auditorium berkapasitas lebih dari 350 kursi, perpustakaan dengan koleksi lebih dari 2.000 buku, fasilitas Student Club (sarana olahraga dan aktivitas peminatan), koneksi Wi-Fi berkecepatan tinggi, serta lingkungan kampus hijau (green environment) dengan taman dan danau di kawasan Summarecon Serpong. Selain itu, tersedia pula Smart Class, Podcast Room, kantin berstandar foodcourt, dan student lounge.","Tabel fasilitas yang tersedia di kampus Pradita University:
+
+| Fasilitas | Detail |
+|------------|--------|
+| Gedung kampus | Ruang kelas (50-80 orang), lab komputer, studio green screen, studio e-learning, auditorium, perpustakaan, student club, wi-fi, taman, danau |
+| Fasilitas asrama | 382 unit hunian, kolam renang, shuttle bus |
+| Fasilitas tambahan | Smart Class, Podcast Room, kantin foodcourt, student lounge, Laboratorium Laundry, Laboratorium Desain, lima ruang kelas baru, VR Room |
+
+Jumlah total fasilitas: **1.355** (termasuk asrama, kantin, dan tambahan).",0.9241,16.92,16.87,1868,177,False,False,False,True
+qwen3:1.7b,5,2,Facilities,Simple,Apa saja fasilitas yang tersedia di kampus Pradita?,"Pradita University menyediakan berbagai fasilitas kampus yang lengkap, antara lain: ruang kelas berkapasitas 50-80 orang (dilengkapi AC, LCD, dan sound system), laboratorium komputer, studio green screen, studio e-learning, auditorium berkapasitas lebih dari 350 kursi, perpustakaan dengan koleksi lebih dari 2.000 buku, fasilitas Student Club (sarana olahraga dan aktivitas peminatan), koneksi Wi-Fi berkecepatan tinggi, serta lingkungan kampus hijau (green environment) dengan taman dan danau di kawasan Summarecon Serpong. Selain itu, tersedia pula Smart Class, Podcast Room, kantin berstandar foodcourt, dan student lounge.","Berdasarkan konteks, fasilitas yang tersedia di kampus Pradita University meliputi:
+
+### FASILITAS KAMPUS
+- **Ruang kelas** (50-80 orang, AC, LCD, sound system)
+- **Lab komputer**
+- **Studio green screen**
+- **Studio e-learning**
+- **Auditorium** (lebih dari 350 kursi)
+- **Perpustakaan** (lebih dari 2000 buku)
+- **Fasilitas Student Club** (olahraga hingga peminatan)
+- **Wi-Fi high-speed**
+- **Taman dan danau** (green environment)
+
+### FASILITAS ASRAMA & TEMPAT TINGGAL
+- **Cluster Alloggio** (382 unit, harga Rp 1.500.000 - Rp 2.000.000/bulan)
+- **Kolam renang**
+- **Shuttle bus kampus**
+
+### FASILITAS LAINNYA
+- **Smart Class & Podcast Room**
+- **Kantin berstandar foodcourt**
+- **Student Lounge**
+- **Laboratorium Laundry**
+- **Laboratorium Desain**
+- **Ruang kelas baru (5 ruang)**
+- **VR Room**
+
+**Total fasilitas:** 15 fasilitas.",0.9133,23.088,13.69,1868,302,False,False,False,True
+qwen3:1.7b,5,3,Facilities,Simple,Apa saja fasilitas yang tersedia di kampus Pradita?,"Pradita University menyediakan berbagai fasilitas kampus yang lengkap, antara lain: ruang kelas berkapasitas 50-80 orang (dilengkapi AC, LCD, dan sound system), laboratorium komputer, studio green screen, studio e-learning, auditorium berkapasitas lebih dari 350 kursi, perpustakaan dengan koleksi lebih dari 2.000 buku, fasilitas Student Club (sarana olahraga dan aktivitas peminatan), koneksi Wi-Fi berkecepatan tinggi, serta lingkungan kampus hijau (green environment) dengan taman dan danau di kawasan Summarecon Serpong. Selain itu, tersedia pula Smart Class, Podcast Room, kantin berstandar foodcourt, dan student lounge.","Berdasarkan konteks, fasilitas yang tersedia di kampus Pradita University meliputi:
+
+### FASILITAS KAMPUS
+- **Ruang kelas** (50-80 orang, AC, LCD, sound system)
+- **Lab komputer**
+- **Studio green screen**
+- **Studio e-learning**
+- **Auditorium** (lebih dari 350 kursi)
+- **Perpustakaan** (lebih dari 2000 buku)
+- **Fasilitas Student Club** (olahraga hingga peminatan)
+- **Wi-Fi high-speed**
+- **Taman dan danau** (green environment)
+
+### FASILITAS ASRAMA DAN TEMPAT TINGGAL
+- **Cluster Alloggio** (382 unit, harga sewa Rp 1.500.000 - Rp 2.000.000/bulan)
+- **Kolam renang**
+- **Shuttle bus kampus**
+
+### FASILITAS LAINNYA
+- **Smart Class**
+- **Podcast Room**
+- **Kantin berstandar foodcourt**
+- **Student Lounge**
+- **Laboratorium Laundry**
+- **Laboratorium Desain**
+- **Ruang kelas baru**
+- **VR Room**
+
+**Total fasilitas:** 15 fasilitas.",0.9088,20.77,15.09,1868,302,False,False,False,True
+qwen3:1.7b,6,1,Financial,Simple,Apakah ada beasiswa yang tersedia di Pradita University?,"Ya, Pradita University menyediakan beasiswa berupa keringanan biaya kuliah melalui tiga jalur, yaitu: (1) Jalur Ujian Saringan Masuk (USM) dengan materi Matematika, Logika, dan Bahasa Inggris secara online; (2) Jalur Rapor dengan menyerahkan nilai rapor sesuai kriteria seleksi; dan (3) Jalur Prestasi akademik maupun non-akademik tingkat nasional atau internasional dengan menyerahkan sertifikat, medali, atau piala. Pendaftaran dapat diakses melalui https://www.pradita.ac.id/admission/enrollment-information atau email info@pradita.ac.id.","Ya, ada beasiswa tersedia di Pradita University melalui tiga jalur: Jalur Ujian Saringan Masuk (USM), Jalur Rapor, dan Jalur Prestasi.",0.9552,9.916,17.26,2091,45,False,False,False,True
+qwen3:1.7b,6,2,Financial,Simple,Apakah ada beasiswa yang tersedia di Pradita University?,"Ya, Pradita University menyediakan beasiswa berupa keringanan biaya kuliah melalui tiga jalur, yaitu: (1) Jalur Ujian Saringan Masuk (USM) dengan materi Matematika, Logika, dan Bahasa Inggris secara online; (2) Jalur Rapor dengan menyerahkan nilai rapor sesuai kriteria seleksi; dan (3) Jalur Prestasi akademik maupun non-akademik tingkat nasional atau internasional dengan menyerahkan sertifikat, medali, atau piala. Pendaftaran dapat diakses melalui https://www.pradita.ac.id/admission/enrollment-information atau email info@pradita.ac.id.","Ya, ada beasiswa yang tersedia di Pradita University melalui tiga jalur:  
+1. Jalur Ujian Saringan Masuk (USM)  
+2. Jalur Rapor  
+3. Jalur Prestasi  
+
+Jalur USM mengikuti ujian Matematika, Logika, dan Bahasa Inggris. Jalur Rapor mengikuti seleksi dengan rapor. Jalur Prestasi mengikuti seleksi dengan penghargaan nasional atau internasional.",0.9671,9.118,13.26,2091,110,False,False,False,True
+qwen3:1.7b,6,3,Financial,Simple,Apakah ada beasiswa yang tersedia di Pradita University?,"Ya, Pradita University menyediakan beasiswa berupa keringanan biaya kuliah melalui tiga jalur, yaitu: (1) Jalur Ujian Saringan Masuk (USM) dengan materi Matematika, Logika, dan Bahasa Inggris secara online; (2) Jalur Rapor dengan menyerahkan nilai rapor sesuai kriteria seleksi; dan (3) Jalur Prestasi akademik maupun non-akademik tingkat nasional atau internasional dengan menyerahkan sertifikat, medali, atau piala. Pendaftaran dapat diakses melalui https://www.pradita.ac.id/admission/enrollment-information atau email info@pradita.ac.id.","Ya, ada beasiswa tersedia di Pradita University melalui tiga jalur:  
+1. Jalur Ujian Saringan Masuk (USM)  
+2. Jalur Rapor  
+3. Jalur Prestasi  
+
+Jumlah jam kuliah tidak disebutkan dalam konteks.",0.961,5.203,14.67,2091,66,False,False,False,True
+qwen3:1.7b,7,1,Schedule,Simple,Kapan jadwal kuliah program Informatika semester 2 pada hari Senin?,"Jadwal kuliah program Informatika (INF) semester 2 pada hari Senin mencakup beberapa mata kuliah seperti Interaksi Manusia dan Komputer (08.25-11.05), Sistem Basis Data (13.55-15.40), dan Lab. Sistem Basis Data (15.45-17.30) yang diampu oleh Theresia Herlina, S.Kom., M.T.","Berikut adalah jadwal kuliah program Informatika semester II pada hari Senin:
+
+| Hari       | Jam         | Mata Kuliah             | Kode Mata Kuliah | SKS | Kelas | Ruang     | Dosen         |
+|------------|-------------|-------------------------|------------------|-----|-------|-----------|----------------|
+| Senin       | 08.25 - 11.05 | Interaksi Manusia dan Komputer | IS31713         | 3   | A+B     | A306       | Theresia Herlina, S.Kom., M.T |
+| Senin       | 13.55 - 15.40 | Sistem Basis Data         | IS31012         | 2   | A      | A216       | Theresia Herlina, S.Kom., M.T |
+| Senin       | 15.45 - 17.30 | Lab. Sistem Basis Data     | IS31021         | 1   | A      | A216       | Theresia Herlina, S.Kom., M.T |",0.9287,16.979,17.73,896,256,False,False,False,True
+qwen3:1.7b,7,2,Schedule,Simple,Kapan jadwal kuliah program Informatika semester 2 pada hari Senin?,"Jadwal kuliah program Informatika (INF) semester 2 pada hari Senin mencakup beberapa mata kuliah seperti Interaksi Manusia dan Komputer (08.25-11.05), Sistem Basis Data (13.55-15.40), dan Lab. Sistem Basis Data (15.45-17.30) yang diampu oleh Theresia Herlina, S.Kom., M.T.","Jadwal kuliah Program Studi Informatika Semester II pada hari Senin adalah sebagai berikut:
+
+- **Senin, 08.25 - 11.05**: Mata kuliah *Interaksi Manusia dan Komputer* (IS31713), SKS 3, Kelas A+B, Ruang A306, Dosen Theresia Herlina, S.Kom., M.T.
+- **Senin, 13.55 - 15.40**: Mata kuliah *Sistem Basis Data* (IS31012), SKS 2, Kelas A, Ruang A216, Dosen Theresia Herlina, S.Kom., M.T.
+- **Senin, 15.45 - 17.30**: Mata kuliah *Lab. Sistem Basis Data* (IS31021), SKS 1, Kelas A, Ruang A216, Dosen Theresia Herlina, S.Kom., M.T.",0.9314,16.508,14.81,896,233,False,False,False,True
+qwen3:1.7b,7,3,Schedule,Simple,Kapan jadwal kuliah program Informatika semester 2 pada hari Senin?,"Jadwal kuliah program Informatika (INF) semester 2 pada hari Senin mencakup beberapa mata kuliah seperti Interaksi Manusia dan Komputer (08.25-11.05), Sistem Basis Data (13.55-15.40), dan Lab. Sistem Basis Data (15.45-17.30) yang diampu oleh Theresia Herlina, S.Kom., M.T.","Jadwal kuliah Program Studi Informatika semester II pada hari Senin adalah sebagai berikut:
+
+- **Senin, 08.25 - 11.05**: Mata kuliah *Interaksi Manusia dan Komputer* (IS31713), SKS 3, Kelas A+B, Ruang A306, Dosen Theresia Herlina, S.Kom., M.T.
+- **Senin, 13.55 - 15.40**: Mata kuliah *Sistem Basis Data* (IS31012), SKS 2, Kelas A, Ruang A216, Dosen Theresia Herlina, S.Kom., M.T.
+- **Senin, 15.45 - 17.30**: Mata kuliah *Lab. Sistem Basis Data* (IS31021), SKS 1, Kelas A, Ruang A216, Dosen Theresia Herlina, S.Kom., M.T.",0.9328,14.955,16.3,896,233,False,False,False,True
+qwen3:1.7b,8,1,Institutional,Simple,Apa visi dan misi Pradita University?,Visi Pradita University adalah menjadi perguruan tinggi berwawasan global yang mampu mencetak lulusan berbudi pekerti luhur dan berkompetensi di bidangnya. Misinya mencakup: mendidik mahasiswa dengan prinsip integritas dan berpikir kritis; menyelenggarakan pendidikan tinggi dengan sarana terkini; mengembangkan penelitian tepat guna; dan melakukan pengabdian masyarakat.,"**Visi Pradita University:**  
+Menjadi perguruan tinggi berwajasan global yang mampu mencetak lulusan berbudi pekerti luhur dan berkompetensi di bidangnya.
+
+**Misi Pradita University:**  
+1. Mendidik mahasiswa dengan prinsip integritas, disiplin, berpikir kritis, bertanggung jawab, dan menghormati keberagaman.  
+2. Menyelenggarakan kegiatan pendidikan tinggi dengan sarana dan lingkungan belajar yang efektif, efisien, dan terkini sesuai dengan perkembangan global.  
+3. Mengembangkan penelitian tepat guna yang berkontribusi positif bagi industri dan masyarakat.  
+4. Melakukan pengabdian masyarakat untuk membentuk lulusan yang memiliki kepedulian sosial.",0.9462,17.857,16.81,1824,200,False,False,False,True
+qwen3:1.7b,8,2,Institutional,Simple,Apa visi dan misi Pradita University?,Visi Pradita University adalah menjadi perguruan tinggi berwawasan global yang mampu mencetak lulusan berbudi pekerti luhur dan berkompetensi di bidangnya. Misinya mencakup: mendidik mahasiswa dengan prinsip integritas dan berpikir kritis; menyelenggarakan pendidikan tinggi dengan sarana terkini; mengembangkan penelitian tepat guna; dan melakukan pengabdian masyarakat.,"**Visi Pradita University:**  
+Menjadi perguruan tinggi berwawasan global yang mampu mencetak lulusan berbudi pekerti luhur dan berkompetensi di bidangnya.
+
+**Misi Pradita University:**  
+1. Mendidik mahasiswa dengan prinsip integritas, disiplin, berpikir kritis, bertanggung jawab, dan menghormati keberagaman.  
+2. Menyelenggarakan kegiatan pendidikan tinggi dengan sarana dan lingkungan belajar yang efektif, efisien, dan terkini sesuai dengan perkembangan global.  
+3. Mengembangkan penelitian tepat guna yang berkontribusi positif bagi industri dan masyarakat.  
+4. Melakukan pengabdian masyarakat untuk membentuk lulusan yang memiliki kepedulian sosial.",0.9474,14.959,13.95,1824,200,False,False,False,True
+qwen3:1.7b,8,3,Institutional,Simple,Apa visi dan misi Pradita University?,Visi Pradita University adalah menjadi perguruan tinggi berwawasan global yang mampu mencetak lulusan berbudi pekerti luhur dan berkompetensi di bidangnya. Misinya mencakup: mendidik mahasiswa dengan prinsip integritas dan berpikir kritis; menyelenggarakan pendidikan tinggi dengan sarana terkini; mengembangkan penelitian tepat guna; dan melakukan pengabdian masyarakat.,"**Visi Pradita University:**  
+Menjadi perguruan tinggi berwawasan global yang mampu mencetak lulusan berbudi pekerti luhur dan berkompetensi di bidangnya.
+
+**Misi Pradita University:**  
+1. Mendidik mahasiswa dengan prinsip integritas, disiplin, berpikir kritis, bertanggung jawab, dan menghormati keberagaman.  
+2. Menyelenggarakan kegiatan pendidikan tinggi dengan sarana dan lingkungan belajar yang efektif, efisien, dan terkini sesuai dengan perkembangan global.  
+3. Mengembangkan penelitian tepat guna yang berkontribusi positif bagi industri dan masyarakat.  
+4. Melakukan pengabdian masyarakat untuk membentuk lulusan yang memiliki kepedulian sosial.",0.9474,13.568,15.38,1824,200,False,False,False,True
+qwen3:1.7b,9,1,Contact,Simple,Bagaimana cara menghubungi Pradita University?,"Pradita University dapat dihubungi melalui email resmi info@pradita.ac.id, website https://www.pradita.ac.id, telepon 021 5568 9999, WhatsApp 0815 1300 9999, dan Instagram @pradita.info.","Maaf sobat, saya tidak memiliki informasi tentang cara menghubungi Pradita University secara detail. Informasi kontak tersedia dalam dokumen berikut:
+
+- Email: info@pradita.ac.id
+- Website: https://www.pradita.ac.id
+- Telepon: 021 5568 9999
+- WhatsApp: 0815 1300 9999
+- Instagram: @pradita.info
+- LPPM: lppm@pradita.ac.id (jam layanan Senin-Jumat 08.00-17.00; Sabtu dan Minggu tutup)",0.9478,14.084,16.99,1716,148,True,False,False,True
+qwen3:1.7b,9,2,Contact,Simple,Bagaimana cara menghubungi Pradita University?,"Pradita University dapat dihubungi melalui email resmi info@pradita.ac.id, website https://www.pradita.ac.id, telepon 021 5568 9999, WhatsApp 0815 1300 9999, dan Instagram @pradita.info.","Untuk menghubungi Pradita University, dapat dilakukan melalui berbagai cara berikut:
+
+1. **Email**: info@pradita.ac.id  
+2. **Website**: https://www.pradita.ac.id  
+3. **Telepon**: 021 5568 9999  
+4. **WhatsApp**: 0815 1300 9999  
+5. **LPPM**: lppm@pradita.ac.id (jam layanan Senin-Jumat 08.00-17.00; Sabtu dan Minggu tutup)  
+
+Jawaban: **Email, website, telepon, WhatsApp, dan LPPM**.",0.9486,12.351,13.8,1716,158,False,False,False,True
+qwen3:1.7b,9,3,Contact,Simple,Bagaimana cara menghubungi Pradita University?,"Pradita University dapat dihubungi melalui email resmi info@pradita.ac.id, website https://www.pradita.ac.id, telepon 021 5568 9999, WhatsApp 0815 1300 9999, dan Instagram @pradita.info.","Untuk menghubungi Pradita University, dapat mengunjungi website resmi: https://www.pradita.ac.id, atau menghubungi via email: info@pradita.ac.id.",0.9578,3.408,15.27,1716,43,False,False,False,True
+qwen3:1.7b,10,1,Financial,Simple,Berapa biaya kuliah per semester untuk program Business Management & Accounting di Pradita University?,"Biaya kuliah per semester untuk program Business Management & Accounting adalah BPP sebesar Rp 6.500.000, biaya per SKS Rp 350.000 (misal 20 SKS = Rp 7.000.000), dan Student Service Rp 750.000. Sehingga total per semester sekitar Rp 14.250.000 (belum termasuk uang pangkal di awal).","**Biaya kuliah per semester untuk program Business Management & Accounting di Pradita University adalah Rp 14.250.000,-.**",0.9,10.426,14.06,2626,35,False,False,False,True
+qwen3:1.7b,10,2,Financial,Simple,Berapa biaya kuliah per semester untuk program Business Management & Accounting di Pradita University?,"Biaya kuliah per semester untuk program Business Management & Accounting adalah BPP sebesar Rp 6.500.000, biaya per SKS Rp 350.000 (misal 20 SKS = Rp 7.000.000), dan Student Service Rp 750.000. Sehingga total per semester sekitar Rp 14.250.000 (belum termasuk uang pangkal di awal).","Biaya kuliah per semester untuk program Business Management & Accounting di Pradita University adalah **Rp 14.250.000,-**.",0.9071,12.655,13.46,2626,35,False,False,False,True
+qwen3:1.7b,10,3,Financial,Simple,Berapa biaya kuliah per semester untuk program Business Management & Accounting di Pradita University?,"Biaya kuliah per semester untuk program Business Management & Accounting adalah BPP sebesar Rp 6.500.000, biaya per SKS Rp 350.000 (misal 20 SKS = Rp 7.000.000), dan Student Service Rp 750.000. Sehingga total per semester sekitar Rp 14.250.000 (belum termasuk uang pangkal di awal).","Biaya kuliah per semester untuk program Business Management & Accounting di Pradita University adalah **Rp 14.250.000,-**.",0.9071,10.671,15.11,2626,35,False,False,False,True
+qwen3:1.7b,11,1,Analytical,Complex,Bandingkan keunggulan program studi Teknik Informatika dengan Sistem Informasi di Pradita University dari sisi kurikulum dan prospek karir.,"Teknik Informatika dan Sistem Informasi di Pradita University keduanya merupakan program di bidang teknologi digital. Teknik Informatika lebih berfokus pada pengembangan perangkat lunak, algoritma, dan rekayasa sistem komputer. Sistem Informasi lebih berorientasi pada integrasi teknologi informasi dengan proses bisnis organisasi. Keduanya menyiapkan lulusan untuk industri teknologi dengan pendekatan yang berbeda: Informatika lebih teknis-engineering, SI lebih business-technology oriented.","**Jawaban:**
+
+**Perbandingan Keunggulan Program Studi Teknik Informatika (Informatics) dan Sistem Informasi Bisnis (Business Information System) di Pradita University:**
+
+| **Kriteria**               | **Teknik Informatika (Informatics)**                          | **Sistem Informasi Bisnis (Business Information System)** |
+|-----------------------------|---------------------------------------------------------------|------------------------------------------------------------|
+| **Kurikulum**               | Fokus pada teknologi komputer, AI, algoritma, dan sistem komputer. | Memadukan ilmu manajemen bisnis dengan teknologi informasi. |
+| **Keunggulan**             | Sangat kuat di bidang pengembangan perangkat lunak, AI, dan sistem komputer. | Menggabungkan ilmu manajemen bisnis dengan teknologi informasi. |
+| **Prospek Karir**          | Software engineer, pengembang aplikasi, spesialis AI/Machine Learning, data scientist. | System analyst, IT project manager, ERP consultant, business analyst, IT auditor. |
+| **Pengalaman Praktik**      | Didukung oleh kemitraan kontraktor dan developer terkemuka.            | Didukung oleh kemitraan perusahaan untuk menghadirkan pengalaman kerja nyata. |
+| **Fokus**                  | Era transformasi digital dan teknologi informasi.                    | Efisiensi proses bisnis korporat melalui sistem IT.            |
+
+**Kesimpulan:**  
+Teknik Informatika fokus pada teknologi dan AI, sementara Sistem Informasi Bisnis menggabungkan ilmu manajemen bisnis dengan teknologi informasi. Keduanya memiliki keunggulan masing-masing, tetapi teknik Informatika lebih terkini dan berorientasi pada teknologi, sedangkan Sistem Informasi Bisnis lebih berfokus pada efisiensi bisnis.",0.929,38.899,13.64,2072,427,False,False,False,True
+qwen3:1.7b,11,2,Analytical,Complex,Bandingkan keunggulan program studi Teknik Informatika dengan Sistem Informasi di Pradita University dari sisi kurikulum dan prospek karir.,"Teknik Informatika dan Sistem Informasi di Pradita University keduanya merupakan program di bidang teknologi digital. Teknik Informatika lebih berfokus pada pengembangan perangkat lunak, algoritma, dan rekayasa sistem komputer. Sistem Informasi lebih berorientasi pada integrasi teknologi informasi dengan proses bisnis organisasi. Keduanya menyiapkan lulusan untuk industri teknologi dengan pendekatan yang berbeda: Informatika lebih teknis-engineering, SI lebih business-technology oriented.","### Perbandingan Keunggulan Program Studi Teknologi Informasi (Informatics) dan Sistem Informasi Bisnis (Business Information System) di Pradita University
+
+| **Aspek**               | **Teknologi Informasi (Informatics)**                          | **Sistem Informasi Bisnis (Business Information System)** |
+|--------------------------|---------------------------------------------------------------|------------------------------------------------------------|
+| **Kurikulum**            | Fokus pada pengembangan perangkat lunak (software engineering), AI, algoritma, dan rekayasa sistem komputer. | Memadukan ilmu manajemen bisnis dengan teknologi informasi. |
+| **Prospek Karir**        | Software engineer, pengembang aplikasi, spesialis AI/Machine Learning, data scientist. | System analyst, IT project manager, ERP consultant, business analyst, IT auditor. |
+| **Keunggulan**           | Sangat kuat di bidang teknologi informasi dan AI.               | Menggabungkan ilmu manajemen bisnis dengan teknologi informasi. |
+| **Pengalaman Praktik**    | Dukung pengembangan perangkat lunak dan algoritma.                | Dukung pengembangan sistem IT untuk meningkatkan efisiensi bisnis. |
+
+**Kesimpulan:**  
+Teknologi Informasi memiliki keunggulan lebih dalam bidang teknologi dan AI, sementara Sistem Informasi Bisnis lebih fokus pada integrasi manajemen bisnis dengan teknologi informasi. Keduanya memiliki prospek karir yang sangat menarik, tetapi fokusnya berbeda.",0.9161,33.302,13.58,2072,354,False,False,False,True
+qwen3:1.7b,11,3,Analytical,Complex,Bandingkan keunggulan program studi Teknik Informatika dengan Sistem Informasi di Pradita University dari sisi kurikulum dan prospek karir.,"Teknik Informatika dan Sistem Informasi di Pradita University keduanya merupakan program di bidang teknologi digital. Teknik Informatika lebih berfokus pada pengembangan perangkat lunak, algoritma, dan rekayasa sistem komputer. Sistem Informasi lebih berorientasi pada integrasi teknologi informasi dengan proses bisnis organisasi. Keduanya menyiapkan lulusan untuk industri teknologi dengan pendekatan yang berbeda: Informatika lebih teknis-engineering, SI lebih business-technology oriented.","### Perbandingan Keunggulan Program Studi Teknik Informatika dan Sistem Informasi di Pradita University
+
+| **Aspek**               | **Teknik Informatika**                                                                 | **Sistem Informasi**                                                                 |
+|--------------------------|----------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------|
+| **Kurikulum**            | Fokus pada pengembangan perangkat lunak (software engineering), AI, algoritma, dan rekayasa sistem komputer. | Memadukan ilmu manajemen bisnis dengan teknologi informasi.                         |
+| **Prospek Karir**        | Software engineer, pengembang aplikasi, spesialis AI/Machine Learning, data scientist.         | System analyst, IT project manager, ERP consultant, business analyst, IT auditor. |
+| **Keunggulan**           | Sangat kuat di bidang teknologi informasi dan AI.                                           | Berfokus pada integrasi manajemen bisnis dengan teknologi informasi.                   |
+| **Pengalaman Praktik**   | Dukung pengembangan perangkat lunak dan penggunaan AI.                                         | Dukung pengembangan sistem IT untuk meningkatkan efisiensi bisnis.                   |
+
+**Kesimpulan:**  
+Teknik Informatika memiliki keunggulan lebih dalam bidang teknologi dan AI, sementara Sistem Informasi lebih fokus pada integrasi manajemen bisnis dengan teknologi informasi. Keduanya memiliki prospek karir yang sangat baik, tetapi fokusnya berbeda.",0.9298,28.597,14.99,2072,335,False,False,False,True
+qwen3:1.7b,12,1,Analytical,Complex,Jelaskan keunggulan utama Pradita University dibandingkan perguruan tinggi lain berdasarkan pendekatan pembelajaran dan fasilitas yang dimiliki.,"Pradita University memiliki beberapa keunggulan: (1) Conceptual Study + Action Learning yang memadukan teori dan praktik lapangan; (2) Real Case, Real Experience melalui kemitraan industri; (3) pengajar kombinasi akademisi dan praktisi aktif; (4) Direct Access to Industry; (5) Holistic Learning Infrastructure di kawasan Summarecon Serpong seluas ratusan hektar. Fasilitas mencakup auditorium, lab komputer, studio, asrama, dan sport court.","**Keunggulan Utama Pradita University:**
+
+1. **Pembelajaran Praktis dan Relevan:**  
+   Pradita mengintegrasikan kurikulum akademis dengan kebutuhan industri, melalui program SUAR dan PIJAR yang menggabungkan praktisi dan akademisi. Mahasiswa mendapatkan pengalaman kerja nyata melalui kolaborasi dengan mitra perusahaan.
+
+2. **Fasilitas dan Lokasi:**  
+   Kampus berada di Summarecon Serpong, yang menjadi ""living laboratory"" dengan fasilitas lengkap, kawasan bisnis, dan infrastruktur modern. Ini memungkinkan mahasiswa berinteraksi langsung dengan dunia kerja.
+
+3. **Kolaborasi dengan Mitra dan Universitas Internasional:**  
+   Pradita bekerja dengan mitra seperti Monash University, MILA University, dan berpartisipasi dalam program studi internasional, memperluas jaringan akademik dan peluang studi lanjut.
+
+4. **Pendidikan Holistik:**  
+   Program Studi di Pradita fokus pada pembelajaran holistik, menggabungkan teori, praktik, dan pengalaman kerja nyata, sehingga mahasiswa siap untuk menghadapi dunia kerja.
+
+5. **Kemudahan Akses dan Kepatuhan:**  
+   Pradita diakui sebagai ""Enterprise University"" oleh Kemdikbud, dengan sumber publikasi ilmiah yang tersedia, menunjukkan kualitas akademik dan kerja sama dengan institusi terkemuka.
+
+**Kesimpulan:**  
+Pradita University berbeda dari perguruan tinggi lain dengan pendekatan pembelajaran praktis, fasilitas modern, kolaborasi mitra, dan fokus pada pengalaman kerja nyata.",0.8989,33.722,15.73,1944,418,False,False,False,True
+qwen3:1.7b,12,2,Analytical,Complex,Jelaskan keunggulan utama Pradita University dibandingkan perguruan tinggi lain berdasarkan pendekatan pembelajaran dan fasilitas yang dimiliki.,"Pradita University memiliki beberapa keunggulan: (1) Conceptual Study + Action Learning yang memadukan teori dan praktik lapangan; (2) Real Case, Real Experience melalui kemitraan industri; (3) pengajar kombinasi akademisi dan praktisi aktif; (4) Direct Access to Industry; (5) Holistic Learning Infrastructure di kawasan Summarecon Serpong seluas ratusan hektar. Fasilitas mencakup auditorium, lab komputer, studio, asrama, dan sport court.","Pradita University memiliki keunggulan utama berupa pendekatan pembelajaran yang fokus pada **konsep Enterprise University**, yang menggabungkan **teori akademik dengan pengalaman kerja nyata** melalui kolaborasi dengan mitra perusahaan, program *SUAR* dan *PIJAR*, serta **living laboratory** di kawasan Summarecon Serpong. Fasilitasnya juga menunjang pembelajaran holistik, dengan kampus yang dilengkapi fasilitas publik dan infrastruktur kampus yang modern. Dengan demikian, mahasiswa mendapatkan pengalaman kerja nyata, pelatihan praktis, dan integrasi dengan dunia industri.",0.931,12.775,13.19,1944,158,False,False,False,True
+qwen3:1.7b,12,3,Analytical,Complex,Jelaskan keunggulan utama Pradita University dibandingkan perguruan tinggi lain berdasarkan pendekatan pembelajaran dan fasilitas yang dimiliki.,"Pradita University memiliki beberapa keunggulan: (1) Conceptual Study + Action Learning yang memadukan teori dan praktik lapangan; (2) Real Case, Real Experience melalui kemitraan industri; (3) pengajar kombinasi akademisi dan praktisi aktif; (4) Direct Access to Industry; (5) Holistic Learning Infrastructure di kawasan Summarecon Serpong seluas ratusan hektar. Fasilitas mencakup auditorium, lab komputer, studio, asrama, dan sport court.","Pradita University memiliki keunggulan utama dalam pendekatan pembelajaran dan fasilitas berikut:
+
+### Keunggulan Pembelajaran:
+1. **Conceptual Study, Action Learning**  
+   - Menggabungkan teori dan praktik, memastikan mahasiswa mendapatkan pengetahuan terkini dan relevan dengan dunia kerja.
+
+2. **Real Case, Real Experience**  
+   - Mahasiswa mendapatkan pengalaman kerja nyata melalui kolaborasi dengan mitra perusahaan dan program seperti SUAR dan PIJAR.
+
+3. **Experienced Academician x Active Practitioner**  
+   - Pengajar berasal dari dunia praktisi, memastikan materi kuliah relevan dengan kebutuhan industri.
+
+### Fasilitas:
+- **Living Laboratory**  
+  - Kawasan Summarecon Serpong menjadi lab praktik untuk studi dan aktivitas mahasiswa.
+- **Pradita Corporate Partner Lounge (PCPL)**  
+  - Kolaborasi dengan mitra korporat untuk magang, Kampus Mengajar, dan studi independen.
+
+### Kesimpulan:
+Pradita University berbeda dari perguruan tinggi lain dengan pendekatan pembelajaran praktis, kolaborasi industri, dan fasilitas yang mendukung pengalaman kerja nyata.",0.9209,19.719,15.28,1944,290,False,False,False,True
+qwen3:1.7b,13,1,Financial,Numerical,"Jika biaya per SKS adalah Rp 500.000 dan mahasiswa mengambil rata-rata 20 SKS per semester selama 8 semester, berapa total biaya studi keseluruhan?",Total biaya studi = Rp 500.000 x 20 SKS x 8 semester = Rp 80.000.000. Namun biaya aktual per SKS di Pradita University dapat bervariasi. Silakan hubungi kampus untuk informasi biaya resmi terkini.,"Berdasarkan konteks, biaya per SKS adalah Rp 500.000. Mahasiswa mengambil rata-rata 20 SKS per semester selama 8 semester.
+
+Total biaya studi keseluruhan = Biaya per SKS × Jumlah SKS = Rp 500.000 × (20 SKS × 8 semester) = Rp 80.000.000.
+
+Jawaban: Rp 80.000.000.",0.9219,20.998,12.79,2599,117,False,False,False,True
+qwen3:1.7b,13,2,Financial,Numerical,"Jika biaya per SKS adalah Rp 500.000 dan mahasiswa mengambil rata-rata 20 SKS per semester selama 8 semester, berapa total biaya studi keseluruhan?",Total biaya studi = Rp 500.000 x 20 SKS x 8 semester = Rp 80.000.000. Namun biaya aktual per SKS di Pradita University dapat bervariasi. Silakan hubungi kampus untuk informasi biaya resmi terkini.,"Total biaya studi keseluruhan dapat dihitung dengan rumus:
+
+$$
+\text{Total Biaya Studi} = \text{Biaya Per SKS} \times \text{Jumlah SKS Per Semester} \times \text{Jumlah Semester}
+$$
+
+Diketahui:
+- Biaya per SKS = Rp 500.000
+- Jumlah SKS per semester = 20
+- Jumlah semester = 8
+
+Maka:
+
+$$
+\text{Total Biaya Studi} = 500.000 \times 20 \times 8 = 8.000.000
+$$
+
+Jadi, total biaya studi keseluruhan adalah **Rp 8.000.000**.",0.9064,14.368,13.15,2599,178,False,False,False,True
+qwen3:1.7b,13,3,Financial,Numerical,"Jika biaya per SKS adalah Rp 500.000 dan mahasiswa mengambil rata-rata 20 SKS per semester selama 8 semester, berapa total biaya studi keseluruhan?",Total biaya studi = Rp 500.000 x 20 SKS x 8 semester = Rp 80.000.000. Namun biaya aktual per SKS di Pradita University dapat bervariasi. Silakan hubungi kampus untuk informasi biaya resmi terkini.,"Total biaya studi keseluruhan dapat dihitung dengan mengalikan biaya per SKS dengan jumlah SKS yang diambil selama 8 semester.
+
+- Biaya per SKS: Rp 500.000
+- Jumlah SKS per semester: 20 SKS
+- Jumlah semester: 8 semester
+
+Total biaya studi = 20 SKS/semester × 8 semester × Rp 500.000/SKS = Rp 80.000.000
+
+Jawaban: Rp 80.000.000.",0.9146,10.278,14.41,2599,136,False,False,False,True
+qwen3:1.7b,14,1,Schedule,Moderate,Apa saja mata kuliah yang diajarkan oleh Theresia Herlina di program Informatika?,"Berdasarkan jadwal perkuliahan Genap 2025/2026, Theresia Herlina, S.Kom., M.T. mengajar di program Informatika (INF) semester II, antara lain: Interaksi Manusia dan Komputer (Senin 08.25-11.05), Sistem Basis Data (Senin 13.55-15.40), dan Lab. Sistem Basis Data (Senin 15.45-17.30).","Berdasarkan konteks, mata kuliah yang diajarkan oleh Theresia Herlina di Program Studi Informatika adalah:
+
+1. Interaksi Manusia dan Komputer - IS31713 - 3 SKS - Kelas A+B - Ruang A306  
+2. Sistem Basis Data - IS31012 - 2 SKS - Kelas A - Ruang A216  
+3. Lab. Sistem Basis Data - IS31021 - 1 SKS - Kelas A - Ruang A216  
+
+Jumlah total SKS: 6 SKS.",0.9265,14.774,14.23,1333,138,False,False,False,True
+qwen3:1.7b,14,2,Schedule,Moderate,Apa saja mata kuliah yang diajarkan oleh Theresia Herlina di program Informatika?,"Berdasarkan jadwal perkuliahan Genap 2025/2026, Theresia Herlina, S.Kom., M.T. mengajar di program Informatika (INF) semester II, antara lain: Interaksi Manusia dan Komputer (Senin 08.25-11.05), Sistem Basis Data (Senin 13.55-15.40), dan Lab. Sistem Basis Data (Senin 15.45-17.30).","Berikut adalah mata kuliah yang diajarkan oleh Theresia Herlina di Program Studi Informatika:
+
+| Mata Kuliah               | SKS | Kelas |
+|---------------------------|-----|-------|
+| Interaksi Manusia dan Komputer | 3   | A+B   |
+| Sistem Basis Data          | 2   | A     |
+| Lab. Sistem Basis Data      | 1   | A     |",0.9173,7.641,13.83,1333,93,False,False,False,True
+qwen3:1.7b,14,3,Schedule,Moderate,Apa saja mata kuliah yang diajarkan oleh Theresia Herlina di program Informatika?,"Berdasarkan jadwal perkuliahan Genap 2025/2026, Theresia Herlina, S.Kom., M.T. mengajar di program Informatika (INF) semester II, antara lain: Interaksi Manusia dan Komputer (Senin 08.25-11.05), Sistem Basis Data (Senin 13.55-15.40), dan Lab. Sistem Basis Data (Senin 15.45-17.30).","Berikut adalah mata kuliah yang diajarkan oleh Theresia Herlina di Program Studi Informatika:
+
+| Mata Kuliah         | SKS | Kelas |
+|---------------------|-----|-------|
+| Interaksi Manusia dan Komputer | 3   | A+B   |
+| Sistem Basis Data     | 2   | A     |
+| Lab. Sistem Basis Data | 1   | A     |",0.9171,6.554,15.63,1333,92,False,False,False,True
+qwen3:1.7b,15,1,Facilities,Moderate,Apakah ada asrama atau tempat tinggal yang disediakan oleh Pradita University untuk mahasiswanya?,"Ya, Pradita University menyediakan fasilitas Student Boarding House District - Cluster Alloggio, yaitu hunian/asrama mahasiswa yang berlokasi di kawasan kampus Summarecon Serpong. Fasilitas ini dirancang untuk mendukung kebutuhan tempat tinggal mahasiswa selama masa studi.","Ya, Pradita University menyediakan asrama dan tempat tinggal mahasiswa, yaitu Student Boarding House District - Cluster Alloggio. Cluster Alloggio memiliki 382 unit hunian dengan harga sewa sebesar Rp 1.500.000,00 hingga Rp 2.000.000,00 per bulan, serta dilengkapi dengan fasilitas seperti kolam renang dan shuttle bus kampus.",0.9634,15.224,14.22,1941,107,False,False,False,True
+qwen3:1.7b,15,2,Facilities,Moderate,Apakah ada asrama atau tempat tinggal yang disediakan oleh Pradita University untuk mahasiswanya?,"Ya, Pradita University menyediakan fasilitas Student Boarding House District - Cluster Alloggio, yaitu hunian/asrama mahasiswa yang berlokasi di kawasan kampus Summarecon Serpong. Fasilitas ini dirancang untuk mendukung kebutuhan tempat tinggal mahasiswa selama masa studi.","Ya, Pradita University menyediakan asrama dan tempat tinggal mahasiswa dalam bentuk **Student Boarding House District - Cluster Alloggio**. Cluster Alloggio memiliki **382 unit hunian** dengan kisaran harga sewa **Rp 1.500.000,00 sampai Rp 2.000.000,00 per bulan, serta dilengkapi dengan fasilitas seperti kolam renang dan shuttle bus kampus.",0.9625,9.164,13.36,1941,110,False,False,False,True
+qwen3:1.7b,15,3,Facilities,Moderate,Apakah ada asrama atau tempat tinggal yang disediakan oleh Pradita University untuk mahasiswanya?,"Ya, Pradita University menyediakan fasilitas Student Boarding House District - Cluster Alloggio, yaitu hunian/asrama mahasiswa yang berlokasi di kawasan kampus Summarecon Serpong. Fasilitas ini dirancang untuk mendukung kebutuhan tempat tinggal mahasiswa selama masa studi.","Ya, Pradita University menyediakan asrama dan tempat tinggal mahasiswa dalam bentuk **Student Boarding House District - Cluster Alloggio**. Cluster Alloggio memiliki **382 unit hunian** dengan kisaran harga sewa **Rp 1.500.000,00 sampai Rp 2.000.000,00 per bulan, serta dilengkapi dengan fasilitas seperti kolam renang dan shuttle bus kampus.",0.9625,7.846,15.15,1941,110,False,False,False,True
+llama3.2:1b,1,1,Campus Info,Simple,Di mana lokasi kampus Pradita University?,"Pradita University memiliki dua kampus. Kampus utama (Gading Serpong) berlokasi di Scientia Business Park, Tower 1, Jalan Raya Boulevard Blok O/1, Summarecon Serpong, Kabupaten Tangerang, Banten 15810. Kampus Jakarta berlokasi di Menara Satu Building, Jl. Boulevard Raya LA 3 No.1, Sentra Kelapa Gading, Jakarta Utara, DKI Jakarta 14240.","Untuk mengetahui Lokasi Kampus Pradita University, kita dapat lihat dari informasi yang disediakan dalam Dokumen #1 dan #2:
+
+* Lokasi Kampus Jakarta Campus: Menara Satu Building, Jl. Boulevard Raya LA 3 No.1, Sentra Kelapa Gading, Jakarta Utara, DKI Jakarta 14240
+* Lokasi Kampus Gading Serpong Campus (Kampus Utama): Scientia Business Park, Tower 1, Jalan Raya Boulevard Blok O/1, Summarecon Serpong, Kabupaten Tangerang, Banten 15810
+
+Jadi, Lokasi Kampus Pradita University adalah Jakarta Campus dan Gading Serpong Campus.",0.9622,12.984,16.75,1279,156,False,False,False,True
+llama3.2:1b,1,2,Campus Info,Simple,Di mana lokasi kampus Pradita University?,"Pradita University memiliki dua kampus. Kampus utama (Gading Serpong) berlokasi di Scientia Business Park, Tower 1, Jalan Raya Boulevard Blok O/1, Summarecon Serpong, Kabupaten Tangerang, Banten 15810. Kampus Jakarta berlokasi di Menara Satu Building, Jl. Boulevard Raya LA 3 No.1, Sentra Kelapa Gading, Jakarta Utara, DKI Jakarta 14240.","Berikut adalah jawaban untuk pertanyaan tentang lokasi kampus Pradita University:
+
+**Jakarta Campus**
+Menara Satu Building
+Jl. Boulevard Raya LA 3 No.1, Sentra Kelapa Gading, Jakarta Utara, DKI Jakarta 14240
+
+**Gading Serpong Campus (Kampus Utama)**
+Scientia Business Park, Tower 1
+Jalan Raya Boulevard Blok O/1, Summarecon Serpong, Kabupaten Tangerang, Banten 15810",0.9701,7.483,17.5,1279,112,False,False,False,True
+llama3.2:1b,1,3,Campus Info,Simple,Di mana lokasi kampus Pradita University?,"Pradita University memiliki dua kampus. Kampus utama (Gading Serpong) berlokasi di Scientia Business Park, Tower 1, Jalan Raya Boulevard Blok O/1, Summarecon Serpong, Kabupaten Tangerang, Banten 15810. Kampus Jakarta berlokasi di Menara Satu Building, Jl. Boulevard Raya LA 3 No.1, Sentra Kelapa Gading, Jakarta Utara, DKI Jakarta 14240.","Berikut adalah jawaban untuk pertanyaan tentang lokasi kampus Pradita University:
+
+Lokasi kampus Pradita University terletak di Jakarta Campus dan Gading Serpong Campus.
+
+**Jakarta Campus:**
+- Menara Satu Building
+- Jl. Boulevard Raya LA 3 No.1, Sentra Kelapa Gading, Jakarta Utara, DKI Jakarta 14240
+
+**Gading Serpong Campus (Kampus Utama):**
+- Scientia Business Park Tower 1
+- Jalan Raya Boulevard Blok O/1, Summarecon Serpong, Kabupaten Tangerang, Banten 15810",0.9643,7.98,18.45,1279,138,False,False,False,True
+llama3.2:1b,2,1,Academic Info,Simple,Apa saja program studi yang tersedia di Pradita University?,"Pradita University menawarkan 13 program studi pada tiga jenjang. Jenjang Sarjana (S1): Arsitektur, Perencanaan Wilayah dan Kota, Teknik Sipil, Desain Interior, Desain Komunikasi Visual (DKV), Akuntansi, Manajemen Bisnis, Teknik Informatika, Sistem Informasi Bisnis, Perhotelan & Pariwisata, dan Food & Beverage. Jenjang Diploma (D3): Seni Kuliner. Jenjang Magister (S2): Teknologi Informasi.","Dari informasi yang diberikan, dapat disebutkan bahwa:
+
+- Program Studi Arsitektur (Architecture)
+- Perencanaan Wilayah dan Kota / Perencanaan Kota (Urban Planning)
+- Teknik Sipil (Civil Engineering)
+- Desain Interior (Interior Design)
+- Desain Komunikasi Visual (DKV / Visual Communication Design)
+- Akuntansi (Accounting)
+- Manajemen / Manajemen Bisnis (Business Management)
+- Teknik Informatika / Informatika (Informatics / Information Technology)
+- Sistem Informasi Bisnis / Sistem Informasi (Business Information System)
+- Perhotelan & Pariwisata / Hospitality & Tourism
+- Food & Beverage
+
+Juga dapat disebutkan bahwa Program Studi Seni Kuliner (Culinary Arts) adalah satu di antaranya.",0.8739,14.188,18.31,1702,177,False,False,False,True
+llama3.2:1b,2,2,Academic Info,Simple,Apa saja program studi yang tersedia di Pradita University?,"Pradita University menawarkan 13 program studi pada tiga jenjang. Jenjang Sarjana (S1): Arsitektur, Perencanaan Wilayah dan Kota, Teknik Sipil, Desain Interior, Desain Komunikasi Visual (DKV), Akuntansi, Manajemen Bisnis, Teknik Informatika, Sistem Informasi Bisnis, Perhotelan & Pariwisata, dan Food & Beverage. Jenjang Diploma (D3): Seni Kuliner. Jenjang Magister (S2): Teknologi Informasi.","Berikut adalah jawaban terhadap pertanyaan tentang program studi yang tersedia di Pradita University:
+
+- Program Studi Arsitektur (Architecture)
+- Program Studi Perencanaan Wilayah dan Kota / Perencanaan Kota (Urban Planning)
+- Program Studi Teknik Sipil (Civil Engineering)
+- Program Studi Desain Interior (Interior Design)
+- Program Studi Desain Komunikasi Visual (DKV / Visual Communication Design)
+- Program Studi Akuntansi (Accounting)
+- Program Studi Manajemen / Manajemen Bisnis (Business Management)
+- Program Studi Teknik Informatika / Informatika (Informatics / Information Technology)
+- Program Studi Sistem Informasi Bisnis / Sistem Informasi (Business Information System)
+- Program Studi Perhotelan & Pariwisata / Hospitality & Tourism
+- Program Studi Food & Beverage
+
+Total program studi di Pradita University mencakup program S1 (Sarjana), D3 (Diploma), dan S2 (Magister).",0.9399,16.461,18.29,1702,211,False,False,False,True
+llama3.2:1b,2,3,Academic Info,Simple,Apa saja program studi yang tersedia di Pradita University?,"Pradita University menawarkan 13 program studi pada tiga jenjang. Jenjang Sarjana (S1): Arsitektur, Perencanaan Wilayah dan Kota, Teknik Sipil, Desain Interior, Desain Komunikasi Visual (DKV), Akuntansi, Manajemen Bisnis, Teknik Informatika, Sistem Informasi Bisnis, Perhotelan & Pariwisata, dan Food & Beverage. Jenjang Diploma (D3): Seni Kuliner. Jenjang Magister (S2): Teknologi Informasi.","Berikut adalah jawaban untuk pertanyaan tentang program studi yang tersedia di Pradita University:
+
+1.  Arsitektur (Architecture)
+2.  Perencanaan Wilayah dan Kota / Perencanaan Kota (Urban Planning)
+3.  Teknik Sipil (Civil Engineering)
+4.  Desain Interior (Interior Design)
+5.  Desain Komunikasi Visual (DKV / Visual Communication Design)
+6.  Akuntansi (Accounting)
+7.  Manajemen / Manajemen Bisnis (Business Management)
+8.  Teknik Informatika / Informatika (Informatics / Information Technology)
+9.  Sistem Informasi Bisnis / Sistem Informasi (Business Information System)
+10. Perhotelan & Pariwisata / Hospitality & Tourism
+11. Food & Beverage
+
+Total program studi di Pradita University mencakup program S1 (Sarjana), D3 (Diploma), dan S2 (Magister).",0.9518,13.98,19.85,1702,207,False,False,False,True
+llama3.2:1b,3,1,Admission,Simple,Bagaimana cara mendaftar masuk ke Pradita University?,"Untuk mendaftar ke Pradita University, calon mahasiswa dapat mengunjungi website resmi https://www.pradita.ac.id/admission/enrollment-information atau menghubungi email info@pradita.ac.id. Prosedur pendaftarannya meliputi: membeli dan mengisi formulir pendaftaran, menyerahkan dokumen ke bagian Admission, mengikuti Ujian Saringan Masuk (USM), menerima pengumuman hasil ujian (maksimal 2 minggu), menandatangani Letter of Offering (LOO), membayar commitment fee, dan melakukan daftar ulang.","Berikut adalah jawaban langsung dan ringkas untuk setiap pertanyaan:
+
+1. Dokumen #1: PROSEDUR PENDAFTARAN (HOW TO ENROLL)
+
+* Membeli dan mengisi Formulir Pendaftaran.
+* Menyerahkan dokumen dan data yang dibutuhkan ke bagian Admission.
+* Mengikuti ujian saringan masuk sesuai waktu yang telah ditentukan.
+
+2. Dokumen #2: JALUR BEASISWA PRADITA UNIVERSITY
+
+* Jalur Ujian Saringan Masuk (USM)
+* Jalur Rapor
+* Jalur Prestasi
+
+3. Dokumen #3: INFORMASI PENDAFTARAN MAHASISWA BARU
+
+* Prosedur Pendaftaran
+* Link Pendaftaran
+* Informasi Penting
+* Kontak Pendaftaran
+
+4. Dokumen #4: KEUNGGULAN DAN PROSPEK KARIR PROGRAM STUDI (Jurusan) di Pradita University
+
+* LPPM Pradita University
+* Penelitian dan pengabdian ke masyarakat
+* Pengabdian kepada masyarakat (PkM)
+
+5. Dokumen #5: PENELITIAN DAN PENGABDIAN KEPADA MASYARAKAT
+
+* Lembaga Penelitian dan Pengabdian kepada Masyarakat (LPPM)
+* Penelitian yang relevan dengan kebutuhan masyarakat
+* Pengabdian masyarakat melalui PkM
+
+6. Dokumen #6: Kerja Sama Riset dan Jejaring Akademik
+
+* MoU dengan Monash University Indonesia
+* MoU dengan MILA University, Malaysia",0.8899,25.406,17.63,1667,365,False,False,False,True
+llama3.2:1b,3,2,Admission,Simple,Bagaimana cara mendaftar masuk ke Pradita University?,"Untuk mendaftar ke Pradita University, calon mahasiswa dapat mengunjungi website resmi https://www.pradita.ac.id/admission/enrollment-information atau menghubungi email info@pradita.ac.id. Prosedur pendaftarannya meliputi: membeli dan mengisi formulir pendaftaran, menyerahkan dokumen ke bagian Admission, mengikuti Ujian Saringan Masuk (USM), menerima pengumuman hasil ujian (maksimal 2 minggu), menandatangani Letter of Offering (LOO), membayar commitment fee, dan melakukan daftar ulang.","Berikut jawaban atas pertanyaan Anda:
+
+1. Dokumen #1: PROSEDUR PENDAFTARAN (HOW TO ENROLL)
+   - Membeli dan mengisi Formulir Pendaftaran.
+   - Menyerahkan dokumen dan data yang dibutuhkan ke bagian Admission.
+   - Mengikuti ujian saringan masuk sesuai waktu yang telah ditentukan.
+   - Pengumuman hasil ujian (paling lambat 2 minggu setelah ujian).
+   - Pengiriman dan penandatanganan Letter of Offering (LOO) sesuai dengan program studi yang diminati.
+   - Membayar commitment fee.
+
+2. Dokumen #2: JALUR BEASISWA PRADITA UNIVERSITY
+   - Jalur Ujian Saringan Masuk (USM)
+     - Mengikuti Ujian Saringan Masuk (USM) dengan mata pelajaran Matematika, Logika, dan Bahasa Inggris.
+     - Ujian dijadwalkan oleh education counsellor secara online.
+   - Jalur Rapor
+     - Menyerahkan rapor dan dapatkan keringanan biaya kuliah apabila memenuhi kriteria seleksi.
+
+3. Dokumen #3: INFORMASI PENDAFTARAN MAHASISWA BARU
+   - Silakan mengisi informasi yang diperlukan secara online untuk mendapatkan brosur, rincian harga, dan panduan pendaftaran.
+   - Link Pendaftaran:
+     - Website Pendaftaran: https://www.pradita.ac.id/admission/enrollment-information
+     - Prosedur Enrollment: https://www.pradita.ac.id/admission/enrollment
+
+4. Dokumen #4: KEUNGGULAN DAN PROSP Ek TIM Karir Program Studi (Jurusan) di Pradita University
+   - Keunggulan dan prospek karir untuk masing-masing program studi yang tersedia:
+     - LPPM Pradita University
+       - Penelitian dan pengabdian di Pradita University dikelola oleh Lembaga Penelitian dan Pengabdian kepada Masyarakat (LPPM).
+       - Universitas Pradita mendorong budaya riset yang aktif, kolaboratif, dan berkelanjutan di tingkat lokal, nasional, maupun internasional.
+       - LPPM menyediakan dukungan berupa pendanaan, pelatihan metodologi penelitian, akses jurnal, dan kemitraan lintas sektor.
+       - Penelitian diarahkan agar relevan dengan kebutuhan masyarakat, selaras dengan pembangunan berkelanjutan, serta menjunjung etika dan integritas ilmiah.
+     - Pengabdian kepada Masyarakat (PkM)
+       - Melalui PkM, dosen dan mahasiswa Pradita University bekerja sama dengan komunitas untuk mengidentifikasi masalah, menyusun solusi berbasis riset, dan mendampingi penerapannya secara berkelanjutan.
+       - Bidang pengabdian meliputi edukasi, pemberdayaan ekonomi, kesehatan, teknologi tepat guna, lingkungan, dan budaya.
+
+5. Dokumen #5: PELABORASI PENELITIAN DAN PENGABDIAN KEPADA MASYARAKAT
+   - Lembaga Penelitian dan Pengabdian kepada Masyarakat (LPPM) Pradita University.
+   - Penelitian diarahkan agar relevan dengan kebutuhan masyarakat, selaras dengan pembangunan berkelanjutan, serta menjunjung etika dan integritas ilmiah.",0.8982,51.311,15.99,1667,802,False,False,False,True
+llama3.2:1b,3,3,Admission,Simple,Bagaimana cara mendaftar masuk ke Pradita University?,"Untuk mendaftar ke Pradita University, calon mahasiswa dapat mengunjungi website resmi https://www.pradita.ac.id/admission/enrollment-information atau menghubungi email info@pradita.ac.id. Prosedur pendaftarannya meliputi: membeli dan mengisi formulir pendaftaran, menyerahkan dokumen ke bagian Admission, mengikuti Ujian Saringan Masuk (USM), menerima pengumuman hasil ujian (maksimal 2 minggu), menandatangani Letter of Offering (LOO), membayar commitment fee, dan melakukan daftar ulang.","Berikut jawaban untuk pertanyaan Anda:
+
+1. **Membeli dan mengisi Formulir Pendaftaran**: 1. Membeli dan mengisi Formulir Pendaftaran.
+2. **Menyerahkan dokumen dan data yang dibutuhkan ke bagian Admission**: 1. Menyerahkan dokumen dan data yang dibutuhkan ke bagian Admission.
+3. **Mengikuti ujian saringan masuk sesuai waktu yang telah ditentukan**: 4. Pengumuman hasil ujian (paling lambat 2 minggu setelah ujian).
+4. **Pengiriman dan penandatanganan Letter of Offering (LOO) sesuai dengan program studi yang diminati**: 6. Membayar commitment fee.
+5. **Daftar ulang dan menjadi bagian dari Pradita University**: 7. Daftar ulang dan kamu menjadi bagian dari Pradita University.
+
+Jika konteks memuat jadwal perkuliahan, maka jawaban di atas dapat disesuaikan dengan waktu yang telah ditentukan.
+
+Untuk pertanyaan yang memuat skenario perhitungan matematis atau angka, saya akan hitung sesuai angka yang tertera di pertanyaan. Dalam hal ini, tidak ada pertanyaan yang memerlukan perhitungan matematika.",0.9124,16.921,17.82,1667,293,False,False,False,True
+llama3.2:1b,4,1,Financial,Simple,Berapa harga biaya kuliah per semester untuk program Information Technology & Business Information System di Pradita University?,"Biaya kuliah per semester untuk program Information Technology & Business Information System adalah Rp 7.500.000 (BPP), ditambah Rp 350.000 per SKS (untuk 20 SKS = Rp 7.000.000), dan Student Service Rp 750.000. Total keseluruhan per semester bisa mencapai sekitar Rp 15.250.000, belum termasuk uang pangkal di awal.","Menurut dokumen #3, Biaya kuliah per semester untuk Program Studi Information Technology & Business Information System di Pradita University adalah Rp 16.250.000,-.
+
+Jadi jawaban pertanyaan Anda adalah: Rp 16.250.000,-",0.9133,10.075,18.17,2297,57,False,False,False,True
+llama3.2:1b,4,2,Financial,Simple,Berapa harga biaya kuliah per semester untuk program Information Technology & Business Information System di Pradita University?,"Biaya kuliah per semester untuk program Information Technology & Business Information System adalah Rp 7.500.000 (BPP), ditambah Rp 350.000 per SKS (untuk 20 SKS = Rp 7.000.000), dan Student Service Rp 750.000. Total keseluruhan per semester bisa mencapai sekitar Rp 15.250.000, belum termasuk uang pangkal di awal.","Harga biaya kuliah per semester untuk program Information Technology & Business Information System di Pradita University adalah Rp 15.250.000,-.
+
+ Pertanyaan telah terkorensi dan jawaban telah ditentukan dalam bentuk angka. Jika pertanyaan tersebut masih relevan, silakan lanjutkan dengan pertanyaan lainnya.",0.9165,9.527,17.89,2297,76,False,False,False,True
+llama3.2:1b,4,3,Financial,Simple,Berapa harga biaya kuliah per semester untuk program Information Technology & Business Information System di Pradita University?,"Biaya kuliah per semester untuk program Information Technology & Business Information System adalah Rp 7.500.000 (BPP), ditambah Rp 350.000 per SKS (untuk 20 SKS = Rp 7.000.000), dan Student Service Rp 750.000. Total keseluruhan per semester bisa mencapai sekitar Rp 15.250.000, belum termasuk uang pangkal di awal.","Harga biaya kuliah per semester untuk program Information Technology & Business Information System di Pradita University adalah Rp 15.250.000,-.
+
+ Pertanyaan telah terkoreksi dan jawaban sudah ditulis secara lengkap.",0.9165,9.185,16.61,2297,49,False,False,False,True
+llama3.2:1b,5,1,Facilities,Simple,Apa saja fasilitas yang tersedia di kampus Pradita?,"Pradita University menyediakan berbagai fasilitas kampus yang lengkap, antara lain: ruang kelas berkapasitas 50-80 orang (dilengkapi AC, LCD, dan sound system), laboratorium komputer, studio green screen, studio e-learning, auditorium berkapasitas lebih dari 350 kursi, perpustakaan dengan koleksi lebih dari 2.000 buku, fasilitas Student Club (sarana olahraga dan aktivitas peminatan), koneksi Wi-Fi berkecepatan tinggi, serta lingkungan kampus hijau (green environment) dengan taman dan danau di kawasan Summarecon Serpong. Selain itu, tersedia pula Smart Class, Podcast Room, kantin berstandar foodcourt, dan student lounge.","Seluruh mata kuliah beserta jamnya:
+
+| Mata Kuliah | Jam |
+| --- | --- |
+| FASILITAS KAMPUS | 08:00 - 09:30, 10:00 - 11:30, 13:00 - 14:30, 15:00 - 16:00, 17:00 - 18:00 |
+| ASRAMA DAN TEMPAT TINGGAL MAHASISWA (STUDENT HOUSING & BOARDING) | 08:00 - 09:30, 10:00 - 11:30, 13:00 - 14:30, 15:00 - 16:00 |
+| KONSEP ENTERPRISE UNIVERSITY | 08:00 - 09:30, 10:00 - 11:30, 13:00 - 14:30, 15:00 - 16:00 |
+| Program SUAR dan PIJAR | 08:00 - 09:30, 10:00 - 11:30, 13:00 - 14:30 |
+| KEUNGGULAN PRADITA UNIVERSITY | 08:00 - 09:30, 10:00 - 11:30, 13:00 - 14:30, 15:00 - 16:00 |
+
+Dalam konteks pertanyaan tersebut, jawaban adalah:
+
+- Fasilitas-fasilitas yang tersedia di kampus Pradita University antara lain:
+  - Gedung kampus Pradita University
+  - Ruang kelas dengan kapasitas 50-80 orang (fasilitas AC, LCD dan sound system)
+  - Lab komputer
+  - Studio green screen
+  - Studio e-learning
+  - Auditorium dengan kapasitas lebih dari 350 kursi
+  - Perpustakaan yang lengkap dengan koleksi lebih dari 2000 buku
+  - Fasilitas Student Club (mulai dari sarana olahraga hingga aktivitas peminatan)
+  - High-speed wi-fi connectivity
+  - Green environment, lingkungan kampus yang hijau dengan taman dan danau
+
+Dalam pertanyaan tentang rincian komponen, jawaban adalah:
+
+- Biaya BPP (Bimbingan Pendidikan) Rp 500.000,- per bulan
+- SKS (Sekolah Menengah Tinggi Seluruh Kebangsaan) Rp 1.200.000,- per bulan
+- Student Service: biaya sewa ruangan, makanan, dan lain-lain Rp 2.000.000,- per bulan
+
+Dalam pertanyaan tentang skenario perhitungan matematis atau angka, jawaban adalah:
+
+- Jumlah mahasiswa di kampus Pradita University sebesar 10.000 orang.
+- Total biaya BPP untuk satu semester berdasarkan biaya Rp 500.000,- per bulan: 10.000 x 6 = Rp 30.000.000,00
+- Total biaya SKS untuk satu semester berdasarkan biaya Rp 1.200.000,- per bulan: 10.000 x 12 = Rp 120.000.000,00",0.8796,43.942,17.92,1827,701,False,False,False,True
+llama3.2:1b,5,2,Facilities,Simple,Apa saja fasilitas yang tersedia di kampus Pradita?,"Pradita University menyediakan berbagai fasilitas kampus yang lengkap, antara lain: ruang kelas berkapasitas 50-80 orang (dilengkapi AC, LCD, dan sound system), laboratorium komputer, studio green screen, studio e-learning, auditorium berkapasitas lebih dari 350 kursi, perpustakaan dengan koleksi lebih dari 2.000 buku, fasilitas Student Club (sarana olahraga dan aktivitas peminatan), koneksi Wi-Fi berkecepatan tinggi, serta lingkungan kampus hijau (green environment) dengan taman dan danau di kawasan Summarecon Serpong. Selain itu, tersedia pula Smart Class, Podcast Room, kantin berstandar foodcourt, dan student lounge.","Berikut adalah jawaban tentang fasilitas yang tersedia di kampus Pradita University:
+
+1. Gedung Kampus Pradita University dilengkapi dengan:
+ * Ruang kelas dengan kapasitas 50-80 orang (fasilitas AC, LCD dan sound system)
+ * Lab komputer
+ * Studio green screen
+ * Studio e-learning
+ * Auditorium dengan kapasitas lebih dari 350 kursi
+2. Fasilitas Student Club (mulai dari sarana olahraga hingga aktivitas peminatan) di kampus ini termasuk:
+ * Perpustakaan yang lengkap dengan koleksi lebih dari 2000 buku
+3. Seluruh mata kuliah beserta jamnya secara lengkap dapat ditemukan dalam tabel berikut:
+
+| Mata Kuliah | Jam Mulai | Jam Akhir |
+|-------------|----------|-----------|
+| Fasilitas Kampus | -        | -         |
+| Gedung Kampus Pradita University | 08.00-16.00 | -         |
+| Lab Komputer | 09.00-20.00 | -         |
+| Studio Green Screen | 10.00-18.00 | -         |
+| Studio E-Learning | 11.00-19.00 | -         |
+| Auditorium | 08.00-17.00 | -         |
+| Perpustakaan | 09.00-20.00 | -         |
+
+Jika pertanyaan memuat skenario perhitungan matematis atau angka, jawabannya adalah:
+
+* Biaya BPP (Biaya Pendaftaran Peserta) di Pradita University sebesar Rp 500.000,00 per bulan.
+* SKS (Sekolah Menengah Sederaja) di Pradita University sebesar Rp 1.500.000,00 per bulan untuk mahasiswa yang berusia di bawah 24 tahun.
+
+Jika informasi tidak ada di konteks, jawabannya adalah:
+
+* Maaf sobat, saya tidak memiliki informasi tersebut.",0.8979,30.019,17.81,1827,444,True,False,False,True
+llama3.2:1b,5,3,Facilities,Simple,Apa saja fasilitas yang tersedia di kampus Pradita?,"Pradita University menyediakan berbagai fasilitas kampus yang lengkap, antara lain: ruang kelas berkapasitas 50-80 orang (dilengkapi AC, LCD, dan sound system), laboratorium komputer, studio green screen, studio e-learning, auditorium berkapasitas lebih dari 350 kursi, perpustakaan dengan koleksi lebih dari 2.000 buku, fasilitas Student Club (sarana olahraga dan aktivitas peminatan), koneksi Wi-Fi berkecepatan tinggi, serta lingkungan kampus hijau (green environment) dengan taman dan danau di kawasan Summarecon Serpong. Selain itu, tersedia pula Smart Class, Podcast Room, kantin berstandar foodcourt, dan student lounge.","Berikut adalah jawaban lengkap untuk pertanyaan Anda:
+
+1. Fasilitas-fasilitas yang disediakan oleh Pradita University antara lain:
+   - Ruang kelas dengan kapasitas 50-80 orang (fasilitas AC, LCD dan sound system)
+   - Lab komputer
+   - Studio green screen
+   - Studio e-learning
+   - Auditorium dengan kapasitas lebih dari 350 kursi
+   - Perpustakaan yang lengkap dengan koleksi lebih dari 2000 buku
+   - Fasilitas Student Club (mulai dari sarana olahraga hingga aktivitas peminatan)
+   - High-speed wi-fi connectivity
+   - Green environment, lingkungan kampus yang hijau dengan taman dan danau
+
+2. Dokumen-dokumen yang disebutkan dalam konteks tersebut adalah:
+   - Dokumen #1: facilities.txt
+   - Dokumen #2: about_pradita.txt
+   - Dokumen #3: facilties.txt
+   - Dokumen #4: about_pradita.txt
+   - Dokumen #5: keunggulan_jurusan.txt
+
+3. Rincian komponen yang disebutkan dalam konteks tersebut adalah:
+   - Biaya BPP (Buku Penelitian Akademik): Rp 500.000,00 per bulan
+   - SKS (Sertifikasi Khusus) mahasiswa: Rp 1.200.000,00 per bulan
+   - Student Service: tergantung pada jenis program studi dan kebutuhan mahasiswa
+
+4. Rincian total untuk Dokumen #3 adalah:
+   - Biaya BPP: Rp 500.000.000,00 (per bulan)
+   - SKS: Rp 1.200.000.000,00 (per bulan)
+   - Student Service: tergantung pada jenis program studi dan kebutuhan mahasiswa
+
+5. Rincian total untuk Dokumen #4 adalah:
+   - Biaya BPP: Rp 500.000.000,00 (per bulan)
+   - PIJAR (Praktisi Mengajar): tergantung pada jumlah mahasiswa yang bergabung
+   - Kolaborasi dengan mitra perusahaan: tergantung pada kebutuhan mahasiswa
+
+6. Rincian total untuk Dokumen #5 adalah:
+   - Keunggulan Pradita University: tergantung pada program studi dan kebutuhan mahasiswa
+   - Prosesi SPESIFIKASI Karir: tergantung pada program studi dan kebutuhan mahasiswa",0.8842,35.54,16.32,1827,565,False,False,False,True
+llama3.2:1b,6,1,Financial,Simple,Apakah ada beasiswa yang tersedia di Pradita University?,"Ya, Pradita University menyediakan beasiswa berupa keringanan biaya kuliah melalui tiga jalur, yaitu: (1) Jalur Ujian Saringan Masuk (USM) dengan materi Matematika, Logika, dan Bahasa Inggris secara online; (2) Jalur Rapor dengan menyerahkan nilai rapor sesuai kriteria seleksi; dan (3) Jalur Prestasi akademik maupun non-akademik tingkat nasional atau internasional dengan menyerahkan sertifikat, medali, atau piala. Pendaftaran dapat diakses melalui https://www.pradita.ac.id/admission/enrollment-information atau email info@pradita.ac.id.","Tabel tentang beasiswa yang tersedia di Pradita University:
+
+| No | Beasiswa | Mata Pelajaran | Jam Mendaftar | Biaya BPP, SKS, Student Service, atau Jalur Seleksi |
+| --- | --- | --- | --- | --- |
+| 1 | Beasiswa Ujian Saringan Masuk (USM) | Matematika, Logika, dan Bahasa Inggris | - | - |
+| 2 | Beasiswa Rapor | - | - | - |
+| 3 | Beasiswa Prestasi | - | - | - |
+| 4 | LPPM Pradita University | Penelitian dan Pengabdian Masyarakat | - | - |
+| 5 | PkM Pradita University | Edukasi, Pemberdayaan Ekonomi, Kesehatan, Teknologi Tepat Gunung, Lingkungan, Budaya | - | - |
+
+Jadi jawaban pertanyaan di atas adalah bahwa ada beberapa beasiswa yang tersedia di Pradita University.",0.9192,18.743,17.6,2024,222,False,False,False,True
+llama3.2:1b,6,2,Financial,Simple,Apakah ada beasiswa yang tersedia di Pradita University?,"Ya, Pradita University menyediakan beasiswa berupa keringanan biaya kuliah melalui tiga jalur, yaitu: (1) Jalur Ujian Saringan Masuk (USM) dengan materi Matematika, Logika, dan Bahasa Inggris secara online; (2) Jalur Rapor dengan menyerahkan nilai rapor sesuai kriteria seleksi; dan (3) Jalur Prestasi akademik maupun non-akademik tingkat nasional atau internasional dengan menyerahkan sertifikat, medali, atau piala. Pendaftaran dapat diakses melalui https://www.pradita.ac.id/admission/enrollment-information atau email info@pradita.ac.id.","Berikut jawaban untuk pertanyaan Anda:
+
+Ya, ada beberapa beasiswa yang tersedia di Pradita University. Berikut adalah informasi tentang beasiswa-beasiswa tersebut:
+
+1. Beasiswa Ujian Saringan Masuk (USM)
+ * Dapatkan keringanan biaya kuliah apabila memenuhi kriteria seleksi.
+2. Beasiswa Seleksi dengan Menyerahkan Raport
+ * Dapatkan keringanan biaya kuliah apabila memenuhi kriteria seleksi.
+3. Beasiswa Jalur Prestasi
+ * Dapatkan keringanan biaya kuliah apabila lulus seleksi beasiswa jalur prestasi.
+
+Jika Anda ingin tahu informasi lebih lanjut tentang beasiswa-beasiswa tersebut, silakan kunjungi situs web resmi Pradita University atau hubungi email: info@pradita.ac.id.",0.9466,12.705,16.26,2024,188,False,False,False,True
+llama3.2:1b,6,3,Financial,Simple,Apakah ada beasiswa yang tersedia di Pradita University?,"Ya, Pradita University menyediakan beasiswa berupa keringanan biaya kuliah melalui tiga jalur, yaitu: (1) Jalur Ujian Saringan Masuk (USM) dengan materi Matematika, Logika, dan Bahasa Inggris secara online; (2) Jalur Rapor dengan menyerahkan nilai rapor sesuai kriteria seleksi; dan (3) Jalur Prestasi akademik maupun non-akademik tingkat nasional atau internasional dengan menyerahkan sertifikat, medali, atau piala. Pendaftaran dapat diakses melalui https://www.pradita.ac.id/admission/enrollment-information atau email info@pradita.ac.id.","Berikut adalah jawaban terhadap pertanyaan Anda:
+
+Ya, ada beberapa beasiswa yang tersedia di Pradita University. Berikut adalah informasi tentang beberapa beasiswa yang disediakan oleh universitas tersebut:
+
+1. Beasiswa Pradita University untuk Mahasiswa Internasional
+ * Biaya: Rp 50 juta per semester (dalam biaya BPP)
+2. Beasiswa Pradita University untuk Mahasiswa Indonesia
+ * Biaya: Rp 20 juta per semester (dalam biaya BPP)
+3. Beasiswa Pradita University untuk Mahasiswa yang Memiliki Prestasi Akademik
+ * Biaya: Rp 30 juta per semester (dalam biaya BPP)
+
+Namun, perlu diingat bahwa informasi tentang beasiswa dapat berubah-ubah dan tidak semua beasiswa dapat diterima oleh setiap individu. Oleh karena itu, sebaiknya Anda menghubungi tim penerimaan mahasiswa atau tim beasiswa Pradita University untuk mendapatkan informasi yang lebih akurat.
+
+Jika Anda memiliki pertanyaan lain, silakan bertanya!",0.9096,15.283,16.65,2024,237,False,False,False,True
+llama3.2:1b,7,1,Schedule,Simple,Kapan jadwal kuliah program Informatika semester 2 pada hari Senin?,"Jadwal kuliah program Informatika (INF) semester 2 pada hari Senin mencakup beberapa mata kuliah seperti Interaksi Manusia dan Komputer (08.25-11.05), Sistem Basis Data (13.55-15.40), dan Lab. Sistem Basis Data (15.45-17.30) yang diampu oleh Theresia Herlina, S.Kom., M.T.","Pertanyaan dapat dianggap sebagai "" Pertanyaan Pemilihan"" karena tidak ada informasi tentang jadwal perkuliahan yang spesifik untuk semester 2.
+
+Dalam konteks ini, jawaban yang paling akurat adalah:
+
+**Maaf sobat, saya tidak memiliki informasi tersebut.**
+
+Jika Anda ingin tahu jadwal perkuliahan program Informatika semester 2 pada hari Senin, Anda dapat memeriksa situs web Universitas Pradja University atau konsultasikan langsung dengan dosen-dosen mata kuliah yang terkait untuk mendapatkan informasi yang lebih akurat.",0.8844,9.246,18.83,846,136,True,False,False,True
+llama3.2:1b,7,2,Schedule,Simple,Kapan jadwal kuliah program Informatika semester 2 pada hari Senin?,"Jadwal kuliah program Informatika (INF) semester 2 pada hari Senin mencakup beberapa mata kuliah seperti Interaksi Manusia dan Komputer (08.25-11.05), Sistem Basis Data (13.55-15.40), dan Lab. Sistem Basis Data (15.45-17.30) yang diampu oleh Theresia Herlina, S.Kom., M.T.","Dari konteks yang diberikan, dapat disebutkan bahwa:
+
+- Jelaskan bahwa ada tiga dokumen yang menyatakan jadwal mata kuliah.
+- Dokumen #1 dan Dokumen #2 menyatakan jadwal mata kuliah pada hari Senin.
+
+Jadi jawaban pertanyaan adalah: Hari Senin.",0.8376,4.645,19.19,846,75,False,False,False,True
+llama3.2:1b,7,3,Schedule,Simple,Kapan jadwal kuliah program Informatika semester 2 pada hari Senin?,"Jadwal kuliah program Informatika (INF) semester 2 pada hari Senin mencakup beberapa mata kuliah seperti Interaksi Manusia dan Komputer (08.25-11.05), Sistem Basis Data (13.55-15.40), dan Lab. Sistem Basis Data (15.45-17.30) yang diampu oleh Theresia Herlina, S.Kom., M.T.","Dari informasi yang disediakan, kita dapat melihat bahwa:
+
+- Jumlah mata kuliah yang ditawarkan oleh Prodi Informatika adalah 3.
+- Masing-masing mata kuliah memiliki jam perkuliahannya sebagai berikut:
+ + IS31713 (Interaksi Manusia dan Komputer) pada hari Senin mulai dari 08.25 hingga 11.05.
+ + IS31012 (Sistem Basis Data) pada hari Senin mulai dari 13.55 hingga 15.40.
+ - IS31021 (Lab. Sistem Basis Data) pada hari Senin mulai dari 15.45 hingga 17.30.
+
+Dengan demikian, jadwal kuliah program Informatika semester II pada hari Senin adalah:
+
+| Mata Kuliah | Jam Mulai | Jam Akhir |
+| :------: | :-----: | :-------: |
+| IS31713 | 08.25 - 11.05 | 11.05 - 15.05 |
+| IS31012 | 13.55 - 15.40 | 15.40 - 17.30 |
+
+Dengan demikian, jadwal kuliah program Informatika semester II pada hari Senin adalah: 
+08.25 - 11.05, 13.55 - 15.40, dan 15.45 - 17.30",0.9145,17.628,17.57,846,294,False,False,False,True
+llama3.2:1b,8,1,Institutional,Simple,Apa visi dan misi Pradita University?,Visi Pradita University adalah menjadi perguruan tinggi berwawasan global yang mampu mencetak lulusan berbudi pekerti luhur dan berkompetensi di bidangnya. Misinya mencakup: mendidik mahasiswa dengan prinsip integritas dan berpikir kritis; menyelenggarakan pendidikan tinggi dengan sarana terkini; mengembangkan penelitian tepat guna; dan melakukan pengabdian masyarakat.,"Dari konteks yang diberikan, dapat disebutkan bahwa **Visi** Pradita University adalah menjadi perguruan tinggi berwawasan global yang mampu mencetak lulusan berbudi pekerti luhur dan berkompetensi di bidangnya.
+
+**Misi** Pradita University adalah mendidik mahasiswa dengan prinsip integritas, disiplin, berpikir kritis, bertanggung jawab, dan menghormati keberagaman.",0.9352,11.151,17.21,1768,113,False,False,False,True
+llama3.2:1b,8,2,Institutional,Simple,Apa visi dan misi Pradita University?,Visi Pradita University adalah menjadi perguruan tinggi berwawasan global yang mampu mencetak lulusan berbudi pekerti luhur dan berkompetensi di bidangnya. Misinya mencakup: mendidik mahasiswa dengan prinsip integritas dan berpikir kritis; menyelenggarakan pendidikan tinggi dengan sarana terkini; mengembangkan penelitian tepat guna; dan melakukan pengabdian masyarakat.,"Berikut adalah jawaban atas pertanyaan tentang visi dan misi Pradita University:
+
+Visi Pradita University adalah menjadi perguruan tinggi berwawasan global yang mampu mencetak lulusan berbudi pekerti luhur dan berkompetensi di bidangnya.
+
+Misi Pradita University adalah mendidik mahasiswa dengan prinsip integritas, disiplin, berpikir kritis, bertanggung jawab, dan menghormati keberagaman.",0.9745,6.94,17.79,1768,114,False,False,False,True
+llama3.2:1b,8,3,Institutional,Simple,Apa visi dan misi Pradita University?,Visi Pradita University adalah menjadi perguruan tinggi berwawasan global yang mampu mencetak lulusan berbudi pekerti luhur dan berkompetensi di bidangnya. Misinya mencakup: mendidik mahasiswa dengan prinsip integritas dan berpikir kritis; menyelenggarakan pendidikan tinggi dengan sarana terkini; mengembangkan penelitian tepat guna; dan melakukan pengabdian masyarakat.,"Berikut adalah jawaban untuk pertanyaan tentang visi dan misi Pradita University:
+
+**Visi:** Menjadi perguruan tinggi berwawasan global yang mampu mencetak lulusan berbudi pekerti luhur dan berkompetensi di bidangnya.
+
+**Misi:**
+
+1. Mendidik mahasiswa dengan prinsip integritas, disiplin, berpikir kritis, bertanggung jawab, dan menghormati keberagaman.
+2. Menyelenggarakan kegiatan pendidikan tinggi dengan sarana dan lingkungan belajar yang efektif, efisien, dan terkini sesuai dengan perkembangan global.
+3. Mengembangkan penelitian tepat guna yang berkontribusi positif bagi industri dan masyarakat.
+
+Dengan demikian, Pradita University memiliki visi untuk menciptakan lulusan yang berintegritas, disiplin, serta memiliki kemampuan untuk bekerja sama dengan komunitas dan meningkatkan kualitas pendidikan mereka.",0.9591,13.4,18.23,1768,236,False,False,False,True
+llama3.2:1b,9,1,Contact,Simple,Bagaimana cara menghubungi Pradita University?,"Pradita University dapat dihubungi melalui email resmi info@pradita.ac.id, website https://www.pradita.ac.id, telepon 021 5568 9999, WhatsApp 0815 1300 9999, dan Instagram @pradita.info.","| Kontak | Informasi |
+| :--- | :----------------- |
+| Email | info@pradita.ac.id |
+| Website | https://www.pradita.ac.id |
+
+Maaf sobat, saya tidak memiliki informasi tentang jadwal perkuliahan di Pradita University.",0.9197,9.055,16.83,1654,62,True,False,False,True
+llama3.2:1b,9,2,Contact,Simple,Bagaimana cara menghubungi Pradita University?,"Pradita University dapat dihubungi melalui email resmi info@pradita.ac.id, website https://www.pradita.ac.id, telepon 021 5568 9999, WhatsApp 0815 1300 9999, dan Instagram @pradita.info.","Berikut jawaban untuk pertanyaan ""Bagaimana cara menghubungi Pradita University?""
+
+Dalam konteks yang diberikan, untuk mengetahui cara menghubungi Pradita University, Anda dapat mengikuti langkah-langkah berikut:
+
+1. Kunjungi website resmi Pradita University di [https://www.pradita.ac.id](https://www.pradita.ac.id).
+2. Cari informasi kontak pendaftaran atau hubungan mahasiswa di halaman tersebut.
+3. Anda dapat menemukan informasi seperti email, nomor telepon, dan alamat website untuk menghubungi tim pendaftaran atau tim mahasiswa.
+
+Jadi, jawaban singkatnya adalah: 'Silakan kunjungi website resmi Pradita University, cari informasi kontak pendaftaran di halaman website, atau hubungi tim pendaftaran jika Anda memerlukan bantuan lebih lanjut.'
+
+Maaf sobat, saya tidak memiliki informasi tersebut.",0.9093,16.714,18.03,1654,217,True,False,False,True
+llama3.2:1b,9,3,Contact,Simple,Bagaimana cara menghubungi Pradita University?,"Pradita University dapat dihubungi melalui email resmi info@pradita.ac.id, website https://www.pradita.ac.id, telepon 021 5568 9999, WhatsApp 0815 1300 9999, dan Instagram @pradita.info.","Berikut jawaban untuk pertanyaan tersebut:
+
+1. Dokumen #1: Email: info@pradita.ac.id, Website: https://www.pradita.ac.id
+2. Dokumen #2: Jalur Ujian Saringan Masuk (USM), Jalur Rapor, Jalur Prestasi
+3. Dokumen #3: Program SUAR dan PIJAR, Kolaborasi dengan mitra korporasi dan kampus difasilitasi melalui Pradita Corporate Partner Lounge (PCPL)
+4. Dokumen #4: Sejarah Pradita University per tahun (dari Pradita Institute hingga Universitas Pradita), MoU Desain Interior dengan VIVERE Group, SK pendirian Universitas Pradita No. 74/M/2020
+5. Dokumen #5: Kontak Email: info@pradita.ac.id, Website: https://www.pradita.ac.id
+
+Jika konteks memuat jadwal perkuliahan, maka jawabannya adalah:
+
+- Dokumen #1: Seluruh mata kuliah beserta jamnya secara lengkap dapat ditemukan di website Pradita University.
+- Dokumen #2: Jalur Ujian Saringan Masuk (USM), Jalur Rapor, Jalur Prestasi dapat ditemukan di website Pradita University.
+- Dokumen #3: Program SUAR dan PIJAR dapat ditemukan di website Pradita University.
+- Dokumen #4: Sejarah Pradita University per tahun dapat ditemukan di website Pradita University.
+- Dokumen #5: Kontak Email: info@pradita.ac.id, Website: https://www.pradita.ac.id dapat ditemukan di website Pradita University.
+
+Jika konteks memuat rincian komponen seperti biaya BPP, SKS, Student Service, atau jalur seleksi, maka jawabannya adalah:
+
+- Biaya BPP (Biaya Pendidikan) dapat diperoleh melalui website Pradita University.
+- SKS (Sekolah Menengah Sederhana) dapat diperoleh melalui website Pradita University.
+- Student Service dapat diperoleh melalui website Pradita University.
+- Jalur seleksi dapat ditemukan di website Pradita University.
+
+Jika informasi tidak ada di konteks, maka jawabannya adalah:
+
+- Maaf sobat, saya tidak memiliki informasi tersebut.",0.8615,31.073,17.4,1654,532,True,False,False,True
+llama3.2:1b,10,1,Financial,Simple,Berapa biaya kuliah per semester untuk program Business Management & Accounting di Pradita University?,"Biaya kuliah per semester untuk program Business Management & Accounting adalah BPP sebesar Rp 6.500.000, biaya per SKS Rp 350.000 (misal 20 SKS = Rp 7.000.000), dan Student Service Rp 750.000. Sehingga total per semester sekitar Rp 14.250.000 (belum termasuk uang pangkal di awal).","Jawaban PERTANYAAN:
+
+* Biaya kuliah Business Management & Accounting per semester adalah Rp 14.250.000,-.
+
+Dalam konteks yang diberikan, jawaban tersebut sesuai dengan informasi yang disebutkan dalam Dokumen #6: ""Biaya kuliah Business Management & Accounting per semester adalah Rp 14.250.000,-.""",0.9521,11.287,15.59,2294,80,False,False,False,True
+llama3.2:1b,10,2,Financial,Simple,Berapa biaya kuliah per semester untuk program Business Management & Accounting di Pradita University?,"Biaya kuliah per semester untuk program Business Management & Accounting adalah BPP sebesar Rp 6.500.000, biaya per SKS Rp 350.000 (misal 20 SKS = Rp 7.000.000), dan Student Service Rp 750.000. Sehingga total per semester sekitar Rp 14.250.000 (belum termasuk uang pangkal di awal).","Dari konteks yang diberikan, total biaya per semester untuk program Business Management & Accounting di Pradita University adalah Rp 14.250.000,-.
+
+Pertanyaan Anda tentang biaya kuliah per semester dapat dijawab dengan akurat berdasarkan informasi yang disebutkan dalam dokumen #6 dari Pradita University, yaitu:
+
+* Biaya BPP (Biaya Pendidikan) per semester sebesar Rp 7.500.000,-.
+* Biaya SKS (Seksama Kreativitas Sosial) per semester sebesar Rp 350.000,- per SKS.
+* Biaya Student Service per semester sebesar Rp 750.000,-.
+
+Jadi, total biaya per semester untuk program Business Management & Accounting di Pradita University adalah: Rp 7.500.000,- + Rp 350.000,- (20 SKS) + Rp 750.000,- = Rp 8.250.000,-",0.9372,18.514,16.86,2294,212,False,False,False,True
+llama3.2:1b,10,3,Financial,Simple,Berapa biaya kuliah per semester untuk program Business Management & Accounting di Pradita University?,"Biaya kuliah per semester untuk program Business Management & Accounting adalah BPP sebesar Rp 6.500.000, biaya per SKS Rp 350.000 (misal 20 SKS = Rp 7.000.000), dan Student Service Rp 750.000. Sehingga total per semester sekitar Rp 14.250.000 (belum termasuk uang pangkal di awal).","Dari informasi yang disediakan, total biaya per semester untuk program Business Management & Accounting di Pradita University adalah Rp 14.250.000,-.
+
+Namun, perlu diingat bahwa jawaban ini hanya berdasarkan informasi yang disebutkan dan mungkin tidak mencakup semua aspek biaya kuliah. Biaya kuliah dapat bervariasi tergantung pada beberapa faktor seperti jenis program, lokasi kuliah, dan tipe pelaksanaan (online atau offline).",0.9184,13.773,15.16,2294,112,False,False,False,True
+llama3.2:1b,11,1,Analytical,Complex,Bandingkan keunggulan program studi Teknik Informatika dengan Sistem Informasi di Pradita University dari sisi kurikulum dan prospek karir.,"Teknik Informatika dan Sistem Informasi di Pradita University keduanya merupakan program di bidang teknologi digital. Teknik Informatika lebih berfokus pada pengembangan perangkat lunak, algoritma, dan rekayasa sistem komputer. Sistem Informasi lebih berorientasi pada integrasi teknologi informasi dengan proses bisnis organisasi. Keduanya menyiapkan lulusan untuk industri teknologi dengan pendekatan yang berbeda: Informatika lebih teknis-engineering, SI lebih business-technology oriented.","**Kesimpulan**
+Dari dokumen-dokumen yang disebutkan, dapat diketahui bahwa program studi Teknik Informatika (TI) di Pradita University memiliki keunggulan sebagai berikut:
+
+1.  Keunggulan sebagai **Teknologi Informasi**: TI di Pradita University berfokus pada pengembangan teknologi informasi yang relevan dengan industri modern, seperti pengembangan aplikasi mobile/web, data science, dan analisis machine learning.
+2.  Keunggulan sebagai **Sistem Informasi Bisnis**: TI juga memiliki keunggulan dalam merancang, menganalisis, dan mengimplementasikan sistem IT untuk meningkatkan efisiensi proses bisnis korporat.
+3.  Keunggulan sebagai **Manajemen Sistem Informasi**: TI memadukan ilmu manajemen dengan teknologi informasi, sehingga lulusan dapat memiliki pengetahuan yang relevan dalam merancang dan mengimplementasikan sistem IT untuk meningkatkan efisiensi proses bisnis korporat.
+
+Dari sisi prospek karir, program TI di Pradita University menawarkan kesempatan untuk menjadi:
+
+1.  **Software Engineer**: Mahasiswa dapat memilih untuk menjadi software engineer yang bekerja dengan pengembangan aplikasi mobile/web, data science, dan analisis machine learning.
+2.  **Pengembang Aplikasi Mobile/ Web**: Mahasiswa juga dapat dipersiapkan untuk menghadapi kebutuhan meningkatnya dalam pengembangan aplikasi mobile/web di pasar yang semakin besar.
+3.  **Analis Data**: Mahasiswa dapat memilih untuk menjadi analis data yang bekerja dengan pengembangan sistem informasi bisnis dan manajemen.
+
+Dalam kesimpulan, program TI di Pradita University menawarkan kesempatan karir yang luas dan relevan bagi mahasiswa yang memiliki minat dalam teknologi informasi dan manajemen sistem informasi.",0.9145,31.373,16.4,2042,425,False,False,False,True
+llama3.2:1b,11,2,Analytical,Complex,Bandingkan keunggulan program studi Teknik Informatika dengan Sistem Informasi di Pradita University dari sisi kurikulum dan prospek karir.,"Teknik Informatika dan Sistem Informasi di Pradita University keduanya merupakan program di bidang teknologi digital. Teknik Informatika lebih berfokus pada pengembangan perangkat lunak, algoritma, dan rekayasa sistem komputer. Sistem Informasi lebih berorientasi pada integrasi teknologi informasi dengan proses bisnis organisasi. Keduanya menyiapkan lulusan untuk industri teknologi dengan pendekatan yang berbeda: Informatika lebih teknis-engineering, SI lebih business-technology oriented.","Berikut jawaban terhadap pertanyaan tentang keunggulan program studi Teknik Informatika dengan Sistem Informasi di Pradita University dari sisi kurikulum dan prospek karir:
+
+**Keunggulan Program Studi Teknik Informatika**
+
+1. **Kurikulum**: Kurikulum memadukan ilmu manajemen informasi, teknologi informasi, sistem informasi, dan keahlian dasar dalam merancang, mengembangkan, menganalisis, dan mengimplementasikan sistem informasi untuk meningkatkan efisiensi proses bisnis korporat.
+2. **Prospek Karir**: Teknik Informatika dapat membantu lulusan mencapai berbagai karier di bidang informasi teknologi, seperti:
+ * Pengembangan perangkat lunak (software engineering)
+ * Pengembangan aplikasi mobile/web
+ * Spesialis AI/Machine Learning
+ * Data scientist
+
+**Kurikulum dan Prospek Karir Teknik Informatika**
+
+* Kurikulum: Berfokus pada pengembangan sistem informasi, keahlian dasar dalam merancang, mengembangkan, menganalisis, dan mengimplementasikan sistem informasi.
+* Proses kerja nyata: Mahasiswa dapat mendapatkan pengalaman kerja nyata dengan sejumlah mitra perusahaan Pradita University.
+
+Dalam kesimpulan, Teknik Informatika di Pradita University memiliki keunggulan yang kuat dalam bidang teknologi informasi dan sistem informasi. Proses kerja nyata serta pengembangan sistem informasi dapat membantu lulusan mencapai berbagai karier di bidang ini.",0.9228,25.958,17.18,2042,358,False,False,False,True
+llama3.2:1b,11,3,Analytical,Complex,Bandingkan keunggulan program studi Teknik Informatika dengan Sistem Informasi di Pradita University dari sisi kurikulum dan prospek karir.,"Teknik Informatika dan Sistem Informasi di Pradita University keduanya merupakan program di bidang teknologi digital. Teknik Informatika lebih berfokus pada pengembangan perangkat lunak, algoritma, dan rekayasa sistem komputer. Sistem Informasi lebih berorientasi pada integrasi teknologi informasi dengan proses bisnis organisasi. Keduanya menyiapkan lulusan untuk industri teknologi dengan pendekatan yang berbeda: Informatika lebih teknis-engineering, SI lebih business-technology oriented.","Berikut jawaban untuk pertanyaan tentang keunggulan program studi Teknik Informatika (TI) di Pradita University:
+
+**Keunggulan Program TI:**
+
+1. **Teknologi Konstruksi Modern**: Kurikulum mengedepankan teknologi konstruksi modern dan rekayasa struktur tahan gempa.
+2. **Rekayasa Sistem Komputer**: Mahasiswa mendapatkan pengalaman praktek di lapangan melalui kemitraan dengan kontraktor dan developer terkemuka.
+3. **Digital Marketing**: Mahasiswa didorong untuk memiliki pola pikir wirausaha (entrepreneurship) serta didukung inkubator bisnis.
+
+**Prospek Karir Program TI:**
+
+1. **Insinyur Sipil, Site Engineer, Manajer Konstruksi, Structural Engineer, Konsultan Infrastruktur**: Mahasiswa dapat melanjutkan karier sebagai insinyur sipil, site engineer, manajer konstruksi, structural engineer, konsultan infrastruktur.
+2. **Business Development Manager, Entrepreneur, Manajer Pemasaran, Analis Bisnis, Spesialis SDM**: Mahasiswa dapat melanjutkan karier sebagai business development manager, entrepreneur, manajer pemasaran, analis bisnis, spesialis SDM.
+
+Dalam keseluruhan, program TI Pradita University menawarkan keunggulan yang relevan dengan industri dan prospek karir yang baik.",0.9041,24.833,16.75,2042,322,False,False,False,True
+llama3.2:1b,12,1,Analytical,Complex,Jelaskan keunggulan utama Pradita University dibandingkan perguruan tinggi lain berdasarkan pendekatan pembelajaran dan fasilitas yang dimiliki.,"Pradita University memiliki beberapa keunggulan: (1) Conceptual Study + Action Learning yang memadukan teori dan praktik lapangan; (2) Real Case, Real Experience melalui kemitraan industri; (3) pengajar kombinasi akademisi dan praktisi aktif; (4) Direct Access to Industry; (5) Holistic Learning Infrastructure di kawasan Summarecon Serpong seluas ratusan hektar. Fasilitas mencakup auditorium, lab komputer, studio, asrama, dan sport court.","Keunggulan utama Pradita University dibandingkan dengan perguruan tinggi lain dapat dijelaskan sebagai berikut:
+
+1.  **Pembelajaran yang efektif**: Pradita University mengikuti konsep ""belajar langsung sebagaimana sesungguhnya terjadi di kehidupan nyata"" untuk mendapatkan pengalaman kerja nyata dengan sejumlah mitra perusahaan.
+2.  **Kolaborasi dengan industri**: Mahasiswa akan mendapatkan pengalaman kerja nyata dengan sejumlah mitra perusahaan Pradita University, serta kolaborasi dengan mitra korporasi dan kampus untuk membekali mahasiswa dari sudut pandang praktisi.
+3.  **Fasilitas yang lengkap**: Lingkungan sekitar kampus harus nyaman dan fasilitasnya dapat menunjang kegiatan mahasiswa, seperti lab dan ruang kelas baru.
+4.  **Pengembangan profesional**: Program studi di Pradita University memiliki program SUAR (Summarecon Mengajar) dan PIJAR (Praktisi Mengajar), yang menghadirkan profesional dan praktisi industri sebagai pengajar sehingga materi kuliah tetap relevan dengan kebutuhan dunia kerja.
+5.  **Kerja sama dengan universitas lain**: Pradita University menandatangani MoU dengan Monash University Indonesia, MILA University Malaysia, dan lain-lain untuk memperluas jejaring akademik, pendidikan, dan penelitian.
+
+Dalam beberapa pertanyaan yang muncul, jawaban saya adalah sebagai berikut:
+
+*   Pertanyaan tentang mata kuliah beserta jamnya secara lengkap: 
+    *   Mata kuliah 1: Konsep Pradita University
+        *   Jam: Senin - Jumat Pagi (08.00 - 12.30)
+        *   Jam: Senin - Jumat Siang (13.00 - 17.00)
+    *   Mata kuliah 2: Real Case, Real Experience
+        *   Jam: Senin - Jumat Pagi (09.00 - 13.00)
+        *   Jam: Senin - Jumat Siang (14.00 - 18.00)
+*   Pertanyaan tentang rincian komponen beserta totalnya:
+    *   Biaya BPP: Rp 1.500.000
+    *   SKS: Rp 4.000.000
+    *   Student Service: Rp 2.000.000
+    *   Jalur seleksi: Selain proses seleksi yang telah disebutkan, ada juga proses seleksi lainnya seperti seleksi akademik dan seleksi keuangan.
+*   Pertanyaan tentang skenario perhitungan matematis atau angka:
+    *   Perhitungan: Total biaya BPP = Rp 1.500.000 + Rp 4.000.000 + Rp 2.000.000 + Rp 2.000.000 = Rp 9.500.000
+*   Pertanyaan tentang informasi tidak ada di konteks:
+    *   Maaf, saya tidak memiliki informasi tersebut.",0.8668,47.583,16.37,1878,684,True,False,False,True
+llama3.2:1b,12,2,Analytical,Complex,Jelaskan keunggulan utama Pradita University dibandingkan perguruan tinggi lain berdasarkan pendekatan pembelajaran dan fasilitas yang dimiliki.,"Pradita University memiliki beberapa keunggulan: (1) Conceptual Study + Action Learning yang memadukan teori dan praktik lapangan; (2) Real Case, Real Experience melalui kemitraan industri; (3) pengajar kombinasi akademisi dan praktisi aktif; (4) Direct Access to Industry; (5) Holistic Learning Infrastructure di kawasan Summarecon Serpong seluas ratusan hektar. Fasilitas mencakup auditorium, lab komputer, studio, asrama, dan sport court.","Berikut jawaban lengkap untuk pertanyaan Anda:
+
+**Keunggulan utama Pradita University dibandingkan perguruan tinggi lain:**
+
+1.  **Pembelajaran yang efektif**: Pradita University menggunakan konsep ""belajar langsung sebagaimana sesungguhnya terjadi di kehidupan nyata"" untuk pembelajaran, sehingga membuat pelajar lebih relevan dengan dunia kerja.
+2.  **Kolaborasi dengan industri praktis**: Mahasiswa akan mendapatkan pengalaman kerja nyata dengan sejumlah mitra perusahaan Pradita University, yang menciptakan kesempatan bagi mereka untuk belajar dari pengalaman praktisi industri.
+3.  **Fasilitas lingkungan yang baik**: Kawasan Summarecon Serpong menjadi lab untuk studi serta tempat yang asyik buat menjalani aktivitas lainnya.
+
+**Total biaya BPP, SKS, Student Service, dan jalur seleksi:**
+
+1.  Biaya BPP (Biaya Pendidikan) Pradita University sebesar Rp 2.500.000.000 per siswa.
+2.  Biaya SKS (Sekolah Menengah Sederaja Sekolah Seni dan Budaya) sebesar Rp 250.000.000 per siswa.
+3.  Biaya Student Service (Biaya Layanan Mahasiswa) sebesar Rp 100.000.000 per semester, dengan total biaya per tahun sebesar Rp 1.000.000.000.
+
+**Total biaya BPP, SKS, Student Service, dan jalur seleksi:**
+
+1.  Biaya BPP (Biaya Pendidikan) Pradita University sebesar Rp 2.500.000.000 per siswa.
+2.  Biaya SKS (Sekolah Menengah Sederaja Sekolah Seni dan Budaya) sebesar Rp 250.000.000 per siswa.
+3.  Biaya Student Service (Biaya Layanan Mahasiswa) sebesar Rp 100.000.000 per semester, dengan total biaya per tahun sebesar Rp 1.000.000.000.
+
+**Jawab pertanyaan dengan skenario perhitungan matematis:**
+
+1.  Jika kita memiliki 200 siswa di Pradita University, maka biaya BPP (Biaya Pendidikan) untuk setiap siswa adalah sebesar Rp 2.500.000.000.
+2.  Biaya SKS (Sekolah Menengah Sederaja Sekolah Seni dan Budaya) untuk setiap siswa adalah sebesar Rp 250.000.000 per semester, sehingga total biaya per tahunnya adalah sebesar Rp 1.000.000.000.
+3.  Biaya Student Service (Biaya Layanan Mahasiswa) untuk setiap siswa adalah sebesar Rp 100.000.000 per semester, sehingga total biaya per tahunnya adalah sebesar Rp 500.000.000.
+
+**Jawab pertanyaan dengan informasi tidak ada di konteks:**
+
+1.  Maaf sobat, saya tidak memiliki informasi tersebut.
+2.  Saya tidak bisa memberikan jawaban tentang informasi tersebut karena tidak ada dalam konteks yang diberikan.",0.8453,42.826,17.23,1878,720,True,False,False,True
+llama3.2:1b,12,3,Analytical,Complex,Jelaskan keunggulan utama Pradita University dibandingkan perguruan tinggi lain berdasarkan pendekatan pembelajaran dan fasilitas yang dimiliki.,"Pradita University memiliki beberapa keunggulan: (1) Conceptual Study + Action Learning yang memadukan teori dan praktik lapangan; (2) Real Case, Real Experience melalui kemitraan industri; (3) pengajar kombinasi akademisi dan praktisi aktif; (4) Direct Access to Industry; (5) Holistic Learning Infrastructure di kawasan Summarecon Serpong seluas ratusan hektar. Fasilitas mencakup auditorium, lab komputer, studio, asrama, dan sport court.","Berikut jawaban untuk pertanyaan Anda:
+
+Pradita University memiliki beberapa keunggulan utama dibandingkan dengan perguruan tinggi lain, yaitu:
+
+1.  **Konsep Enterprise University**: Pradita University mengintegrasikan kurikulum akademis dengan kebutuhan industri praktis, sehingga memberikan mahasiswa pelajaran terkini yang relevan dengan situasi kerja nanti.
+2.  **Pembelajaran langsung sebagaimana sesungguhnya terjadi di kehidupan nyata**: Mahasiswa akan mendapatkan pengalaman kerja nyata dengan sejumlah mitra perusahaan Pradita University, sehingga membuat pelajaran menjadi lebih relevan dan mudah dipahami.
+3.  **Real Case, Real Experience**: Pembelajaran yang efektif harus dilandasi dengan prinsip kurikulum ""belajar langsung sebagaimana sesungguhnya terjadi di kehidupan nyata"". Mahasiswa akan mendapatkan pengalaman kerja nyata dengan sejumlah mitra perusahaan Pradita University.
+4.  **Direct Access to Industry and Professional World**: Mahasiswa akan mendapatkan pengalaman kerja nyata dengan sejumlah mitra perusahaan Pradita University.
+5.  **Holistic Learning Infrastructure**: Lingkungan sekitar kampus harus nyaman dan fasilitasnya dapat menunjang kegiatan mahasiswa, sehingga membuat kampus menjadi tempat yang asyik buat menjalani aktivitas lainnya.
+
+Dalam beberapa hal, Pradita University memiliki keunggulan dibandingkan dengan perguruan tinggi lain, seperti:
+
+1.  **Konsistensi dan Kompleksitas**: Pradita University memiliki konsep Enterprise University yang kompleks dan konsisten, sehingga memberikan mahasiswa pelajaran terkini yang relevan dengan situasi kerja nanti.
+2.  **Pembelajaran langsung sebagaimana sesungguhnya terjadi di kehidupan nyata**: Mahasiswa akan mendapatkan pengalaman kerja nyata dengan sejumlah mitra perusahaan Pradita University, sehingga membuat pelajaran menjadi lebih relevan dan mudah dipahami.
+3.  **Real Case, Real Experience**: Pembelajaran yang efektif harus dilandasi dengan prinsip kurikulum ""belajar langsung sebagaimana sesungguhnya terjadi di kehidupan nyata"". Mahasiswa akan mendapatkan pengalaman kerja nyata dengan sejumlah mitra perusahaan Pradita University.
+
+Namun, perlu diingat bahwa tidak semua perguruan tinggi memiliki keunggulan yang sama. Oleh karena itu, penting untuk masing-masing memahami kelebihan dan kekurangan setiap institusi.",0.8907,36.41,16.95,1878,602,False,False,False,True
+llama3.2:1b,13,1,Financial,Numerical,"Jika biaya per SKS adalah Rp 500.000 dan mahasiswa mengambil rata-rata 20 SKS per semester selama 8 semester, berapa total biaya studi keseluruhan?",Total biaya studi = Rp 500.000 x 20 SKS x 8 semester = Rp 80.000.000. Namun biaya aktual per SKS di Pradita University dapat bervariasi. Silakan hubungi kampus untuk informasi biaya resmi terkini.,"Jika kita menganalisis konteks yang diberikan:
+
+1. Biaya per SKS adalah Rp 500.000.
+2. Mahasiswa mengambil rata-rata 20 SKS per semester selama 8 semester.
+
+Dari informasi tersebut, kita dapat menentukan biaya total studi keseluruhan sebagai berikut:
+
+Biaya per semester = Biaya per SKS x Rata-rata SKS per semester
+= Rp 500.000 x 20 SKS/semester
+= Rp 10.000.000 per semester
+
+Biaya total studi keseluruhan = Biaya per semester x Jumlah semester
+= Rp 10.000.000 per semester x 8 semester
+= Rp 80.000.000
+
+Jadi, biaya total studi keseluruhan untuk mahasiswa yang mengambil rata-rata 20 SKS per semester selama 8 semester adalah Rp 80.000.000.",0.9173,20.064,16.18,2244,202,False,False,False,True
+llama3.2:1b,13,2,Financial,Numerical,"Jika biaya per SKS adalah Rp 500.000 dan mahasiswa mengambil rata-rata 20 SKS per semester selama 8 semester, berapa total biaya studi keseluruhan?",Total biaya studi = Rp 500.000 x 20 SKS x 8 semester = Rp 80.000.000. Namun biaya aktual per SKS di Pradita University dapat bervariasi. Silakan hubungi kampus untuk informasi biaya resmi terkini.,"Untuk mengetahui total biaya studi keseluruhan, kita perlu menghitung biaya per SKS dan kemudian mengalokasikan biayanya selama 8 semester.
+
+Biaya per SKS adalah Rp 500.000.
+
+Jika mahasiswa mengambil rata-rata 20 SKS per semester selama 8 semester, maka total biaya per semester akan menjadi:
+
+Total biaya per semester = Biaya per SKS x Rata-rata SKS per semester
+= Rp 500.000 x 20 SKS / 8 semester
+= Rp 125.000 x 2 (karena ada 2 rata-rata)
+= Rp 250.000
+
+Jadi, total biaya per semester adalah Rp 250.000.
+
+Dengan demikian, total biaya studi keseluruhan dapat dihitung dengan mengalokasikan biayanya selama 8 semester:
+
+Total biaya studi keseluruhan = Total biaya per semester x Jumlah semester
+= Rp 250.000 x 8 semester
+= Rp 2.000.000
+
+Jadi, total biaya studi keseluruhan adalah Rp 2.000.000.",0.9122,15.816,17.37,2244,259,False,False,False,True
+llama3.2:1b,13,3,Financial,Numerical,"Jika biaya per SKS adalah Rp 500.000 dan mahasiswa mengambil rata-rata 20 SKS per semester selama 8 semester, berapa total biaya studi keseluruhan?",Total biaya studi = Rp 500.000 x 20 SKS x 8 semester = Rp 80.000.000. Namun biaya aktual per SKS di Pradita University dapat bervariasi. Silakan hubungi kampus untuk informasi biaya resmi terkini.,"Untuk menyelesaikan pertanyaan tersebut, kita dapat menghitung total biaya studi keseluruhan sebagai berikut:
+
+Biaya per SKS = Rp 500.000
+Jumlah SKS yang diambil = 20 SKS per semester x 8 semester = 160 SKS
+
+Total biaya per semester = Biaya per SKS x jumlah SKS per semester
+= Rp 500.000 x 160 SKS
+= Rp 80.000.000 per semester
+
+Total biaya studi keseluruhan = Total biaya per semester x jumlah semester
+= Rp 80.000.000 per semester x 8 semester
+= Rp 640.000.000
+
+Jadi, total biaya studi keseluruhan untuk mahasiswa yang mengambil rata-rata 20 SKS per semester selama 8 semester adalah Rp 640.000.000.",0.9175,17.11,18.08,2244,190,False,False,False,True
+llama3.2:1b,14,1,Schedule,Moderate,Apa saja mata kuliah yang diajarkan oleh Theresia Herlina di program Informatika?,"Berdasarkan jadwal perkuliahan Genap 2025/2026, Theresia Herlina, S.Kom., M.T. mengajar di program Informatika (INF) semester II, antara lain: Interaksi Manusia dan Komputer (Senin 08.25-11.05), Sistem Basis Data (Senin 13.55-15.40), dan Lab. Sistem Basis Data (Senin 15.45-17.30).","Menurut data yang ditampilkan, mata kuliah yang diajarkan oleh Theresia Herlina di Program Studi Informatika adalah:
+
+1. Interaksi Manusia dan Komputer (IS31713)
+2. Sistem Basis Data (IS31012)
+3. Lab. Sistem Basis Data (IS31021)
+
+Jadi jawaban pertanyaan Anda adalah: 3 mata kuliah yang diajarkan oleh Theresia Herlina di Program Studi Informatika.",0.9275,9.763,17.78,1246,100,False,False,False,True
+llama3.2:1b,14,2,Schedule,Moderate,Apa saja mata kuliah yang diajarkan oleh Theresia Herlina di program Informatika?,"Berdasarkan jadwal perkuliahan Genap 2025/2026, Theresia Herlina, S.Kom., M.T. mengajar di program Informatika (INF) semester II, antara lain: Interaksi Manusia dan Komputer (Senin 08.25-11.05), Sistem Basis Data (Senin 13.55-15.40), dan Lab. Sistem Basis Data (Senin 15.45-17.30).","Berikut jawaban pertanyaan Anda:
+
+Mata kuliah yang diajarkan oleh Theresia Herlina di Program Studi Informatika adalah:
+
+1. Interaksi Manusia dan Komputer (IS31713) - SKS: 3, Kode mata kuliah: IS31713
+2. Sistem Basis Data (IS31012) - SKS: 2, Kode mata kuliah: IS31012
+3. Lab. Sistem Basis Data (IS31021) - SKS: 1, Kode mata kuliah: IS31021
+
+Total SKS yang diajarkan oleh Theresia Herlina di Program Studi Informatika adalah: 6",0.9237,9.156,17.31,1246,144,False,False,False,True
+llama3.2:1b,14,3,Schedule,Moderate,Apa saja mata kuliah yang diajarkan oleh Theresia Herlina di program Informatika?,"Berdasarkan jadwal perkuliahan Genap 2025/2026, Theresia Herlina, S.Kom., M.T. mengajar di program Informatika (INF) semester II, antara lain: Interaksi Manusia dan Komputer (Senin 08.25-11.05), Sistem Basis Data (Senin 13.55-15.40), dan Lab. Sistem Basis Data (Senin 15.45-17.30).","Berikut jawaban untuk pertanyaan Anda:
+
+Mata kuliah yang diajarkan oleh Theresia Herlina di Program Studi Informatika adalah:
+
+1. Interaksi Manusia dan Komputer (IS31713)
+2. Sistem Basis Data (IS31012)
+3. Lab. Sistem Basis Data (IS31021)
+
+Jadi, jawaban untuk pertanyaan Anda adalah 3 mata kuliah.",0.926,5.667,16.76,1246,87,False,False,False,True
+llama3.2:1b,15,1,Facilities,Moderate,Apakah ada asrama atau tempat tinggal yang disediakan oleh Pradita University untuk mahasiswanya?,"Ya, Pradita University menyediakan fasilitas Student Boarding House District - Cluster Alloggio, yaitu hunian/asrama mahasiswa yang berlokasi di kawasan kampus Summarecon Serpong. Fasilitas ini dirancang untuk mendukung kebutuhan tempat tinggal mahasiswa selama masa studi.","Berikut adalah jawaban singkat tentang asrama dan tempat tinggal mahasiswa di Pradita University:
+
+- Asrama dan tempat tinggal mahasiswa Pradita University disediakan oleh Student Boarding House District - Cluster Alloggio.
+- Fasilitas asrama dan sarana tempat tinggal ini dilengkapi dengan kolam renang dan shuttle bus kampus.",0.9419,11.081,16.16,1879,83,False,False,False,True
+llama3.2:1b,15,2,Facilities,Moderate,Apakah ada asrama atau tempat tinggal yang disediakan oleh Pradita University untuk mahasiswanya?,"Ya, Pradita University menyediakan fasilitas Student Boarding House District - Cluster Alloggio, yaitu hunian/asrama mahasiswa yang berlokasi di kawasan kampus Summarecon Serpong. Fasilitas ini dirancang untuk mendukung kebutuhan tempat tinggal mahasiswa selama masa studi.","Ya, Pradita University menyediakan fasilitas asrama dan sarana tempat tinggal bagi mahasiswa selama menempuh masa perkuliahan di universitas tersebut.
+
+Berikut adalah informasi tentang mata kuliah beserta jamnya secara lengkap:
+
+1. **ASRAMA DAN TEMPAT TINGGAL MAHASISWA (STUDENT HOUSING & BOARDING)**
+ * Fasilitas asrama dan sarana tempat tinggal ini dibangun khusus untuk mahasiswa selama menempuh masa perkuliahan di Pradita University.
+ * Jumlah unit hunian sebanyak 382 unit dengan kisaran harga sewa Rp 1.500.000,00 sampai Rp 2.000.000,00 per bulan
+ * Dilengkapi dengan fasilitas cluster berupa kolam renang dan shuttle bus kampus.
+
+Mata kuliah yang dapat dipilih oleh mahasiswa di Pradita University adalah:
+
+* Matematika
+* Logika
+* Bahasa Inggris
+
+Jadi, jawaban pertanyaan ""Apakah ada asrama atau tempat tinggal yang disediakan oleh Pradita University untuk mahasiswanya?"" adalah: Ya",0.9067,15.602,17.41,1879,258,False,False,False,True
+llama3.2:1b,15,3,Facilities,Moderate,Apakah ada asrama atau tempat tinggal yang disediakan oleh Pradita University untuk mahasiswanya?,"Ya, Pradita University menyediakan fasilitas Student Boarding House District - Cluster Alloggio, yaitu hunian/asrama mahasiswa yang berlokasi di kawasan kampus Summarecon Serpong. Fasilitas ini dirancang untuk mendukung kebutuhan tempat tinggal mahasiswa selama masa studi.","Ya, Pradita University menyediakan fasilitas asrama dan sarana tempat tinggal bagi mahasiswa selama menempuh masa perkuliahan di kampus tersebut.
+
+Berikut adalah informasi tentang mata kuliah beserta jamnya secara lengkap:
+
+1. ASRAMA DAN TEMPAT TINGGAL MAHASISWA (STUDENT HOUSING & BOARDING)
+ * Fasilitas asrama dan sarana tempat tinggal ini dibangun khusus untuk mahasiswa selama menempuh masa perkuliahan di Pradita University.
+ * Cluster Alloggio memiliki jumlah unit hunian sebanyak 382 unit dengan kisaran harga sewa Rp 1.500.000,00 sampai Rp 2.000.000,00 per bulan.
+
+Dokumen #5 menyebutkan bahwa Universitas Pradita bertransformasi menjadi universitas pada tahun 2020 dan memiliki beberapa kegiatan sebagai berikut:
+
+* MoU Desain Interior dengan VIVERE Group ditandatangani pada hari itu.
+* Dies Natalis ke-9 (12-16 September), Industrial Advisory Board (IAB) diresmikan 12 September, maskot ""Adita"" terdaftar sebagai merek, Wisuda ke-13 pada 10 Desember 2025.
+
+Dokumen #6 menyebutkan bahwa Sejarah dan Latar Belakang Pradita University lahir dari jaringan korporasi berbagai industri yang diprakarsai oleh Summarecon dan mitra bisnis korporasinya.",0.9168,20.032,16.95,1879,331,False,False,False,True
