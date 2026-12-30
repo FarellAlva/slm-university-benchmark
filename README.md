@@ -1,34 +1,48 @@
 # slm-university-benchmark
 
-Code, evaluation dataset, model outputs, and analysis scripts for the paper:
+Code, 30-question evaluation benchmark, Ollama GGUF digests and configuration, raw model outputs (**780** scored cells across five controlled experiments plus **36** pilot CUDA concurrency calls), anonymized three-rater blind human scores, blind dual-LLM judge packets and score logs, dedicated 4 GiB RTX 3050 CUDA VRAM/latency traces, and deterministic statistical and plotting scripts accompanying the paper:
 
-> Performance Comparison of Small Language Models as University Information Service Assistants  
-> Farell Alvaro Theriono, Handri Santoso, Erick Dazki  
+> **Performance Comparison of Small Language Models as University Information Service Assistants**  
+> Farell Alvaro Theriono\*, Handri Santoso, Erick Dazki  
 > Department of Informatics Program, Universitas Pradita, Tangerang, Indonesia
 
-## About
+---
 
-This repository contains the on-premise Retrieval-Augmented Generation (RAG) assistant and evaluation benchmark used in the paper. The system runs locally via Ollama on a consumer laptop GPU (NVIDIA RTX 3050 Mobile, 4 GB VRAM) so student queries stay within institutional infrastructure under Indonesia's Personal Data Protection Law (Law No. 27 of 2022).
+## Overview (Pure 4 GiB CUDA Benchmark — 5 Experiments, 780 Scored Responses)
 
-Three open-weight 1-2B parameter Small Language Models (`gemma2:2b`, `qwen3:1.7b` with `think=false`, and `llama3.2:1b`) were evaluated on 15 Indonesian university queries across 3 seeded runs each (135 generations) using:
+This repository archives an on-premise Indonesian Retrieval-Augmented Generation (RAG) assistant and controlled five-experiment evaluation running locally via **Ollama `v0.30.9`** strictly on a dedicated consumer **4 GiB VRAM GPU (NVIDIA GeForce RTX 3050 Laptop GPU, driver `617.14`, `OLLAMA_VULKAN=0`, 100% GPU layer offload verified via `/api/ps` and `nvidia-smi`)**. Keeping inference entirely on-premise avoids transmitting student queries to third-party cloud LLM APIs, supporting institutional privacy goals under Indonesia's Personal Data Protection Law (UU No. 27 Tahun 2022).
 
-1. Embedding cosine similarity (`intfloat/multilingual-e5-base`)
-2. Two LLM judges (`Gemini 4 Neon` and `Claude Sonnet 5.5`, high reasoning effort)
-3. Human review by a domain expert using the same weighted rubric (factual accuracy 40%, completeness 30%, relevance 20%, clarity 10%)
-4. Runtime efficiency (latency, token throughput, and measured completion tokens from Ollama `eval_count`)
+### Key Components
+- **30 Indonesian University Queries (`eval/ground_truth_v2.csv`)**: Partitioned into **Set A (Development, `Q01–Q15`)** and **Set B (Held-Out, `Q16–Q30`, authored strictly after pipeline freeze)** across six helpdesk archetypes: Direct Factual (`n=10`), Moderate Cross-Reference (`n=2`), Multi-Document Synthesis (`n=4`), Multi-Step Arithmetic (`n=5`), Colloquial/Ambiguous Student Chat (`n=4`), and Out-of-Scope Unanswerable Refusal Tests (`n=5`).
+- **Five Controlled Experiments (`780` scored responses in `results/revision_v3/`)**:
+  1. **Exp 1 (`exp1_main_30q_t04_270.jsonl`)**: Main RAG Benchmark (`T = 0.4`, 30Q × 3 SLMs × 3 runs = 270; `seed = 1, 2, 3`)
+  2. **Exp 2 (`all30_t00_default.jsonl`)**: Greedy Decoding Control (`T = 0.0`, 30Q × 3 SLMs × 3 runs = 270)
+  3. **Exp 3 (`all30_t00_matched_q4km.jsonl`)**: Matched `Q4_K_M` Quantization Control (`T = 0.0`, 30Q × 2 extra `Q4_K_M` models = 60, paired with native `Q4_K_M` `qwen3:1.7b`)
+  4. **Exp 4 (`all30_t00_no_rag.jsonl`)**: Closed-Book No-RAG Ablation (`T = 0.0`, 30Q × 3 SLMs = 90)
+  5. **Exp 5 (`all30_t00_larger_baseline.jsonl`)**: Commercial Cloud API Baseline (`gemini-3.5-flash-lite`, `T = 0.0`, 30Q × 3 runs = 90)
+- **Pilot 4-Query CUDA Concurrency Test (`results/revision_v3/uji_concurrency/`)**: `C = 1, 2, 4` simultaneous client requests over `Q01, Q07, Q13, Q20` (`36` CUDA calls, default `OLLAMA_NUM_PARALLEL = auto` / 1-slot serialized queuing) with full `nvidia-smi` VRAM and temperature traces (`1,039–2,201 MiB` [`1.01–2.15 GiB`], 100% offload).
+- **Multi-Perspective Evaluation**:
+  - **Standalone Retrieval (`retrieval_metrics.json`)**: Across 25 answerable queries: `Recall@1 = 0.88`, `Recall@3 = 1.00`, `Recall@6 = 1.00`, `MRR = 0.9333`, `Full Fact Coverage@6 = 0.92` (`243.4 ms` answerable mean; `248.4 ms` across all 30 queries).
+  - **Three Blind Human Raters (`human_3raters_90_anonymized.csv`, `human_3raters_90.json`)**: 1 internal non-author faculty domain expert (Universitas Pradita) + 2 independent external raters (BINUS University & Gunadarma University) scoring all 90 Run-1 responses of Exp 1 with per-rater permuted model order. Overall `ICC(2,1) = 0.9816`, `ICC(2,k) = 0.9938`, Krippendorff's `α = 0.9815`, mean spread `6.30` pts; **mid-range partial items (`20–90`, `n = 34`): `ICC(2,1) = 0.8940`** (spread `11.85` pts); external-only `ICC(2,1) = 0.9879`; affiliation-bias check confirms internal rater graded more stringently (`Δ = −3.65`, `p < 0.0001`) uniformly across all 3 models (ANOVA `F = 0.107, p = 0.8988`).
+  - **Dual Blind LLM Judges (`llm_as_a_judged/`)**: **552** deduplicated blind items (`judge_master_blind_packet_v3.jsonl`) scored independently by **Claude Opus 5.5 High** (Anthropic) and **Gemini Neon High** (Google) using the exact prompt in `PROMPT_LLM_JUDGE_MASTER.txt`, including `faithfulness_to_context` (`r = 0.9841` cross-judge; `r = 0.9875` vs. 3-human consensus; within-question borderline agreement `r(Δ) = 0.9164–0.9899`, `88.0%–95.3%` non-tied concordance, `100%` for `|Δ| ≥ 5`).
+  - **Non-Circular Dual-Embedding Audit (`independent_metrics_all.json`)**: `intfloat/multilingual-e5-base` (`r = −0.017` vs. human; `r = −0.005`, `34` FP vs. judge) vs. independent `paraphrase-multilingual-mpnet-base-v2` (`r = 0.180` vs. human; `r = 0.186`, `19` FP vs. judge).
 
-## Summary of Results (15 Run-Averaged Questions, 3 Runs Each)
+---
 
-| Model | Quantization | Semantic Sim. | Gemini 4 Neon | Claude Sonnet 5.5 | Human Review | Latency (s) | Throughput (tok/s) | Output Tokens |
-| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| `qwen3:1.7b` (think=false) | `Q4_K_M` | 0.937 ± 0.021 | 90.3 ± 8.3 | 90.7 ± 7.8 | 90.9 ± 7.7 | 16.7 ± 7.6 | 14.78 ± 0.68 | 187.3 |
-| `gemma2:2b` | `Q4_0` | 0.929 ± 0.028 | 86.7 ± 18.6 | 87.3 ± 17.6 | 86.7 ± 19.7 | 17.9 ± 7.7 | 9.66 ± 0.38 | 124.2 |
-| `llama3.2:1b` | `Q8_0` | 0.915 ± 0.027 | 61.0 ± 22.0 | 58.1 ± 22.5 | 57.2 ± 23.9 | 18.9 ± 10.6 | 17.32 ± 0.71 | 265.5 |
+## Headline Results (Pure 4 GiB CUDA RTX 3050)
 
-Key takeaways:
-- `qwen3:1.7b` and `gemma2:2b` both outperformed `llama3.2:1b` on human review and both LLM judges (paired t-test `p < 0.002`, Wilcoxon `p <= 0.0012`).
-- Both LLM judges correlated closely with human review (`r = 0.994` for Gemini 4 Neon, `r = 0.987` for Claude Sonnet 5.5 over 135 responses), while embedding similarity correlated weakly with factual accuracy (`r = 0.493`) and produced 15 false-positive cases (`SemSim >= 0.88` with `Human <= 35.0`).
-- Multi-step arithmetic (Q13) and run-to-run factual drift in the 1B model were the main error sources.
+| Model (Total Params, Quant.) | Exp 1 3-Human (30Q) | Exp 1 Dual-Judge (270) | Exp 2 Greedy (`T=0.0`) | Exp 3 Matched `Q4_K_M` | Exp 4 No-RAG | Exp 1 CUDA E2E Mean / Med / P95 | Peak `nvidia-smi` VRAM (100%) | `T=0.0` 3-Run Exact |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| **`gemma2:2b`** (`2.6B`, `Q4_0` / `Q4_K_M`) | **83.81** | **84.58** *(Faith 91.8)* | **85.06** | **84.03** | 46.76 *(RAG +38.30)* | 2.84 s / 2.58 s / 5.41 s | `2,125–2,201 MiB` (`2.08–2.15 GiB`) | 40.0% (`12/30`) |
+| **`qwen3:1.7b`** (`2.0B tot.`, `Q4_K_M`, `think=false`) | 78.13 *(NS p=0.362)* | 79.26 *(Faith 81.1)* | 81.16 | 81.16 *(native)* | 42.55 *(RAG +38.61)* | **2.46 s** / **2.27 s** / **4.96 s** | `1,721 MiB` (`1.68 GiB`) | **50.0%** (`15/30`) |
+| **`llama3.2:1b`** (`1.2B`, `Q8_0` / `Q4_K_M`) | 40.44 | 49.44 *(Faith 54.0)* | 56.58 | 54.93 *(1×4K loop)* | 39.59 *(RAG +16.99)* | 3.60 s / 3.08 s / 6.72 s | `1,529 / 1,041 MiB` (`1.49 / 1.02 GiB`) | **50.0%** (`15/30`) |
+| **`gemini-3.5-flash-lite`** (Cloud API, Exp 5) | — | — | **90.68** *(p_W ≤ 0.024)* | — | — | 3.90 s / 2.33 s / 9.96 s | Hosted Cloud | 26.7% (`8/30`) |
+
+- **Pareto Trade-Off (`gemma2:2b` vs. `qwen3:1.7b`)**: Overall paired tests across 30 questions are non-significant (`p_t = 0.362` human, `p_t = 0.189` judge; REML MixedLM marginal `p = 0.060–0.090`). `gemma2:2b` offers stronger context faithfulness (`91.8` vs. `81.1`) and held-out colloquial robustness (`82.5` vs. `42.8`), whereas `qwen3:1.7b` delivers lower mean CUDA E2E latency (`2.46 s` vs. `2.84 s`, `p = 0.013`), lower VRAM (`1.68` vs. `2.08 GiB`), and higher arithmetic accuracy (`69.9` vs. `50.7`).
+- **Cloud API Baseline (`gemini-3.5-flash-lite`)**: Scored significantly higher on paired Wilcoxon signed-rank tests (`p_W = 0.006–0.024`, driven primarily by multi-step arithmetic), while local `2.0B–2.6B` SLMs retained `89.5%–93.8%` of its overall quality with lower mean/P95 latency and zero per-token cloud transmission.
+- **Exact Byte-Determinism at `T = 0.0`**: Local CUDA (`40.0%–50.0%`) did not differ significantly from the hosted API (`26.7%`) on exact paired McNemar tests (`p = 0.092–0.344`).
+
+---
 
 ## Repository Layout
 
@@ -38,65 +52,80 @@ slm-university-benchmark/
 ├── LICENSE
 ├── requirements.txt
 ├── .env.example
-├── config.py                   # RAG & inference settings (chunk size 1350, top-k 6, pool factor 5)
-├── ingest.py                   # Chunking and ChromaDB indexing
-├── app.py                      # Local Streamlit UI
-├── rag/                        # Query preprocessing, retrieval, reranking, sanitization
-├── llm/                        # Local Ollama client
+├── config.py                                  # Frozen RAG & inference settings
+├── ingest.py                                  # Adaptive chunking & ChromaDB indexing
+├── app.py                                     # Local Streamlit UI
+├── rag/                                       # Intent regex, dense retrieval, MiniLM reranking, sanitization
+├── llm/                                       # Local Ollama client
 ├── data/
-│   ├── web/                    # 9 public text files from Universitas Pradita website
-│   └── jadwal/
-│       └── README.md           # Restriction notice for the 13 timetable PDFs
+│   ├── web/                                   # 9 public Universitas Pradita website text files
+│   └── jadwal/README.md                       # Institutional redistribution notice for 13 timetable PDFs
 ├── eval/
-│   ├── ground_truth.csv        # 15 Indonesian questions and reference answers
-│   ├── evaluate.py             # Benchmark runner (Ollama + E5 similarity + timing)
-│   ├── judge_prompt.txt        # LLM-as-a-Judge prompt (Appendix A)
-│   └── analyze_results.py      # Reproduces tables, paired tests, and correlations
+│   ├── ground_truth.csv                       # 15-question Set A subset
+│   ├── ground_truth_v2.csv                    # Complete 30-question benchmark (15 Dev + 15 Held-Out)
+│   ├── run_revision_v3_cuda.py                # Reproducible pure-CUDA runner for Experiments 1–4 (with /api/ps + nvidia-smi guard)
+│   ├── run_larger_api_baseline.py             # Reproducible runner for Experiment 5 (Cloud API baseline)
+│   ├── run_concurrency_test.py                # Pilot 4-query CUDA concurrency test (C = 1, 2, 4)
+│   ├── compute_retrieval_metrics.py           # Recall@k, MRR, Full Fact Coverage@6, reranker logits
+│   ├── verify_human_irr_v3.py                 # Standalone verifier of 3-rater ICC, bimodal ICC, & ANOVA from CSV
+│   ├── analyze_results_v3.py                  # Deterministic REML MixedLM, 10k cluster bootstrap, Wilcoxon, McNemar
+│   └── generate_figures_v3.py                 # Reproduces all 5 publication-ready 300-DPI PNG figures
 └── results/
-    ├── README.md               # Description of result CSVs
-    ├── model_outputs_135.csv   # All 135 model responses and runtime metrics
-    ├── evaluation_scores_135.csv # All 135 human and LLM-judge scores and notes
-    ├── per_question_scores.csv # Run-averaged per-question scores (Tables 7, 9, 10)
-    ├── overall_summary.csv     # Per-model summary (Table 5)
-    ├── paired_tests.csv        # Paired t-test, Wilcoxon, and Cohen's d_z (Table 6)
-    └── figures/
-        ├── fig3_mean_scores_ci.png
-        └── fig4_efficiency_quality_tradeoff.png
+    ├── README.md                              # Legacy 15-question (135-cell) results documentation
+    └── revision_v3/                           # Complete pure-CUDA 5-experiment benchmark archive
+        ├── ollama_config.json                 # Exact Ollama v0.30.9 tags, GGUF digests & GPU metadata
+        ├── contexts_30.json                   # Frozen Top-6 retrieved contexts for Q01–Q30
+        ├── retrieval_metrics.json             # Recall@1/3/6, MRR, Full Coverage@6, retrieval timing
+        ├── exp1_main_30q_t04_270.jsonl        # Exp 1 (270 cells, T = 0.4)
+        ├── all30_t00_default.jsonl            # Exp 2 (270 cells, T = 0.0)
+        ├── all30_t00_matched_q4km.jsonl       # Exp 3 (60 cells, matched Q4_K_M, T = 0.0)
+        ├── all30_t00_no_rag.jsonl             # Exp 4 (90 cells, closed-book No-RAG, T = 0.0)
+        ├── all30_t00_larger_baseline.jsonl    # Exp 5 (90 cells, gemini-3.5-flash-lite, T = 0.0)
+        ├── human_3raters_90_anonymized.csv    # Clean anonymized per-rater 3-human scores (90 Run-1 items)
+        ├── human_3raters_90.json              # Full 3-rater human consensus, IRR, bimodal & ANOVA JSON
+        ├── independent_metrics_all.json       # mE5 vs. independent MPNet, numeric grounding & error taxonomy
+        ├── PROMPT_LLM_JUDGE_MASTER.txt        # Verbatim blind LLM-as-a-Judge prompt
+        ├── judge_master_blind_mapping_v3.json # Mapping for 552 deduplicated blind items
+        ├── judge_master_blind_packet_v3.jsonl # Complete 552-item blind judge evaluation packet
+        ├── llm_as_a_judged/                   # Blind Claude Opus 5.5 High & Gemini Neon High JSONL logs (552 each)
+        ├── final_statistics_v3.json           # Deterministic complete statistical report
+        ├── FINAL_TABLES_AND_STATS_v3.md       # Clean summary tables
+        ├── uji_concurrency/                   # Pilot C=1,2,4 CUDA concurrency logs & nvidia-smi CSV traces
+        └── figures/                           # 5 publication-ready 300-DPI PNG figures
 ```
 
-## Reproducing the Paper Numbers
+---
 
-No GPU is required to verify the tables and statistical tests from `results/`:
+## Reproducing All Statistics, Human IRR, Retrieval Metrics, and Figures (No GPU Required)
 
 ```bash
-pip install numpy scipy
-python eval/analyze_results.py
+pip install numpy scipy pandas openpyxl matplotlib statsmodels
+python eval/verify_human_irr_v3.py
+python eval/compute_retrieval_metrics.py
+python eval/analyze_results_v3.py
+python eval/generate_figures_v3.py
 ```
 
-## Running the Local System
+## Running Local Inference on Dedicated 4 GiB CUDA
 
-Tested on NVIDIA RTX 3050 Mobile (4 GB VRAM), Intel Core i5-12500H, 16 GB RAM, Python 3.10+, and Ollama v0.30.9.
+```powershell
+# Enforce dedicated discrete-GPU CUDA execution on Windows 11 under Ollama v0.30.9
+$env:OLLAMA_VULKAN = "0"
+ollama serve
+```
 
 ```bash
-# 1. Install dependencies and pull models
-pip install -r requirements.txt
 ollama pull gemma2:2b
 ollama pull qwen3:1.7b
 ollama pull llama3.2:1b
+ollama pull gemma2:2b-instruct-q4_K_M
+ollama pull llama3.2:1b-instruct-q4_K_M
 
-# 2. Build ChromaDB index from data/web/ (add timetable PDFs to data/jadwal/ if authorized)
 python ingest.py
-
-# 3. Run Streamlit UI or benchmark script
-streamlit run app.py
-python eval/evaluate.py --models gemma2:2b qwen3:1.7b llama3.2:1b --runs 3
+python eval/run_revision_v3_cuda.py
+python eval/run_concurrency_test.py --tag cuda_rtx3050
 ```
-
-## Data Availability
-
-- Publicly included: 15 ground-truth questions and reference answers (`eval/ground_truth.csv`), all 135 model outputs (`results/model_outputs_135.csv`), human and judge scores (`results/evaluation_scores_135.csv`), aggregated result tables, and the 9 public university web text files (`data/web/`).
-- Not publicly redistributed: the 13 semester timetable PDFs (`data/jadwal/`) provided by Universitas Pradita for this study due to institutional restrictions. They are available from the corresponding author upon reasonable request and institutional approval.
 
 ## License
 
-Code is licensed under the [MIT License](LICENSE). Text excerpts in `data/web/` remain the property of Universitas Pradita.
+Code is licensed under the [MIT License](LICENSE). Public institutional text excerpts in `data/web/` remain the property of Universitas Pradita. Raw institutional timetable PDFs (`data/jadwal/`) are not redistributed due to institutional restrictions and are available from the corresponding author upon reasonable request and institutional approval.

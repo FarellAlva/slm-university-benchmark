@@ -1,0 +1,7028 @@
+{
+  "total_cells": 780,
+  "unique_items": 552,
+  "carried_from_v2": 119,
+  "delta_to_score": 433,
+  "rows": [
+    {
+      "judge_id": "JV3_0001",
+      "experiment": "Exp1_Main_T04",
+      "model": "gemma2:2b",
+      "question_id": 1,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0002",
+      "experiment": "Exp1_Main_T04",
+      "model": "gemma2:2b",
+      "question_id": 1,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0003",
+      "experiment": "Exp1_Main_T04",
+      "model": "gemma2:2b",
+      "question_id": 1,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0004",
+      "experiment": "Exp1_Main_T04",
+      "model": "gemma2:2b",
+      "question_id": 2,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0005",
+      "experiment": "Exp1_Main_T04",
+      "model": "gemma2:2b",
+      "question_id": 2,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0006",
+      "experiment": "Exp1_Main_T04",
+      "model": "gemma2:2b",
+      "question_id": 2,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0007",
+      "experiment": "Exp1_Main_T04",
+      "model": "gemma2:2b",
+      "question_id": 3,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0008",
+      "experiment": "Exp1_Main_T04",
+      "model": "gemma2:2b",
+      "question_id": 3,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0009",
+      "experiment": "Exp1_Main_T04",
+      "model": "gemma2:2b",
+      "question_id": 3,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0010",
+      "experiment": "Exp1_Main_T04",
+      "model": "gemma2:2b",
+      "question_id": 4,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0011",
+      "experiment": "Exp1_Main_T04",
+      "model": "gemma2:2b",
+      "question_id": 4,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0011",
+      "experiment": "Exp1_Main_T04",
+      "model": "gemma2:2b",
+      "question_id": 4,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0012",
+      "experiment": "Exp1_Main_T04",
+      "model": "gemma2:2b",
+      "question_id": 5,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0013",
+      "experiment": "Exp1_Main_T04",
+      "model": "gemma2:2b",
+      "question_id": 5,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0014",
+      "experiment": "Exp1_Main_T04",
+      "model": "gemma2:2b",
+      "question_id": 5,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0015",
+      "experiment": "Exp1_Main_T04",
+      "model": "gemma2:2b",
+      "question_id": 6,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0016",
+      "experiment": "Exp1_Main_T04",
+      "model": "gemma2:2b",
+      "question_id": 6,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0017",
+      "experiment": "Exp1_Main_T04",
+      "model": "gemma2:2b",
+      "question_id": 6,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0018",
+      "experiment": "Exp1_Main_T04",
+      "model": "gemma2:2b",
+      "question_id": 7,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0019",
+      "experiment": "Exp1_Main_T04",
+      "model": "gemma2:2b",
+      "question_id": 7,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0020",
+      "experiment": "Exp1_Main_T04",
+      "model": "gemma2:2b",
+      "question_id": 7,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0021",
+      "experiment": "Exp1_Main_T04",
+      "model": "gemma2:2b",
+      "question_id": 8,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0022",
+      "experiment": "Exp1_Main_T04",
+      "model": "gemma2:2b",
+      "question_id": 8,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0023",
+      "experiment": "Exp1_Main_T04",
+      "model": "gemma2:2b",
+      "question_id": 8,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0024",
+      "experiment": "Exp1_Main_T04",
+      "model": "gemma2:2b",
+      "question_id": 9,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0025",
+      "experiment": "Exp1_Main_T04",
+      "model": "gemma2:2b",
+      "question_id": 9,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0026",
+      "experiment": "Exp1_Main_T04",
+      "model": "gemma2:2b",
+      "question_id": 9,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0027",
+      "experiment": "Exp1_Main_T04",
+      "model": "gemma2:2b",
+      "question_id": 10,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0028",
+      "experiment": "Exp1_Main_T04",
+      "model": "gemma2:2b",
+      "question_id": 10,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0028",
+      "experiment": "Exp1_Main_T04",
+      "model": "gemma2:2b",
+      "question_id": 10,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0029",
+      "experiment": "Exp1_Main_T04",
+      "model": "gemma2:2b",
+      "question_id": 11,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0030",
+      "experiment": "Exp1_Main_T04",
+      "model": "gemma2:2b",
+      "question_id": 11,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0031",
+      "experiment": "Exp1_Main_T04",
+      "model": "gemma2:2b",
+      "question_id": 11,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0032",
+      "experiment": "Exp1_Main_T04",
+      "model": "gemma2:2b",
+      "question_id": 12,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0033",
+      "experiment": "Exp1_Main_T04",
+      "model": "gemma2:2b",
+      "question_id": 12,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0034",
+      "experiment": "Exp1_Main_T04",
+      "model": "gemma2:2b",
+      "question_id": 12,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0035",
+      "experiment": "Exp1_Main_T04",
+      "model": "gemma2:2b",
+      "question_id": 13,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0036",
+      "experiment": "Exp1_Main_T04",
+      "model": "gemma2:2b",
+      "question_id": 13,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0037",
+      "experiment": "Exp1_Main_T04",
+      "model": "gemma2:2b",
+      "question_id": 13,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0038",
+      "experiment": "Exp1_Main_T04",
+      "model": "gemma2:2b",
+      "question_id": 14,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0039",
+      "experiment": "Exp1_Main_T04",
+      "model": "gemma2:2b",
+      "question_id": 14,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0039",
+      "experiment": "Exp1_Main_T04",
+      "model": "gemma2:2b",
+      "question_id": 14,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0040",
+      "experiment": "Exp1_Main_T04",
+      "model": "gemma2:2b",
+      "question_id": 15,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0041",
+      "experiment": "Exp1_Main_T04",
+      "model": "gemma2:2b",
+      "question_id": 15,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0042",
+      "experiment": "Exp1_Main_T04",
+      "model": "gemma2:2b",
+      "question_id": 15,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0043",
+      "experiment": "Exp1_Main_T04",
+      "model": "gemma2:2b",
+      "question_id": 16,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0044",
+      "experiment": "Exp1_Main_T04",
+      "model": "gemma2:2b",
+      "question_id": 16,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0045",
+      "experiment": "Exp1_Main_T04",
+      "model": "gemma2:2b",
+      "question_id": 16,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0046",
+      "experiment": "Exp1_Main_T04",
+      "model": "gemma2:2b",
+      "question_id": 17,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0047",
+      "experiment": "Exp1_Main_T04",
+      "model": "gemma2:2b",
+      "question_id": 17,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0048",
+      "experiment": "Exp1_Main_T04",
+      "model": "gemma2:2b",
+      "question_id": 17,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0049",
+      "experiment": "Exp1_Main_T04",
+      "model": "gemma2:2b",
+      "question_id": 18,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0050",
+      "experiment": "Exp1_Main_T04",
+      "model": "gemma2:2b",
+      "question_id": 18,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0051",
+      "experiment": "Exp1_Main_T04",
+      "model": "gemma2:2b",
+      "question_id": 18,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0052",
+      "experiment": "Exp1_Main_T04",
+      "model": "gemma2:2b",
+      "question_id": 19,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0053",
+      "experiment": "Exp1_Main_T04",
+      "model": "gemma2:2b",
+      "question_id": 19,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0054",
+      "experiment": "Exp1_Main_T04",
+      "model": "gemma2:2b",
+      "question_id": 19,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0055",
+      "experiment": "Exp1_Main_T04",
+      "model": "gemma2:2b",
+      "question_id": 20,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0056",
+      "experiment": "Exp1_Main_T04",
+      "model": "gemma2:2b",
+      "question_id": 20,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0057",
+      "experiment": "Exp1_Main_T04",
+      "model": "gemma2:2b",
+      "question_id": 20,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0058",
+      "experiment": "Exp1_Main_T04",
+      "model": "gemma2:2b",
+      "question_id": 21,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0059",
+      "experiment": "Exp1_Main_T04",
+      "model": "gemma2:2b",
+      "question_id": 21,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0059",
+      "experiment": "Exp1_Main_T04",
+      "model": "gemma2:2b",
+      "question_id": 21,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0060",
+      "experiment": "Exp1_Main_T04",
+      "model": "gemma2:2b",
+      "question_id": 22,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0061",
+      "experiment": "Exp1_Main_T04",
+      "model": "gemma2:2b",
+      "question_id": 22,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0062",
+      "experiment": "Exp1_Main_T04",
+      "model": "gemma2:2b",
+      "question_id": 22,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0063",
+      "experiment": "Exp1_Main_T04",
+      "model": "gemma2:2b",
+      "question_id": 23,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0064",
+      "experiment": "Exp1_Main_T04",
+      "model": "gemma2:2b",
+      "question_id": 23,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0065",
+      "experiment": "Exp1_Main_T04",
+      "model": "gemma2:2b",
+      "question_id": 23,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0066",
+      "experiment": "Exp1_Main_T04",
+      "model": "gemma2:2b",
+      "question_id": 24,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0067",
+      "experiment": "Exp1_Main_T04",
+      "model": "gemma2:2b",
+      "question_id": 24,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0068",
+      "experiment": "Exp1_Main_T04",
+      "model": "gemma2:2b",
+      "question_id": 24,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0069",
+      "experiment": "Exp1_Main_T04",
+      "model": "gemma2:2b",
+      "question_id": 25,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0070",
+      "experiment": "Exp1_Main_T04",
+      "model": "gemma2:2b",
+      "question_id": 25,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0070",
+      "experiment": "Exp1_Main_T04",
+      "model": "gemma2:2b",
+      "question_id": 25,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0071",
+      "experiment": "Exp1_Main_T04",
+      "model": "gemma2:2b",
+      "question_id": 26,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0071",
+      "experiment": "Exp1_Main_T04",
+      "model": "gemma2:2b",
+      "question_id": 26,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0071",
+      "experiment": "Exp1_Main_T04",
+      "model": "gemma2:2b",
+      "question_id": 26,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0072",
+      "experiment": "Exp1_Main_T04",
+      "model": "gemma2:2b",
+      "question_id": 27,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0073",
+      "experiment": "Exp1_Main_T04",
+      "model": "gemma2:2b",
+      "question_id": 27,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0073",
+      "experiment": "Exp1_Main_T04",
+      "model": "gemma2:2b",
+      "question_id": 27,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0074",
+      "experiment": "Exp1_Main_T04",
+      "model": "gemma2:2b",
+      "question_id": 28,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0075",
+      "experiment": "Exp1_Main_T04",
+      "model": "gemma2:2b",
+      "question_id": 28,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0075",
+      "experiment": "Exp1_Main_T04",
+      "model": "gemma2:2b",
+      "question_id": 28,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0076",
+      "experiment": "Exp1_Main_T04",
+      "model": "gemma2:2b",
+      "question_id": 29,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0077",
+      "experiment": "Exp1_Main_T04",
+      "model": "gemma2:2b",
+      "question_id": 29,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0078",
+      "experiment": "Exp1_Main_T04",
+      "model": "gemma2:2b",
+      "question_id": 29,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0079",
+      "experiment": "Exp1_Main_T04",
+      "model": "gemma2:2b",
+      "question_id": 30,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0080",
+      "experiment": "Exp1_Main_T04",
+      "model": "gemma2:2b",
+      "question_id": 30,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0081",
+      "experiment": "Exp1_Main_T04",
+      "model": "gemma2:2b",
+      "question_id": 30,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0082",
+      "experiment": "Exp1_Main_T04",
+      "model": "qwen3:1.7b",
+      "question_id": 1,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0083",
+      "experiment": "Exp1_Main_T04",
+      "model": "qwen3:1.7b",
+      "question_id": 1,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0083",
+      "experiment": "Exp1_Main_T04",
+      "model": "qwen3:1.7b",
+      "question_id": 1,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0084",
+      "experiment": "Exp1_Main_T04",
+      "model": "qwen3:1.7b",
+      "question_id": 2,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0085",
+      "experiment": "Exp1_Main_T04",
+      "model": "qwen3:1.7b",
+      "question_id": 2,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0086",
+      "experiment": "Exp1_Main_T04",
+      "model": "qwen3:1.7b",
+      "question_id": 2,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0087",
+      "experiment": "Exp1_Main_T04",
+      "model": "qwen3:1.7b",
+      "question_id": 3,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0088",
+      "experiment": "Exp1_Main_T04",
+      "model": "qwen3:1.7b",
+      "question_id": 3,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0089",
+      "experiment": "Exp1_Main_T04",
+      "model": "qwen3:1.7b",
+      "question_id": 3,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0090",
+      "experiment": "Exp1_Main_T04",
+      "model": "qwen3:1.7b",
+      "question_id": 4,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0091",
+      "experiment": "Exp1_Main_T04",
+      "model": "qwen3:1.7b",
+      "question_id": 4,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0091",
+      "experiment": "Exp1_Main_T04",
+      "model": "qwen3:1.7b",
+      "question_id": 4,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0092",
+      "experiment": "Exp1_Main_T04",
+      "model": "qwen3:1.7b",
+      "question_id": 5,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0093",
+      "experiment": "Exp1_Main_T04",
+      "model": "qwen3:1.7b",
+      "question_id": 5,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0094",
+      "experiment": "Exp1_Main_T04",
+      "model": "qwen3:1.7b",
+      "question_id": 5,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0095",
+      "experiment": "Exp1_Main_T04",
+      "model": "qwen3:1.7b",
+      "question_id": 6,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0096",
+      "experiment": "Exp1_Main_T04",
+      "model": "qwen3:1.7b",
+      "question_id": 6,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0097",
+      "experiment": "Exp1_Main_T04",
+      "model": "qwen3:1.7b",
+      "question_id": 6,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0098",
+      "experiment": "Exp1_Main_T04",
+      "model": "qwen3:1.7b",
+      "question_id": 7,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0099",
+      "experiment": "Exp1_Main_T04",
+      "model": "qwen3:1.7b",
+      "question_id": 7,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0100",
+      "experiment": "Exp1_Main_T04",
+      "model": "qwen3:1.7b",
+      "question_id": 7,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0101",
+      "experiment": "Exp1_Main_T04",
+      "model": "qwen3:1.7b",
+      "question_id": 8,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0102",
+      "experiment": "Exp1_Main_T04",
+      "model": "qwen3:1.7b",
+      "question_id": 8,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0102",
+      "experiment": "Exp1_Main_T04",
+      "model": "qwen3:1.7b",
+      "question_id": 8,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0103",
+      "experiment": "Exp1_Main_T04",
+      "model": "qwen3:1.7b",
+      "question_id": 9,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0104",
+      "experiment": "Exp1_Main_T04",
+      "model": "qwen3:1.7b",
+      "question_id": 9,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0104",
+      "experiment": "Exp1_Main_T04",
+      "model": "qwen3:1.7b",
+      "question_id": 9,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0105",
+      "experiment": "Exp1_Main_T04",
+      "model": "qwen3:1.7b",
+      "question_id": 10,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0106",
+      "experiment": "Exp1_Main_T04",
+      "model": "qwen3:1.7b",
+      "question_id": 10,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0106",
+      "experiment": "Exp1_Main_T04",
+      "model": "qwen3:1.7b",
+      "question_id": 10,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0107",
+      "experiment": "Exp1_Main_T04",
+      "model": "qwen3:1.7b",
+      "question_id": 11,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0108",
+      "experiment": "Exp1_Main_T04",
+      "model": "qwen3:1.7b",
+      "question_id": 11,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0109",
+      "experiment": "Exp1_Main_T04",
+      "model": "qwen3:1.7b",
+      "question_id": 11,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0110",
+      "experiment": "Exp1_Main_T04",
+      "model": "qwen3:1.7b",
+      "question_id": 12,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0111",
+      "experiment": "Exp1_Main_T04",
+      "model": "qwen3:1.7b",
+      "question_id": 12,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0112",
+      "experiment": "Exp1_Main_T04",
+      "model": "qwen3:1.7b",
+      "question_id": 12,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0113",
+      "experiment": "Exp1_Main_T04",
+      "model": "qwen3:1.7b",
+      "question_id": 13,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0114",
+      "experiment": "Exp1_Main_T04",
+      "model": "qwen3:1.7b",
+      "question_id": 13,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0115",
+      "experiment": "Exp1_Main_T04",
+      "model": "qwen3:1.7b",
+      "question_id": 13,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0116",
+      "experiment": "Exp1_Main_T04",
+      "model": "qwen3:1.7b",
+      "question_id": 14,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0117",
+      "experiment": "Exp1_Main_T04",
+      "model": "qwen3:1.7b",
+      "question_id": 14,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0118",
+      "experiment": "Exp1_Main_T04",
+      "model": "qwen3:1.7b",
+      "question_id": 14,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0119",
+      "experiment": "Exp1_Main_T04",
+      "model": "qwen3:1.7b",
+      "question_id": 15,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0120",
+      "experiment": "Exp1_Main_T04",
+      "model": "qwen3:1.7b",
+      "question_id": 15,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0121",
+      "experiment": "Exp1_Main_T04",
+      "model": "qwen3:1.7b",
+      "question_id": 15,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0122",
+      "experiment": "Exp1_Main_T04",
+      "model": "qwen3:1.7b",
+      "question_id": 16,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0123",
+      "experiment": "Exp1_Main_T04",
+      "model": "qwen3:1.7b",
+      "question_id": 16,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0124",
+      "experiment": "Exp1_Main_T04",
+      "model": "qwen3:1.7b",
+      "question_id": 16,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0125",
+      "experiment": "Exp1_Main_T04",
+      "model": "qwen3:1.7b",
+      "question_id": 17,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0126",
+      "experiment": "Exp1_Main_T04",
+      "model": "qwen3:1.7b",
+      "question_id": 17,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0127",
+      "experiment": "Exp1_Main_T04",
+      "model": "qwen3:1.7b",
+      "question_id": 17,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0128",
+      "experiment": "Exp1_Main_T04",
+      "model": "qwen3:1.7b",
+      "question_id": 18,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0129",
+      "experiment": "Exp1_Main_T04",
+      "model": "qwen3:1.7b",
+      "question_id": 18,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0130",
+      "experiment": "Exp1_Main_T04",
+      "model": "qwen3:1.7b",
+      "question_id": 18,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0131",
+      "experiment": "Exp1_Main_T04",
+      "model": "qwen3:1.7b",
+      "question_id": 19,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0132",
+      "experiment": "Exp1_Main_T04",
+      "model": "qwen3:1.7b",
+      "question_id": 19,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0132",
+      "experiment": "Exp1_Main_T04",
+      "model": "qwen3:1.7b",
+      "question_id": 19,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0133",
+      "experiment": "Exp1_Main_T04",
+      "model": "qwen3:1.7b",
+      "question_id": 20,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0134",
+      "experiment": "Exp1_Main_T04",
+      "model": "qwen3:1.7b",
+      "question_id": 20,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0135",
+      "experiment": "Exp1_Main_T04",
+      "model": "qwen3:1.7b",
+      "question_id": 20,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0136",
+      "experiment": "Exp1_Main_T04",
+      "model": "qwen3:1.7b",
+      "question_id": 21,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0137",
+      "experiment": "Exp1_Main_T04",
+      "model": "qwen3:1.7b",
+      "question_id": 21,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0137",
+      "experiment": "Exp1_Main_T04",
+      "model": "qwen3:1.7b",
+      "question_id": 21,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0138",
+      "experiment": "Exp1_Main_T04",
+      "model": "qwen3:1.7b",
+      "question_id": 22,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0139",
+      "experiment": "Exp1_Main_T04",
+      "model": "qwen3:1.7b",
+      "question_id": 22,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0140",
+      "experiment": "Exp1_Main_T04",
+      "model": "qwen3:1.7b",
+      "question_id": 22,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0141",
+      "experiment": "Exp1_Main_T04",
+      "model": "qwen3:1.7b",
+      "question_id": 23,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0142",
+      "experiment": "Exp1_Main_T04",
+      "model": "qwen3:1.7b",
+      "question_id": 23,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0142",
+      "experiment": "Exp1_Main_T04",
+      "model": "qwen3:1.7b",
+      "question_id": 23,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0143",
+      "experiment": "Exp1_Main_T04",
+      "model": "qwen3:1.7b",
+      "question_id": 24,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0144",
+      "experiment": "Exp1_Main_T04",
+      "model": "qwen3:1.7b",
+      "question_id": 24,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0145",
+      "experiment": "Exp1_Main_T04",
+      "model": "qwen3:1.7b",
+      "question_id": 24,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0146",
+      "experiment": "Exp1_Main_T04",
+      "model": "qwen3:1.7b",
+      "question_id": 25,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0146",
+      "experiment": "Exp1_Main_T04",
+      "model": "qwen3:1.7b",
+      "question_id": 25,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0146",
+      "experiment": "Exp1_Main_T04",
+      "model": "qwen3:1.7b",
+      "question_id": 25,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0071",
+      "experiment": "Exp1_Main_T04",
+      "model": "qwen3:1.7b",
+      "question_id": 26,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0147",
+      "experiment": "Exp1_Main_T04",
+      "model": "qwen3:1.7b",
+      "question_id": 26,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0147",
+      "experiment": "Exp1_Main_T04",
+      "model": "qwen3:1.7b",
+      "question_id": 26,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0073",
+      "experiment": "Exp1_Main_T04",
+      "model": "qwen3:1.7b",
+      "question_id": 27,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0148",
+      "experiment": "Exp1_Main_T04",
+      "model": "qwen3:1.7b",
+      "question_id": 27,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0149",
+      "experiment": "Exp1_Main_T04",
+      "model": "qwen3:1.7b",
+      "question_id": 27,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0150",
+      "experiment": "Exp1_Main_T04",
+      "model": "qwen3:1.7b",
+      "question_id": 28,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0151",
+      "experiment": "Exp1_Main_T04",
+      "model": "qwen3:1.7b",
+      "question_id": 28,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0151",
+      "experiment": "Exp1_Main_T04",
+      "model": "qwen3:1.7b",
+      "question_id": 28,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0152",
+      "experiment": "Exp1_Main_T04",
+      "model": "qwen3:1.7b",
+      "question_id": 29,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0153",
+      "experiment": "Exp1_Main_T04",
+      "model": "qwen3:1.7b",
+      "question_id": 29,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0154",
+      "experiment": "Exp1_Main_T04",
+      "model": "qwen3:1.7b",
+      "question_id": 29,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0155",
+      "experiment": "Exp1_Main_T04",
+      "model": "qwen3:1.7b",
+      "question_id": 30,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0156",
+      "experiment": "Exp1_Main_T04",
+      "model": "qwen3:1.7b",
+      "question_id": 30,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0157",
+      "experiment": "Exp1_Main_T04",
+      "model": "qwen3:1.7b",
+      "question_id": 30,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0158",
+      "experiment": "Exp1_Main_T04",
+      "model": "llama3.2:1b",
+      "question_id": 1,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0159",
+      "experiment": "Exp1_Main_T04",
+      "model": "llama3.2:1b",
+      "question_id": 1,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0160",
+      "experiment": "Exp1_Main_T04",
+      "model": "llama3.2:1b",
+      "question_id": 1,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0161",
+      "experiment": "Exp1_Main_T04",
+      "model": "llama3.2:1b",
+      "question_id": 2,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0162",
+      "experiment": "Exp1_Main_T04",
+      "model": "llama3.2:1b",
+      "question_id": 2,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0163",
+      "experiment": "Exp1_Main_T04",
+      "model": "llama3.2:1b",
+      "question_id": 2,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0164",
+      "experiment": "Exp1_Main_T04",
+      "model": "llama3.2:1b",
+      "question_id": 3,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0165",
+      "experiment": "Exp1_Main_T04",
+      "model": "llama3.2:1b",
+      "question_id": 3,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0166",
+      "experiment": "Exp1_Main_T04",
+      "model": "llama3.2:1b",
+      "question_id": 3,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0167",
+      "experiment": "Exp1_Main_T04",
+      "model": "llama3.2:1b",
+      "question_id": 4,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0168",
+      "experiment": "Exp1_Main_T04",
+      "model": "llama3.2:1b",
+      "question_id": 4,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0169",
+      "experiment": "Exp1_Main_T04",
+      "model": "llama3.2:1b",
+      "question_id": 4,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0170",
+      "experiment": "Exp1_Main_T04",
+      "model": "llama3.2:1b",
+      "question_id": 5,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0171",
+      "experiment": "Exp1_Main_T04",
+      "model": "llama3.2:1b",
+      "question_id": 5,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0172",
+      "experiment": "Exp1_Main_T04",
+      "model": "llama3.2:1b",
+      "question_id": 5,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0173",
+      "experiment": "Exp1_Main_T04",
+      "model": "llama3.2:1b",
+      "question_id": 6,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0174",
+      "experiment": "Exp1_Main_T04",
+      "model": "llama3.2:1b",
+      "question_id": 6,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0175",
+      "experiment": "Exp1_Main_T04",
+      "model": "llama3.2:1b",
+      "question_id": 6,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0176",
+      "experiment": "Exp1_Main_T04",
+      "model": "llama3.2:1b",
+      "question_id": 7,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0177",
+      "experiment": "Exp1_Main_T04",
+      "model": "llama3.2:1b",
+      "question_id": 7,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0178",
+      "experiment": "Exp1_Main_T04",
+      "model": "llama3.2:1b",
+      "question_id": 7,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0179",
+      "experiment": "Exp1_Main_T04",
+      "model": "llama3.2:1b",
+      "question_id": 8,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0180",
+      "experiment": "Exp1_Main_T04",
+      "model": "llama3.2:1b",
+      "question_id": 8,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0181",
+      "experiment": "Exp1_Main_T04",
+      "model": "llama3.2:1b",
+      "question_id": 8,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0182",
+      "experiment": "Exp1_Main_T04",
+      "model": "llama3.2:1b",
+      "question_id": 9,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0183",
+      "experiment": "Exp1_Main_T04",
+      "model": "llama3.2:1b",
+      "question_id": 9,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0184",
+      "experiment": "Exp1_Main_T04",
+      "model": "llama3.2:1b",
+      "question_id": 9,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0185",
+      "experiment": "Exp1_Main_T04",
+      "model": "llama3.2:1b",
+      "question_id": 10,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0186",
+      "experiment": "Exp1_Main_T04",
+      "model": "llama3.2:1b",
+      "question_id": 10,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0187",
+      "experiment": "Exp1_Main_T04",
+      "model": "llama3.2:1b",
+      "question_id": 10,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0188",
+      "experiment": "Exp1_Main_T04",
+      "model": "llama3.2:1b",
+      "question_id": 11,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0189",
+      "experiment": "Exp1_Main_T04",
+      "model": "llama3.2:1b",
+      "question_id": 11,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0190",
+      "experiment": "Exp1_Main_T04",
+      "model": "llama3.2:1b",
+      "question_id": 11,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0191",
+      "experiment": "Exp1_Main_T04",
+      "model": "llama3.2:1b",
+      "question_id": 12,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0192",
+      "experiment": "Exp1_Main_T04",
+      "model": "llama3.2:1b",
+      "question_id": 12,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0193",
+      "experiment": "Exp1_Main_T04",
+      "model": "llama3.2:1b",
+      "question_id": 12,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0194",
+      "experiment": "Exp1_Main_T04",
+      "model": "llama3.2:1b",
+      "question_id": 13,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0195",
+      "experiment": "Exp1_Main_T04",
+      "model": "llama3.2:1b",
+      "question_id": 13,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0196",
+      "experiment": "Exp1_Main_T04",
+      "model": "llama3.2:1b",
+      "question_id": 13,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0197",
+      "experiment": "Exp1_Main_T04",
+      "model": "llama3.2:1b",
+      "question_id": 14,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0198",
+      "experiment": "Exp1_Main_T04",
+      "model": "llama3.2:1b",
+      "question_id": 14,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0199",
+      "experiment": "Exp1_Main_T04",
+      "model": "llama3.2:1b",
+      "question_id": 14,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0200",
+      "experiment": "Exp1_Main_T04",
+      "model": "llama3.2:1b",
+      "question_id": 15,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0201",
+      "experiment": "Exp1_Main_T04",
+      "model": "llama3.2:1b",
+      "question_id": 15,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0202",
+      "experiment": "Exp1_Main_T04",
+      "model": "llama3.2:1b",
+      "question_id": 15,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0203",
+      "experiment": "Exp1_Main_T04",
+      "model": "llama3.2:1b",
+      "question_id": 16,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0204",
+      "experiment": "Exp1_Main_T04",
+      "model": "llama3.2:1b",
+      "question_id": 16,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0205",
+      "experiment": "Exp1_Main_T04",
+      "model": "llama3.2:1b",
+      "question_id": 16,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0206",
+      "experiment": "Exp1_Main_T04",
+      "model": "llama3.2:1b",
+      "question_id": 17,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0207",
+      "experiment": "Exp1_Main_T04",
+      "model": "llama3.2:1b",
+      "question_id": 17,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0208",
+      "experiment": "Exp1_Main_T04",
+      "model": "llama3.2:1b",
+      "question_id": 17,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0209",
+      "experiment": "Exp1_Main_T04",
+      "model": "llama3.2:1b",
+      "question_id": 18,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0210",
+      "experiment": "Exp1_Main_T04",
+      "model": "llama3.2:1b",
+      "question_id": 18,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0211",
+      "experiment": "Exp1_Main_T04",
+      "model": "llama3.2:1b",
+      "question_id": 18,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0212",
+      "experiment": "Exp1_Main_T04",
+      "model": "llama3.2:1b",
+      "question_id": 19,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0213",
+      "experiment": "Exp1_Main_T04",
+      "model": "llama3.2:1b",
+      "question_id": 19,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0214",
+      "experiment": "Exp1_Main_T04",
+      "model": "llama3.2:1b",
+      "question_id": 19,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0215",
+      "experiment": "Exp1_Main_T04",
+      "model": "llama3.2:1b",
+      "question_id": 20,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0216",
+      "experiment": "Exp1_Main_T04",
+      "model": "llama3.2:1b",
+      "question_id": 20,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0217",
+      "experiment": "Exp1_Main_T04",
+      "model": "llama3.2:1b",
+      "question_id": 20,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0218",
+      "experiment": "Exp1_Main_T04",
+      "model": "llama3.2:1b",
+      "question_id": 21,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0219",
+      "experiment": "Exp1_Main_T04",
+      "model": "llama3.2:1b",
+      "question_id": 21,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0220",
+      "experiment": "Exp1_Main_T04",
+      "model": "llama3.2:1b",
+      "question_id": 21,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0221",
+      "experiment": "Exp1_Main_T04",
+      "model": "llama3.2:1b",
+      "question_id": 22,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0222",
+      "experiment": "Exp1_Main_T04",
+      "model": "llama3.2:1b",
+      "question_id": 22,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0223",
+      "experiment": "Exp1_Main_T04",
+      "model": "llama3.2:1b",
+      "question_id": 22,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0224",
+      "experiment": "Exp1_Main_T04",
+      "model": "llama3.2:1b",
+      "question_id": 23,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0225",
+      "experiment": "Exp1_Main_T04",
+      "model": "llama3.2:1b",
+      "question_id": 23,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0226",
+      "experiment": "Exp1_Main_T04",
+      "model": "llama3.2:1b",
+      "question_id": 23,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0227",
+      "experiment": "Exp1_Main_T04",
+      "model": "llama3.2:1b",
+      "question_id": 24,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0228",
+      "experiment": "Exp1_Main_T04",
+      "model": "llama3.2:1b",
+      "question_id": 24,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0229",
+      "experiment": "Exp1_Main_T04",
+      "model": "llama3.2:1b",
+      "question_id": 24,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0230",
+      "experiment": "Exp1_Main_T04",
+      "model": "llama3.2:1b",
+      "question_id": 25,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0231",
+      "experiment": "Exp1_Main_T04",
+      "model": "llama3.2:1b",
+      "question_id": 25,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0232",
+      "experiment": "Exp1_Main_T04",
+      "model": "llama3.2:1b",
+      "question_id": 25,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0233",
+      "experiment": "Exp1_Main_T04",
+      "model": "llama3.2:1b",
+      "question_id": 26,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0234",
+      "experiment": "Exp1_Main_T04",
+      "model": "llama3.2:1b",
+      "question_id": 26,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0235",
+      "experiment": "Exp1_Main_T04",
+      "model": "llama3.2:1b",
+      "question_id": 26,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0236",
+      "experiment": "Exp1_Main_T04",
+      "model": "llama3.2:1b",
+      "question_id": 27,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0237",
+      "experiment": "Exp1_Main_T04",
+      "model": "llama3.2:1b",
+      "question_id": 27,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0238",
+      "experiment": "Exp1_Main_T04",
+      "model": "llama3.2:1b",
+      "question_id": 27,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0239",
+      "experiment": "Exp1_Main_T04",
+      "model": "llama3.2:1b",
+      "question_id": 28,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0240",
+      "experiment": "Exp1_Main_T04",
+      "model": "llama3.2:1b",
+      "question_id": 28,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0241",
+      "experiment": "Exp1_Main_T04",
+      "model": "llama3.2:1b",
+      "question_id": 28,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0242",
+      "experiment": "Exp1_Main_T04",
+      "model": "llama3.2:1b",
+      "question_id": 29,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0243",
+      "experiment": "Exp1_Main_T04",
+      "model": "llama3.2:1b",
+      "question_id": 29,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0244",
+      "experiment": "Exp1_Main_T04",
+      "model": "llama3.2:1b",
+      "question_id": 29,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0245",
+      "experiment": "Exp1_Main_T04",
+      "model": "llama3.2:1b",
+      "question_id": 30,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0246",
+      "experiment": "Exp1_Main_T04",
+      "model": "llama3.2:1b",
+      "question_id": 30,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0247",
+      "experiment": "Exp1_Main_T04",
+      "model": "llama3.2:1b",
+      "question_id": 30,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0003",
+      "experiment": "Exp2_Temp_T00",
+      "model": "gemma2:2b",
+      "question_id": 1,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0003",
+      "experiment": "Exp2_Temp_T00",
+      "model": "gemma2:2b",
+      "question_id": 1,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0003",
+      "experiment": "Exp2_Temp_T00",
+      "model": "gemma2:2b",
+      "question_id": 1,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0006",
+      "experiment": "Exp2_Temp_T00",
+      "model": "gemma2:2b",
+      "question_id": 2,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0248",
+      "experiment": "Exp2_Temp_T00",
+      "model": "gemma2:2b",
+      "question_id": 2,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0248",
+      "experiment": "Exp2_Temp_T00",
+      "model": "gemma2:2b",
+      "question_id": 2,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0249",
+      "experiment": "Exp2_Temp_T00",
+      "model": "gemma2:2b",
+      "question_id": 3,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0250",
+      "experiment": "Exp2_Temp_T00",
+      "model": "gemma2:2b",
+      "question_id": 3,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0250",
+      "experiment": "Exp2_Temp_T00",
+      "model": "gemma2:2b",
+      "question_id": 3,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0011",
+      "experiment": "Exp2_Temp_T00",
+      "model": "gemma2:2b",
+      "question_id": 4,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0011",
+      "experiment": "Exp2_Temp_T00",
+      "model": "gemma2:2b",
+      "question_id": 4,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0011",
+      "experiment": "Exp2_Temp_T00",
+      "model": "gemma2:2b",
+      "question_id": 4,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0251",
+      "experiment": "Exp2_Temp_T00",
+      "model": "gemma2:2b",
+      "question_id": 5,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0252",
+      "experiment": "Exp2_Temp_T00",
+      "model": "gemma2:2b",
+      "question_id": 5,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0252",
+      "experiment": "Exp2_Temp_T00",
+      "model": "gemma2:2b",
+      "question_id": 5,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0253",
+      "experiment": "Exp2_Temp_T00",
+      "model": "gemma2:2b",
+      "question_id": 6,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0254",
+      "experiment": "Exp2_Temp_T00",
+      "model": "gemma2:2b",
+      "question_id": 6,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0254",
+      "experiment": "Exp2_Temp_T00",
+      "model": "gemma2:2b",
+      "question_id": 6,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0255",
+      "experiment": "Exp2_Temp_T00",
+      "model": "gemma2:2b",
+      "question_id": 7,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0256",
+      "experiment": "Exp2_Temp_T00",
+      "model": "gemma2:2b",
+      "question_id": 7,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0256",
+      "experiment": "Exp2_Temp_T00",
+      "model": "gemma2:2b",
+      "question_id": 7,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0257",
+      "experiment": "Exp2_Temp_T00",
+      "model": "gemma2:2b",
+      "question_id": 8,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0257",
+      "experiment": "Exp2_Temp_T00",
+      "model": "gemma2:2b",
+      "question_id": 8,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0257",
+      "experiment": "Exp2_Temp_T00",
+      "model": "gemma2:2b",
+      "question_id": 8,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0258",
+      "experiment": "Exp2_Temp_T00",
+      "model": "gemma2:2b",
+      "question_id": 9,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0259",
+      "experiment": "Exp2_Temp_T00",
+      "model": "gemma2:2b",
+      "question_id": 9,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0259",
+      "experiment": "Exp2_Temp_T00",
+      "model": "gemma2:2b",
+      "question_id": 9,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0028",
+      "experiment": "Exp2_Temp_T00",
+      "model": "gemma2:2b",
+      "question_id": 10,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0028",
+      "experiment": "Exp2_Temp_T00",
+      "model": "gemma2:2b",
+      "question_id": 10,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0028",
+      "experiment": "Exp2_Temp_T00",
+      "model": "gemma2:2b",
+      "question_id": 10,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0260",
+      "experiment": "Exp2_Temp_T00",
+      "model": "gemma2:2b",
+      "question_id": 11,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0261",
+      "experiment": "Exp2_Temp_T00",
+      "model": "gemma2:2b",
+      "question_id": 11,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0261",
+      "experiment": "Exp2_Temp_T00",
+      "model": "gemma2:2b",
+      "question_id": 11,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0262",
+      "experiment": "Exp2_Temp_T00",
+      "model": "gemma2:2b",
+      "question_id": 12,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0263",
+      "experiment": "Exp2_Temp_T00",
+      "model": "gemma2:2b",
+      "question_id": 12,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0263",
+      "experiment": "Exp2_Temp_T00",
+      "model": "gemma2:2b",
+      "question_id": 12,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0264",
+      "experiment": "Exp2_Temp_T00",
+      "model": "gemma2:2b",
+      "question_id": 13,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0265",
+      "experiment": "Exp2_Temp_T00",
+      "model": "gemma2:2b",
+      "question_id": 13,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0265",
+      "experiment": "Exp2_Temp_T00",
+      "model": "gemma2:2b",
+      "question_id": 13,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0266",
+      "experiment": "Exp2_Temp_T00",
+      "model": "gemma2:2b",
+      "question_id": 14,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0266",
+      "experiment": "Exp2_Temp_T00",
+      "model": "gemma2:2b",
+      "question_id": 14,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0266",
+      "experiment": "Exp2_Temp_T00",
+      "model": "gemma2:2b",
+      "question_id": 14,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0267",
+      "experiment": "Exp2_Temp_T00",
+      "model": "gemma2:2b",
+      "question_id": 15,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0268",
+      "experiment": "Exp2_Temp_T00",
+      "model": "gemma2:2b",
+      "question_id": 15,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0268",
+      "experiment": "Exp2_Temp_T00",
+      "model": "gemma2:2b",
+      "question_id": 15,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0269",
+      "experiment": "Exp2_Temp_T00",
+      "model": "gemma2:2b",
+      "question_id": 16,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0045",
+      "experiment": "Exp2_Temp_T00",
+      "model": "gemma2:2b",
+      "question_id": 16,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0045",
+      "experiment": "Exp2_Temp_T00",
+      "model": "gemma2:2b",
+      "question_id": 16,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0270",
+      "experiment": "Exp2_Temp_T00",
+      "model": "gemma2:2b",
+      "question_id": 17,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0271",
+      "experiment": "Exp2_Temp_T00",
+      "model": "gemma2:2b",
+      "question_id": 17,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0271",
+      "experiment": "Exp2_Temp_T00",
+      "model": "gemma2:2b",
+      "question_id": 17,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0272",
+      "experiment": "Exp2_Temp_T00",
+      "model": "gemma2:2b",
+      "question_id": 18,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0273",
+      "experiment": "Exp2_Temp_T00",
+      "model": "gemma2:2b",
+      "question_id": 18,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0273",
+      "experiment": "Exp2_Temp_T00",
+      "model": "gemma2:2b",
+      "question_id": 18,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0054",
+      "experiment": "Exp2_Temp_T00",
+      "model": "gemma2:2b",
+      "question_id": 19,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0054",
+      "experiment": "Exp2_Temp_T00",
+      "model": "gemma2:2b",
+      "question_id": 19,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0054",
+      "experiment": "Exp2_Temp_T00",
+      "model": "gemma2:2b",
+      "question_id": 19,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0274",
+      "experiment": "Exp2_Temp_T00",
+      "model": "gemma2:2b",
+      "question_id": 20,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0275",
+      "experiment": "Exp2_Temp_T00",
+      "model": "gemma2:2b",
+      "question_id": 20,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0275",
+      "experiment": "Exp2_Temp_T00",
+      "model": "gemma2:2b",
+      "question_id": 20,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0059",
+      "experiment": "Exp2_Temp_T00",
+      "model": "gemma2:2b",
+      "question_id": 21,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0059",
+      "experiment": "Exp2_Temp_T00",
+      "model": "gemma2:2b",
+      "question_id": 21,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0059",
+      "experiment": "Exp2_Temp_T00",
+      "model": "gemma2:2b",
+      "question_id": 21,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0276",
+      "experiment": "Exp2_Temp_T00",
+      "model": "gemma2:2b",
+      "question_id": 22,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0277",
+      "experiment": "Exp2_Temp_T00",
+      "model": "gemma2:2b",
+      "question_id": 22,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0277",
+      "experiment": "Exp2_Temp_T00",
+      "model": "gemma2:2b",
+      "question_id": 22,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0278",
+      "experiment": "Exp2_Temp_T00",
+      "model": "gemma2:2b",
+      "question_id": 23,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0065",
+      "experiment": "Exp2_Temp_T00",
+      "model": "gemma2:2b",
+      "question_id": 23,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0065",
+      "experiment": "Exp2_Temp_T00",
+      "model": "gemma2:2b",
+      "question_id": 23,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0068",
+      "experiment": "Exp2_Temp_T00",
+      "model": "gemma2:2b",
+      "question_id": 24,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0068",
+      "experiment": "Exp2_Temp_T00",
+      "model": "gemma2:2b",
+      "question_id": 24,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0068",
+      "experiment": "Exp2_Temp_T00",
+      "model": "gemma2:2b",
+      "question_id": 24,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0070",
+      "experiment": "Exp2_Temp_T00",
+      "model": "gemma2:2b",
+      "question_id": 25,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0070",
+      "experiment": "Exp2_Temp_T00",
+      "model": "gemma2:2b",
+      "question_id": 25,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0070",
+      "experiment": "Exp2_Temp_T00",
+      "model": "gemma2:2b",
+      "question_id": 25,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0071",
+      "experiment": "Exp2_Temp_T00",
+      "model": "gemma2:2b",
+      "question_id": 26,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0071",
+      "experiment": "Exp2_Temp_T00",
+      "model": "gemma2:2b",
+      "question_id": 26,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0071",
+      "experiment": "Exp2_Temp_T00",
+      "model": "gemma2:2b",
+      "question_id": 26,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0073",
+      "experiment": "Exp2_Temp_T00",
+      "model": "gemma2:2b",
+      "question_id": 27,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0073",
+      "experiment": "Exp2_Temp_T00",
+      "model": "gemma2:2b",
+      "question_id": 27,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0073",
+      "experiment": "Exp2_Temp_T00",
+      "model": "gemma2:2b",
+      "question_id": 27,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0075",
+      "experiment": "Exp2_Temp_T00",
+      "model": "gemma2:2b",
+      "question_id": 28,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0075",
+      "experiment": "Exp2_Temp_T00",
+      "model": "gemma2:2b",
+      "question_id": 28,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0075",
+      "experiment": "Exp2_Temp_T00",
+      "model": "gemma2:2b",
+      "question_id": 28,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0279",
+      "experiment": "Exp2_Temp_T00",
+      "model": "gemma2:2b",
+      "question_id": 29,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0280",
+      "experiment": "Exp2_Temp_T00",
+      "model": "gemma2:2b",
+      "question_id": 29,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0280",
+      "experiment": "Exp2_Temp_T00",
+      "model": "gemma2:2b",
+      "question_id": 29,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0281",
+      "experiment": "Exp2_Temp_T00",
+      "model": "gemma2:2b",
+      "question_id": 30,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0282",
+      "experiment": "Exp2_Temp_T00",
+      "model": "gemma2:2b",
+      "question_id": 30,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0282",
+      "experiment": "Exp2_Temp_T00",
+      "model": "gemma2:2b",
+      "question_id": 30,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0283",
+      "experiment": "Exp2_Temp_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 1,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0083",
+      "experiment": "Exp2_Temp_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 1,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0083",
+      "experiment": "Exp2_Temp_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 1,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0284",
+      "experiment": "Exp2_Temp_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 2,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0285",
+      "experiment": "Exp2_Temp_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 2,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0285",
+      "experiment": "Exp2_Temp_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 2,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0286",
+      "experiment": "Exp2_Temp_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 3,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0287",
+      "experiment": "Exp2_Temp_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 3,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0287",
+      "experiment": "Exp2_Temp_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 3,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0288",
+      "experiment": "Exp2_Temp_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 4,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0289",
+      "experiment": "Exp2_Temp_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 4,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0289",
+      "experiment": "Exp2_Temp_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 4,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0290",
+      "experiment": "Exp2_Temp_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 5,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0291",
+      "experiment": "Exp2_Temp_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 5,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0291",
+      "experiment": "Exp2_Temp_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 5,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0292",
+      "experiment": "Exp2_Temp_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 6,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0293",
+      "experiment": "Exp2_Temp_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 6,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0293",
+      "experiment": "Exp2_Temp_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 6,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0099",
+      "experiment": "Exp2_Temp_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 7,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0294",
+      "experiment": "Exp2_Temp_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 7,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0294",
+      "experiment": "Exp2_Temp_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 7,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0102",
+      "experiment": "Exp2_Temp_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 8,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0102",
+      "experiment": "Exp2_Temp_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 8,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0102",
+      "experiment": "Exp2_Temp_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 8,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0104",
+      "experiment": "Exp2_Temp_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 9,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0104",
+      "experiment": "Exp2_Temp_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 9,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0104",
+      "experiment": "Exp2_Temp_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 9,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0106",
+      "experiment": "Exp2_Temp_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 10,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0106",
+      "experiment": "Exp2_Temp_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 10,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0106",
+      "experiment": "Exp2_Temp_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 10,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0295",
+      "experiment": "Exp2_Temp_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 11,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0296",
+      "experiment": "Exp2_Temp_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 11,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0296",
+      "experiment": "Exp2_Temp_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 11,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0297",
+      "experiment": "Exp2_Temp_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 12,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0298",
+      "experiment": "Exp2_Temp_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 12,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0298",
+      "experiment": "Exp2_Temp_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 12,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0299",
+      "experiment": "Exp2_Temp_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 13,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0115",
+      "experiment": "Exp2_Temp_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 13,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0115",
+      "experiment": "Exp2_Temp_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 13,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0118",
+      "experiment": "Exp2_Temp_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 14,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0118",
+      "experiment": "Exp2_Temp_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 14,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0118",
+      "experiment": "Exp2_Temp_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 14,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0300",
+      "experiment": "Exp2_Temp_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 15,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0300",
+      "experiment": "Exp2_Temp_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 15,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0300",
+      "experiment": "Exp2_Temp_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 15,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0124",
+      "experiment": "Exp2_Temp_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 16,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0124",
+      "experiment": "Exp2_Temp_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 16,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0124",
+      "experiment": "Exp2_Temp_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 16,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0301",
+      "experiment": "Exp2_Temp_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 17,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0301",
+      "experiment": "Exp2_Temp_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 17,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0301",
+      "experiment": "Exp2_Temp_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 17,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0302",
+      "experiment": "Exp2_Temp_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 18,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0302",
+      "experiment": "Exp2_Temp_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 18,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0302",
+      "experiment": "Exp2_Temp_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 18,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0303",
+      "experiment": "Exp2_Temp_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 19,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0303",
+      "experiment": "Exp2_Temp_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 19,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0303",
+      "experiment": "Exp2_Temp_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 19,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0304",
+      "experiment": "Exp2_Temp_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 20,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0135",
+      "experiment": "Exp2_Temp_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 20,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0135",
+      "experiment": "Exp2_Temp_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 20,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0305",
+      "experiment": "Exp2_Temp_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 21,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0137",
+      "experiment": "Exp2_Temp_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 21,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0137",
+      "experiment": "Exp2_Temp_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 21,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0306",
+      "experiment": "Exp2_Temp_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 22,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0307",
+      "experiment": "Exp2_Temp_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 22,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0307",
+      "experiment": "Exp2_Temp_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 22,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0308",
+      "experiment": "Exp2_Temp_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 23,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0308",
+      "experiment": "Exp2_Temp_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 23,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0308",
+      "experiment": "Exp2_Temp_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 23,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0145",
+      "experiment": "Exp2_Temp_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 24,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0145",
+      "experiment": "Exp2_Temp_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 24,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0145",
+      "experiment": "Exp2_Temp_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 24,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0146",
+      "experiment": "Exp2_Temp_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 25,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0146",
+      "experiment": "Exp2_Temp_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 25,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0146",
+      "experiment": "Exp2_Temp_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 25,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0309",
+      "experiment": "Exp2_Temp_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 26,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0309",
+      "experiment": "Exp2_Temp_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 26,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0309",
+      "experiment": "Exp2_Temp_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 26,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0149",
+      "experiment": "Exp2_Temp_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 27,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0149",
+      "experiment": "Exp2_Temp_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 27,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0149",
+      "experiment": "Exp2_Temp_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 27,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0151",
+      "experiment": "Exp2_Temp_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 28,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0151",
+      "experiment": "Exp2_Temp_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 28,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0151",
+      "experiment": "Exp2_Temp_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 28,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0310",
+      "experiment": "Exp2_Temp_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 29,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0311",
+      "experiment": "Exp2_Temp_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 29,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0311",
+      "experiment": "Exp2_Temp_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 29,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0312",
+      "experiment": "Exp2_Temp_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 30,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0313",
+      "experiment": "Exp2_Temp_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 30,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0313",
+      "experiment": "Exp2_Temp_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 30,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0314",
+      "experiment": "Exp2_Temp_T00",
+      "model": "llama3.2:1b",
+      "question_id": 1,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0314",
+      "experiment": "Exp2_Temp_T00",
+      "model": "llama3.2:1b",
+      "question_id": 1,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0314",
+      "experiment": "Exp2_Temp_T00",
+      "model": "llama3.2:1b",
+      "question_id": 1,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0315",
+      "experiment": "Exp2_Temp_T00",
+      "model": "llama3.2:1b",
+      "question_id": 2,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0315",
+      "experiment": "Exp2_Temp_T00",
+      "model": "llama3.2:1b",
+      "question_id": 2,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0315",
+      "experiment": "Exp2_Temp_T00",
+      "model": "llama3.2:1b",
+      "question_id": 2,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0316",
+      "experiment": "Exp2_Temp_T00",
+      "model": "llama3.2:1b",
+      "question_id": 3,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0317",
+      "experiment": "Exp2_Temp_T00",
+      "model": "llama3.2:1b",
+      "question_id": 3,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0317",
+      "experiment": "Exp2_Temp_T00",
+      "model": "llama3.2:1b",
+      "question_id": 3,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0318",
+      "experiment": "Exp2_Temp_T00",
+      "model": "llama3.2:1b",
+      "question_id": 4,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0319",
+      "experiment": "Exp2_Temp_T00",
+      "model": "llama3.2:1b",
+      "question_id": 4,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0319",
+      "experiment": "Exp2_Temp_T00",
+      "model": "llama3.2:1b",
+      "question_id": 4,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0320",
+      "experiment": "Exp2_Temp_T00",
+      "model": "llama3.2:1b",
+      "question_id": 5,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0320",
+      "experiment": "Exp2_Temp_T00",
+      "model": "llama3.2:1b",
+      "question_id": 5,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0320",
+      "experiment": "Exp2_Temp_T00",
+      "model": "llama3.2:1b",
+      "question_id": 5,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0321",
+      "experiment": "Exp2_Temp_T00",
+      "model": "llama3.2:1b",
+      "question_id": 6,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0322",
+      "experiment": "Exp2_Temp_T00",
+      "model": "llama3.2:1b",
+      "question_id": 6,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0322",
+      "experiment": "Exp2_Temp_T00",
+      "model": "llama3.2:1b",
+      "question_id": 6,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0323",
+      "experiment": "Exp2_Temp_T00",
+      "model": "llama3.2:1b",
+      "question_id": 7,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0324",
+      "experiment": "Exp2_Temp_T00",
+      "model": "llama3.2:1b",
+      "question_id": 7,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0324",
+      "experiment": "Exp2_Temp_T00",
+      "model": "llama3.2:1b",
+      "question_id": 7,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0325",
+      "experiment": "Exp2_Temp_T00",
+      "model": "llama3.2:1b",
+      "question_id": 8,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0325",
+      "experiment": "Exp2_Temp_T00",
+      "model": "llama3.2:1b",
+      "question_id": 8,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0325",
+      "experiment": "Exp2_Temp_T00",
+      "model": "llama3.2:1b",
+      "question_id": 8,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0326",
+      "experiment": "Exp2_Temp_T00",
+      "model": "llama3.2:1b",
+      "question_id": 9,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0326",
+      "experiment": "Exp2_Temp_T00",
+      "model": "llama3.2:1b",
+      "question_id": 9,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0326",
+      "experiment": "Exp2_Temp_T00",
+      "model": "llama3.2:1b",
+      "question_id": 9,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0187",
+      "experiment": "Exp2_Temp_T00",
+      "model": "llama3.2:1b",
+      "question_id": 10,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0187",
+      "experiment": "Exp2_Temp_T00",
+      "model": "llama3.2:1b",
+      "question_id": 10,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0187",
+      "experiment": "Exp2_Temp_T00",
+      "model": "llama3.2:1b",
+      "question_id": 10,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0327",
+      "experiment": "Exp2_Temp_T00",
+      "model": "llama3.2:1b",
+      "question_id": 11,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0328",
+      "experiment": "Exp2_Temp_T00",
+      "model": "llama3.2:1b",
+      "question_id": 11,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0328",
+      "experiment": "Exp2_Temp_T00",
+      "model": "llama3.2:1b",
+      "question_id": 11,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0329",
+      "experiment": "Exp2_Temp_T00",
+      "model": "llama3.2:1b",
+      "question_id": 12,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0330",
+      "experiment": "Exp2_Temp_T00",
+      "model": "llama3.2:1b",
+      "question_id": 12,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0330",
+      "experiment": "Exp2_Temp_T00",
+      "model": "llama3.2:1b",
+      "question_id": 12,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0331",
+      "experiment": "Exp2_Temp_T00",
+      "model": "llama3.2:1b",
+      "question_id": 13,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0331",
+      "experiment": "Exp2_Temp_T00",
+      "model": "llama3.2:1b",
+      "question_id": 13,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0331",
+      "experiment": "Exp2_Temp_T00",
+      "model": "llama3.2:1b",
+      "question_id": 13,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0332",
+      "experiment": "Exp2_Temp_T00",
+      "model": "llama3.2:1b",
+      "question_id": 14,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0332",
+      "experiment": "Exp2_Temp_T00",
+      "model": "llama3.2:1b",
+      "question_id": 14,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0332",
+      "experiment": "Exp2_Temp_T00",
+      "model": "llama3.2:1b",
+      "question_id": 14,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0333",
+      "experiment": "Exp2_Temp_T00",
+      "model": "llama3.2:1b",
+      "question_id": 15,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0333",
+      "experiment": "Exp2_Temp_T00",
+      "model": "llama3.2:1b",
+      "question_id": 15,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0333",
+      "experiment": "Exp2_Temp_T00",
+      "model": "llama3.2:1b",
+      "question_id": 15,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0334",
+      "experiment": "Exp2_Temp_T00",
+      "model": "llama3.2:1b",
+      "question_id": 16,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0335",
+      "experiment": "Exp2_Temp_T00",
+      "model": "llama3.2:1b",
+      "question_id": 16,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0335",
+      "experiment": "Exp2_Temp_T00",
+      "model": "llama3.2:1b",
+      "question_id": 16,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0336",
+      "experiment": "Exp2_Temp_T00",
+      "model": "llama3.2:1b",
+      "question_id": 17,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0337",
+      "experiment": "Exp2_Temp_T00",
+      "model": "llama3.2:1b",
+      "question_id": 17,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0337",
+      "experiment": "Exp2_Temp_T00",
+      "model": "llama3.2:1b",
+      "question_id": 17,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0338",
+      "experiment": "Exp2_Temp_T00",
+      "model": "llama3.2:1b",
+      "question_id": 18,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0338",
+      "experiment": "Exp2_Temp_T00",
+      "model": "llama3.2:1b",
+      "question_id": 18,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0338",
+      "experiment": "Exp2_Temp_T00",
+      "model": "llama3.2:1b",
+      "question_id": 18,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0339",
+      "experiment": "Exp2_Temp_T00",
+      "model": "llama3.2:1b",
+      "question_id": 19,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0340",
+      "experiment": "Exp2_Temp_T00",
+      "model": "llama3.2:1b",
+      "question_id": 19,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0340",
+      "experiment": "Exp2_Temp_T00",
+      "model": "llama3.2:1b",
+      "question_id": 19,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0341",
+      "experiment": "Exp2_Temp_T00",
+      "model": "llama3.2:1b",
+      "question_id": 20,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0341",
+      "experiment": "Exp2_Temp_T00",
+      "model": "llama3.2:1b",
+      "question_id": 20,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0341",
+      "experiment": "Exp2_Temp_T00",
+      "model": "llama3.2:1b",
+      "question_id": 20,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0342",
+      "experiment": "Exp2_Temp_T00",
+      "model": "llama3.2:1b",
+      "question_id": 21,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0343",
+      "experiment": "Exp2_Temp_T00",
+      "model": "llama3.2:1b",
+      "question_id": 21,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0343",
+      "experiment": "Exp2_Temp_T00",
+      "model": "llama3.2:1b",
+      "question_id": 21,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0344",
+      "experiment": "Exp2_Temp_T00",
+      "model": "llama3.2:1b",
+      "question_id": 22,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0345",
+      "experiment": "Exp2_Temp_T00",
+      "model": "llama3.2:1b",
+      "question_id": 22,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0345",
+      "experiment": "Exp2_Temp_T00",
+      "model": "llama3.2:1b",
+      "question_id": 22,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0346",
+      "experiment": "Exp2_Temp_T00",
+      "model": "llama3.2:1b",
+      "question_id": 23,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0347",
+      "experiment": "Exp2_Temp_T00",
+      "model": "llama3.2:1b",
+      "question_id": 23,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0347",
+      "experiment": "Exp2_Temp_T00",
+      "model": "llama3.2:1b",
+      "question_id": 23,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0348",
+      "experiment": "Exp2_Temp_T00",
+      "model": "llama3.2:1b",
+      "question_id": 24,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0348",
+      "experiment": "Exp2_Temp_T00",
+      "model": "llama3.2:1b",
+      "question_id": 24,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0348",
+      "experiment": "Exp2_Temp_T00",
+      "model": "llama3.2:1b",
+      "question_id": 24,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0349",
+      "experiment": "Exp2_Temp_T00",
+      "model": "llama3.2:1b",
+      "question_id": 25,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0350",
+      "experiment": "Exp2_Temp_T00",
+      "model": "llama3.2:1b",
+      "question_id": 25,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0350",
+      "experiment": "Exp2_Temp_T00",
+      "model": "llama3.2:1b",
+      "question_id": 25,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0235",
+      "experiment": "Exp2_Temp_T00",
+      "model": "llama3.2:1b",
+      "question_id": 26,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0235",
+      "experiment": "Exp2_Temp_T00",
+      "model": "llama3.2:1b",
+      "question_id": 26,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0235",
+      "experiment": "Exp2_Temp_T00",
+      "model": "llama3.2:1b",
+      "question_id": 26,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0351",
+      "experiment": "Exp2_Temp_T00",
+      "model": "llama3.2:1b",
+      "question_id": 27,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0351",
+      "experiment": "Exp2_Temp_T00",
+      "model": "llama3.2:1b",
+      "question_id": 27,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0351",
+      "experiment": "Exp2_Temp_T00",
+      "model": "llama3.2:1b",
+      "question_id": 27,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0352",
+      "experiment": "Exp2_Temp_T00",
+      "model": "llama3.2:1b",
+      "question_id": 28,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0353",
+      "experiment": "Exp2_Temp_T00",
+      "model": "llama3.2:1b",
+      "question_id": 28,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0353",
+      "experiment": "Exp2_Temp_T00",
+      "model": "llama3.2:1b",
+      "question_id": 28,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0354",
+      "experiment": "Exp2_Temp_T00",
+      "model": "llama3.2:1b",
+      "question_id": 29,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0354",
+      "experiment": "Exp2_Temp_T00",
+      "model": "llama3.2:1b",
+      "question_id": 29,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0354",
+      "experiment": "Exp2_Temp_T00",
+      "model": "llama3.2:1b",
+      "question_id": 29,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0355",
+      "experiment": "Exp2_Temp_T00",
+      "model": "llama3.2:1b",
+      "question_id": 30,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0356",
+      "experiment": "Exp2_Temp_T00",
+      "model": "llama3.2:1b",
+      "question_id": 30,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0356",
+      "experiment": "Exp2_Temp_T00",
+      "model": "llama3.2:1b",
+      "question_id": 30,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0003",
+      "experiment": "Exp3_Matched_Q4KM",
+      "model": "gemma2:2b-instruct-q4_K_M",
+      "question_id": 1,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0357",
+      "experiment": "Exp3_Matched_Q4KM",
+      "model": "gemma2:2b-instruct-q4_K_M",
+      "question_id": 2,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0358",
+      "experiment": "Exp3_Matched_Q4KM",
+      "model": "gemma2:2b-instruct-q4_K_M",
+      "question_id": 3,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0011",
+      "experiment": "Exp3_Matched_Q4KM",
+      "model": "gemma2:2b-instruct-q4_K_M",
+      "question_id": 4,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0359",
+      "experiment": "Exp3_Matched_Q4KM",
+      "model": "gemma2:2b-instruct-q4_K_M",
+      "question_id": 5,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0360",
+      "experiment": "Exp3_Matched_Q4KM",
+      "model": "gemma2:2b-instruct-q4_K_M",
+      "question_id": 6,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0361",
+      "experiment": "Exp3_Matched_Q4KM",
+      "model": "gemma2:2b-instruct-q4_K_M",
+      "question_id": 7,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0023",
+      "experiment": "Exp3_Matched_Q4KM",
+      "model": "gemma2:2b-instruct-q4_K_M",
+      "question_id": 8,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0362",
+      "experiment": "Exp3_Matched_Q4KM",
+      "model": "gemma2:2b-instruct-q4_K_M",
+      "question_id": 9,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0028",
+      "experiment": "Exp3_Matched_Q4KM",
+      "model": "gemma2:2b-instruct-q4_K_M",
+      "question_id": 10,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0363",
+      "experiment": "Exp3_Matched_Q4KM",
+      "model": "gemma2:2b-instruct-q4_K_M",
+      "question_id": 11,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0364",
+      "experiment": "Exp3_Matched_Q4KM",
+      "model": "gemma2:2b-instruct-q4_K_M",
+      "question_id": 12,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0365",
+      "experiment": "Exp3_Matched_Q4KM",
+      "model": "gemma2:2b-instruct-q4_K_M",
+      "question_id": 13,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0366",
+      "experiment": "Exp3_Matched_Q4KM",
+      "model": "gemma2:2b-instruct-q4_K_M",
+      "question_id": 14,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0367",
+      "experiment": "Exp3_Matched_Q4KM",
+      "model": "gemma2:2b-instruct-q4_K_M",
+      "question_id": 15,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0368",
+      "experiment": "Exp3_Matched_Q4KM",
+      "model": "gemma2:2b-instruct-q4_K_M",
+      "question_id": 16,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0369",
+      "experiment": "Exp3_Matched_Q4KM",
+      "model": "gemma2:2b-instruct-q4_K_M",
+      "question_id": 17,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0370",
+      "experiment": "Exp3_Matched_Q4KM",
+      "model": "gemma2:2b-instruct-q4_K_M",
+      "question_id": 18,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0371",
+      "experiment": "Exp3_Matched_Q4KM",
+      "model": "gemma2:2b-instruct-q4_K_M",
+      "question_id": 19,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0372",
+      "experiment": "Exp3_Matched_Q4KM",
+      "model": "gemma2:2b-instruct-q4_K_M",
+      "question_id": 20,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0059",
+      "experiment": "Exp3_Matched_Q4KM",
+      "model": "gemma2:2b-instruct-q4_K_M",
+      "question_id": 21,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0373",
+      "experiment": "Exp3_Matched_Q4KM",
+      "model": "gemma2:2b-instruct-q4_K_M",
+      "question_id": 22,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0374",
+      "experiment": "Exp3_Matched_Q4KM",
+      "model": "gemma2:2b-instruct-q4_K_M",
+      "question_id": 23,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0143",
+      "experiment": "Exp3_Matched_Q4KM",
+      "model": "gemma2:2b-instruct-q4_K_M",
+      "question_id": 24,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0070",
+      "experiment": "Exp3_Matched_Q4KM",
+      "model": "gemma2:2b-instruct-q4_K_M",
+      "question_id": 25,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0071",
+      "experiment": "Exp3_Matched_Q4KM",
+      "model": "gemma2:2b-instruct-q4_K_M",
+      "question_id": 26,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0073",
+      "experiment": "Exp3_Matched_Q4KM",
+      "model": "gemma2:2b-instruct-q4_K_M",
+      "question_id": 27,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0075",
+      "experiment": "Exp3_Matched_Q4KM",
+      "model": "gemma2:2b-instruct-q4_K_M",
+      "question_id": 28,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0375",
+      "experiment": "Exp3_Matched_Q4KM",
+      "model": "gemma2:2b-instruct-q4_K_M",
+      "question_id": 29,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0376",
+      "experiment": "Exp3_Matched_Q4KM",
+      "model": "gemma2:2b-instruct-q4_K_M",
+      "question_id": 30,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0377",
+      "experiment": "Exp3_Matched_Q4KM",
+      "model": "llama3.2:1b-instruct-q4_K_M",
+      "question_id": 1,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0378",
+      "experiment": "Exp3_Matched_Q4KM",
+      "model": "llama3.2:1b-instruct-q4_K_M",
+      "question_id": 2,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0379",
+      "experiment": "Exp3_Matched_Q4KM",
+      "model": "llama3.2:1b-instruct-q4_K_M",
+      "question_id": 3,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0380",
+      "experiment": "Exp3_Matched_Q4KM",
+      "model": "llama3.2:1b-instruct-q4_K_M",
+      "question_id": 4,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0381",
+      "experiment": "Exp3_Matched_Q4KM",
+      "model": "llama3.2:1b-instruct-q4_K_M",
+      "question_id": 5,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0382",
+      "experiment": "Exp3_Matched_Q4KM",
+      "model": "llama3.2:1b-instruct-q4_K_M",
+      "question_id": 6,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0383",
+      "experiment": "Exp3_Matched_Q4KM",
+      "model": "llama3.2:1b-instruct-q4_K_M",
+      "question_id": 7,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0384",
+      "experiment": "Exp3_Matched_Q4KM",
+      "model": "llama3.2:1b-instruct-q4_K_M",
+      "question_id": 8,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0385",
+      "experiment": "Exp3_Matched_Q4KM",
+      "model": "llama3.2:1b-instruct-q4_K_M",
+      "question_id": 9,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0386",
+      "experiment": "Exp3_Matched_Q4KM",
+      "model": "llama3.2:1b-instruct-q4_K_M",
+      "question_id": 10,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0387",
+      "experiment": "Exp3_Matched_Q4KM",
+      "model": "llama3.2:1b-instruct-q4_K_M",
+      "question_id": 11,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0388",
+      "experiment": "Exp3_Matched_Q4KM",
+      "model": "llama3.2:1b-instruct-q4_K_M",
+      "question_id": 12,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0389",
+      "experiment": "Exp3_Matched_Q4KM",
+      "model": "llama3.2:1b-instruct-q4_K_M",
+      "question_id": 13,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0390",
+      "experiment": "Exp3_Matched_Q4KM",
+      "model": "llama3.2:1b-instruct-q4_K_M",
+      "question_id": 14,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0391",
+      "experiment": "Exp3_Matched_Q4KM",
+      "model": "llama3.2:1b-instruct-q4_K_M",
+      "question_id": 15,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0392",
+      "experiment": "Exp3_Matched_Q4KM",
+      "model": "llama3.2:1b-instruct-q4_K_M",
+      "question_id": 16,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0393",
+      "experiment": "Exp3_Matched_Q4KM",
+      "model": "llama3.2:1b-instruct-q4_K_M",
+      "question_id": 17,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0394",
+      "experiment": "Exp3_Matched_Q4KM",
+      "model": "llama3.2:1b-instruct-q4_K_M",
+      "question_id": 18,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0395",
+      "experiment": "Exp3_Matched_Q4KM",
+      "model": "llama3.2:1b-instruct-q4_K_M",
+      "question_id": 19,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0396",
+      "experiment": "Exp3_Matched_Q4KM",
+      "model": "llama3.2:1b-instruct-q4_K_M",
+      "question_id": 20,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0397",
+      "experiment": "Exp3_Matched_Q4KM",
+      "model": "llama3.2:1b-instruct-q4_K_M",
+      "question_id": 21,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0398",
+      "experiment": "Exp3_Matched_Q4KM",
+      "model": "llama3.2:1b-instruct-q4_K_M",
+      "question_id": 22,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0399",
+      "experiment": "Exp3_Matched_Q4KM",
+      "model": "llama3.2:1b-instruct-q4_K_M",
+      "question_id": 23,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0400",
+      "experiment": "Exp3_Matched_Q4KM",
+      "model": "llama3.2:1b-instruct-q4_K_M",
+      "question_id": 24,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0401",
+      "experiment": "Exp3_Matched_Q4KM",
+      "model": "llama3.2:1b-instruct-q4_K_M",
+      "question_id": 25,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0402",
+      "experiment": "Exp3_Matched_Q4KM",
+      "model": "llama3.2:1b-instruct-q4_K_M",
+      "question_id": 26,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0403",
+      "experiment": "Exp3_Matched_Q4KM",
+      "model": "llama3.2:1b-instruct-q4_K_M",
+      "question_id": 27,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0075",
+      "experiment": "Exp3_Matched_Q4KM",
+      "model": "llama3.2:1b-instruct-q4_K_M",
+      "question_id": 28,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0404",
+      "experiment": "Exp3_Matched_Q4KM",
+      "model": "llama3.2:1b-instruct-q4_K_M",
+      "question_id": 29,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0405",
+      "experiment": "Exp3_Matched_Q4KM",
+      "model": "llama3.2:1b-instruct-q4_K_M",
+      "question_id": 30,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0406",
+      "experiment": "Exp4_NoRAG_T00",
+      "model": "gemma2:2b",
+      "question_id": 1,
+      "run_idx": 1,
+      "use_rag": false,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0407",
+      "experiment": "Exp4_NoRAG_T00",
+      "model": "gemma2:2b",
+      "question_id": 2,
+      "run_idx": 1,
+      "use_rag": false,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0408",
+      "experiment": "Exp4_NoRAG_T00",
+      "model": "gemma2:2b",
+      "question_id": 3,
+      "run_idx": 1,
+      "use_rag": false,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0409",
+      "experiment": "Exp4_NoRAG_T00",
+      "model": "gemma2:2b",
+      "question_id": 4,
+      "run_idx": 1,
+      "use_rag": false,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0410",
+      "experiment": "Exp4_NoRAG_T00",
+      "model": "gemma2:2b",
+      "question_id": 5,
+      "run_idx": 1,
+      "use_rag": false,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0411",
+      "experiment": "Exp4_NoRAG_T00",
+      "model": "gemma2:2b",
+      "question_id": 6,
+      "run_idx": 1,
+      "use_rag": false,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0412",
+      "experiment": "Exp4_NoRAG_T00",
+      "model": "gemma2:2b",
+      "question_id": 7,
+      "run_idx": 1,
+      "use_rag": false,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0413",
+      "experiment": "Exp4_NoRAG_T00",
+      "model": "gemma2:2b",
+      "question_id": 8,
+      "run_idx": 1,
+      "use_rag": false,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0414",
+      "experiment": "Exp4_NoRAG_T00",
+      "model": "gemma2:2b",
+      "question_id": 9,
+      "run_idx": 1,
+      "use_rag": false,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0415",
+      "experiment": "Exp4_NoRAG_T00",
+      "model": "gemma2:2b",
+      "question_id": 10,
+      "run_idx": 1,
+      "use_rag": false,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0416",
+      "experiment": "Exp4_NoRAG_T00",
+      "model": "gemma2:2b",
+      "question_id": 11,
+      "run_idx": 1,
+      "use_rag": false,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0417",
+      "experiment": "Exp4_NoRAG_T00",
+      "model": "gemma2:2b",
+      "question_id": 12,
+      "run_idx": 1,
+      "use_rag": false,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0418",
+      "experiment": "Exp4_NoRAG_T00",
+      "model": "gemma2:2b",
+      "question_id": 13,
+      "run_idx": 1,
+      "use_rag": false,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0419",
+      "experiment": "Exp4_NoRAG_T00",
+      "model": "gemma2:2b",
+      "question_id": 14,
+      "run_idx": 1,
+      "use_rag": false,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0420",
+      "experiment": "Exp4_NoRAG_T00",
+      "model": "gemma2:2b",
+      "question_id": 15,
+      "run_idx": 1,
+      "use_rag": false,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0421",
+      "experiment": "Exp4_NoRAG_T00",
+      "model": "gemma2:2b",
+      "question_id": 16,
+      "run_idx": 1,
+      "use_rag": false,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0422",
+      "experiment": "Exp4_NoRAG_T00",
+      "model": "gemma2:2b",
+      "question_id": 17,
+      "run_idx": 1,
+      "use_rag": false,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0423",
+      "experiment": "Exp4_NoRAG_T00",
+      "model": "gemma2:2b",
+      "question_id": 18,
+      "run_idx": 1,
+      "use_rag": false,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0424",
+      "experiment": "Exp4_NoRAG_T00",
+      "model": "gemma2:2b",
+      "question_id": 19,
+      "run_idx": 1,
+      "use_rag": false,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0425",
+      "experiment": "Exp4_NoRAG_T00",
+      "model": "gemma2:2b",
+      "question_id": 20,
+      "run_idx": 1,
+      "use_rag": false,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0426",
+      "experiment": "Exp4_NoRAG_T00",
+      "model": "gemma2:2b",
+      "question_id": 21,
+      "run_idx": 1,
+      "use_rag": false,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0427",
+      "experiment": "Exp4_NoRAG_T00",
+      "model": "gemma2:2b",
+      "question_id": 22,
+      "run_idx": 1,
+      "use_rag": false,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0428",
+      "experiment": "Exp4_NoRAG_T00",
+      "model": "gemma2:2b",
+      "question_id": 23,
+      "run_idx": 1,
+      "use_rag": false,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0429",
+      "experiment": "Exp4_NoRAG_T00",
+      "model": "gemma2:2b",
+      "question_id": 24,
+      "run_idx": 1,
+      "use_rag": false,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0430",
+      "experiment": "Exp4_NoRAG_T00",
+      "model": "gemma2:2b",
+      "question_id": 25,
+      "run_idx": 1,
+      "use_rag": false,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0431",
+      "experiment": "Exp4_NoRAG_T00",
+      "model": "gemma2:2b",
+      "question_id": 26,
+      "run_idx": 1,
+      "use_rag": false,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0432",
+      "experiment": "Exp4_NoRAG_T00",
+      "model": "gemma2:2b",
+      "question_id": 27,
+      "run_idx": 1,
+      "use_rag": false,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0433",
+      "experiment": "Exp4_NoRAG_T00",
+      "model": "gemma2:2b",
+      "question_id": 28,
+      "run_idx": 1,
+      "use_rag": false,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0434",
+      "experiment": "Exp4_NoRAG_T00",
+      "model": "gemma2:2b",
+      "question_id": 29,
+      "run_idx": 1,
+      "use_rag": false,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0435",
+      "experiment": "Exp4_NoRAG_T00",
+      "model": "gemma2:2b",
+      "question_id": 30,
+      "run_idx": 1,
+      "use_rag": false,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0436",
+      "experiment": "Exp4_NoRAG_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 1,
+      "run_idx": 1,
+      "use_rag": false,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0437",
+      "experiment": "Exp4_NoRAG_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 2,
+      "run_idx": 1,
+      "use_rag": false,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0438",
+      "experiment": "Exp4_NoRAG_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 3,
+      "run_idx": 1,
+      "use_rag": false,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0439",
+      "experiment": "Exp4_NoRAG_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 4,
+      "run_idx": 1,
+      "use_rag": false,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0440",
+      "experiment": "Exp4_NoRAG_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 5,
+      "run_idx": 1,
+      "use_rag": false,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0411",
+      "experiment": "Exp4_NoRAG_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 6,
+      "run_idx": 1,
+      "use_rag": false,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0441",
+      "experiment": "Exp4_NoRAG_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 7,
+      "run_idx": 1,
+      "use_rag": false,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0442",
+      "experiment": "Exp4_NoRAG_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 8,
+      "run_idx": 1,
+      "use_rag": false,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0443",
+      "experiment": "Exp4_NoRAG_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 9,
+      "run_idx": 1,
+      "use_rag": false,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0444",
+      "experiment": "Exp4_NoRAG_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 10,
+      "run_idx": 1,
+      "use_rag": false,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0445",
+      "experiment": "Exp4_NoRAG_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 11,
+      "run_idx": 1,
+      "use_rag": false,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0446",
+      "experiment": "Exp4_NoRAG_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 12,
+      "run_idx": 1,
+      "use_rag": false,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0447",
+      "experiment": "Exp4_NoRAG_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 13,
+      "run_idx": 1,
+      "use_rag": false,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0448",
+      "experiment": "Exp4_NoRAG_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 14,
+      "run_idx": 1,
+      "use_rag": false,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0449",
+      "experiment": "Exp4_NoRAG_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 15,
+      "run_idx": 1,
+      "use_rag": false,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0450",
+      "experiment": "Exp4_NoRAG_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 16,
+      "run_idx": 1,
+      "use_rag": false,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0451",
+      "experiment": "Exp4_NoRAG_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 17,
+      "run_idx": 1,
+      "use_rag": false,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0452",
+      "experiment": "Exp4_NoRAG_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 18,
+      "run_idx": 1,
+      "use_rag": false,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0453",
+      "experiment": "Exp4_NoRAG_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 19,
+      "run_idx": 1,
+      "use_rag": false,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0454",
+      "experiment": "Exp4_NoRAG_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 20,
+      "run_idx": 1,
+      "use_rag": false,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0455",
+      "experiment": "Exp4_NoRAG_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 21,
+      "run_idx": 1,
+      "use_rag": false,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0456",
+      "experiment": "Exp4_NoRAG_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 22,
+      "run_idx": 1,
+      "use_rag": false,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0457",
+      "experiment": "Exp4_NoRAG_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 23,
+      "run_idx": 1,
+      "use_rag": false,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0458",
+      "experiment": "Exp4_NoRAG_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 24,
+      "run_idx": 1,
+      "use_rag": false,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0459",
+      "experiment": "Exp4_NoRAG_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 25,
+      "run_idx": 1,
+      "use_rag": false,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0460",
+      "experiment": "Exp4_NoRAG_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 26,
+      "run_idx": 1,
+      "use_rag": false,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0461",
+      "experiment": "Exp4_NoRAG_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 27,
+      "run_idx": 1,
+      "use_rag": false,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0462",
+      "experiment": "Exp4_NoRAG_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 28,
+      "run_idx": 1,
+      "use_rag": false,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0463",
+      "experiment": "Exp4_NoRAG_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 29,
+      "run_idx": 1,
+      "use_rag": false,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0464",
+      "experiment": "Exp4_NoRAG_T00",
+      "model": "qwen3:1.7b",
+      "question_id": 30,
+      "run_idx": 1,
+      "use_rag": false,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0465",
+      "experiment": "Exp4_NoRAG_T00",
+      "model": "llama3.2:1b",
+      "question_id": 1,
+      "run_idx": 1,
+      "use_rag": false,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0466",
+      "experiment": "Exp4_NoRAG_T00",
+      "model": "llama3.2:1b",
+      "question_id": 2,
+      "run_idx": 1,
+      "use_rag": false,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0467",
+      "experiment": "Exp4_NoRAG_T00",
+      "model": "llama3.2:1b",
+      "question_id": 3,
+      "run_idx": 1,
+      "use_rag": false,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0468",
+      "experiment": "Exp4_NoRAG_T00",
+      "model": "llama3.2:1b",
+      "question_id": 4,
+      "run_idx": 1,
+      "use_rag": false,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0469",
+      "experiment": "Exp4_NoRAG_T00",
+      "model": "llama3.2:1b",
+      "question_id": 5,
+      "run_idx": 1,
+      "use_rag": false,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0470",
+      "experiment": "Exp4_NoRAG_T00",
+      "model": "llama3.2:1b",
+      "question_id": 6,
+      "run_idx": 1,
+      "use_rag": false,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0471",
+      "experiment": "Exp4_NoRAG_T00",
+      "model": "llama3.2:1b",
+      "question_id": 7,
+      "run_idx": 1,
+      "use_rag": false,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0472",
+      "experiment": "Exp4_NoRAG_T00",
+      "model": "llama3.2:1b",
+      "question_id": 8,
+      "run_idx": 1,
+      "use_rag": false,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0473",
+      "experiment": "Exp4_NoRAG_T00",
+      "model": "llama3.2:1b",
+      "question_id": 9,
+      "run_idx": 1,
+      "use_rag": false,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0474",
+      "experiment": "Exp4_NoRAG_T00",
+      "model": "llama3.2:1b",
+      "question_id": 10,
+      "run_idx": 1,
+      "use_rag": false,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0475",
+      "experiment": "Exp4_NoRAG_T00",
+      "model": "llama3.2:1b",
+      "question_id": 11,
+      "run_idx": 1,
+      "use_rag": false,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0476",
+      "experiment": "Exp4_NoRAG_T00",
+      "model": "llama3.2:1b",
+      "question_id": 12,
+      "run_idx": 1,
+      "use_rag": false,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0477",
+      "experiment": "Exp4_NoRAG_T00",
+      "model": "llama3.2:1b",
+      "question_id": 13,
+      "run_idx": 1,
+      "use_rag": false,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0478",
+      "experiment": "Exp4_NoRAG_T00",
+      "model": "llama3.2:1b",
+      "question_id": 14,
+      "run_idx": 1,
+      "use_rag": false,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0479",
+      "experiment": "Exp4_NoRAG_T00",
+      "model": "llama3.2:1b",
+      "question_id": 15,
+      "run_idx": 1,
+      "use_rag": false,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0421",
+      "experiment": "Exp4_NoRAG_T00",
+      "model": "llama3.2:1b",
+      "question_id": 16,
+      "run_idx": 1,
+      "use_rag": false,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0422",
+      "experiment": "Exp4_NoRAG_T00",
+      "model": "llama3.2:1b",
+      "question_id": 17,
+      "run_idx": 1,
+      "use_rag": false,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0480",
+      "experiment": "Exp4_NoRAG_T00",
+      "model": "llama3.2:1b",
+      "question_id": 18,
+      "run_idx": 1,
+      "use_rag": false,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0481",
+      "experiment": "Exp4_NoRAG_T00",
+      "model": "llama3.2:1b",
+      "question_id": 19,
+      "run_idx": 1,
+      "use_rag": false,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0482",
+      "experiment": "Exp4_NoRAG_T00",
+      "model": "llama3.2:1b",
+      "question_id": 20,
+      "run_idx": 1,
+      "use_rag": false,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0483",
+      "experiment": "Exp4_NoRAG_T00",
+      "model": "llama3.2:1b",
+      "question_id": 21,
+      "run_idx": 1,
+      "use_rag": false,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0484",
+      "experiment": "Exp4_NoRAG_T00",
+      "model": "llama3.2:1b",
+      "question_id": 22,
+      "run_idx": 1,
+      "use_rag": false,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0485",
+      "experiment": "Exp4_NoRAG_T00",
+      "model": "llama3.2:1b",
+      "question_id": 23,
+      "run_idx": 1,
+      "use_rag": false,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0486",
+      "experiment": "Exp4_NoRAG_T00",
+      "model": "llama3.2:1b",
+      "question_id": 24,
+      "run_idx": 1,
+      "use_rag": false,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0487",
+      "experiment": "Exp4_NoRAG_T00",
+      "model": "llama3.2:1b",
+      "question_id": 25,
+      "run_idx": 1,
+      "use_rag": false,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0488",
+      "experiment": "Exp4_NoRAG_T00",
+      "model": "llama3.2:1b",
+      "question_id": 26,
+      "run_idx": 1,
+      "use_rag": false,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0489",
+      "experiment": "Exp4_NoRAG_T00",
+      "model": "llama3.2:1b",
+      "question_id": 27,
+      "run_idx": 1,
+      "use_rag": false,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0433",
+      "experiment": "Exp4_NoRAG_T00",
+      "model": "llama3.2:1b",
+      "question_id": 28,
+      "run_idx": 1,
+      "use_rag": false,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0434",
+      "experiment": "Exp4_NoRAG_T00",
+      "model": "llama3.2:1b",
+      "question_id": 29,
+      "run_idx": 1,
+      "use_rag": false,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0490",
+      "experiment": "Exp4_NoRAG_T00",
+      "model": "llama3.2:1b",
+      "question_id": 30,
+      "run_idx": 1,
+      "use_rag": false,
+      "carried_from_v2": false
+    },
+    {
+      "judge_id": "JV3_0491",
+      "experiment": "Exp5_Larger_API_T00",
+      "model": "gemini-3.5-flash-lite",
+      "question_id": 1,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0248",
+      "experiment": "Exp5_Larger_API_T00",
+      "model": "gemini-3.5-flash-lite",
+      "question_id": 2,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0492",
+      "experiment": "Exp5_Larger_API_T00",
+      "model": "gemini-3.5-flash-lite",
+      "question_id": 3,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0493",
+      "experiment": "Exp5_Larger_API_T00",
+      "model": "gemini-3.5-flash-lite",
+      "question_id": 4,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0494",
+      "experiment": "Exp5_Larger_API_T00",
+      "model": "gemini-3.5-flash-lite",
+      "question_id": 5,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0495",
+      "experiment": "Exp5_Larger_API_T00",
+      "model": "gemini-3.5-flash-lite",
+      "question_id": 6,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0496",
+      "experiment": "Exp5_Larger_API_T00",
+      "model": "gemini-3.5-flash-lite",
+      "question_id": 7,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0497",
+      "experiment": "Exp5_Larger_API_T00",
+      "model": "gemini-3.5-flash-lite",
+      "question_id": 8,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0498",
+      "experiment": "Exp5_Larger_API_T00",
+      "model": "gemini-3.5-flash-lite",
+      "question_id": 9,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0499",
+      "experiment": "Exp5_Larger_API_T00",
+      "model": "gemini-3.5-flash-lite",
+      "question_id": 10,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0500",
+      "experiment": "Exp5_Larger_API_T00",
+      "model": "gemini-3.5-flash-lite",
+      "question_id": 11,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0501",
+      "experiment": "Exp5_Larger_API_T00",
+      "model": "gemini-3.5-flash-lite",
+      "question_id": 12,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0502",
+      "experiment": "Exp5_Larger_API_T00",
+      "model": "gemini-3.5-flash-lite",
+      "question_id": 13,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0503",
+      "experiment": "Exp5_Larger_API_T00",
+      "model": "gemini-3.5-flash-lite",
+      "question_id": 14,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0504",
+      "experiment": "Exp5_Larger_API_T00",
+      "model": "gemini-3.5-flash-lite",
+      "question_id": 15,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0505",
+      "experiment": "Exp5_Larger_API_T00",
+      "model": "gemini-3.5-flash-lite",
+      "question_id": 16,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0506",
+      "experiment": "Exp5_Larger_API_T00",
+      "model": "gemini-3.5-flash-lite",
+      "question_id": 17,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0507",
+      "experiment": "Exp5_Larger_API_T00",
+      "model": "gemini-3.5-flash-lite",
+      "question_id": 18,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0508",
+      "experiment": "Exp5_Larger_API_T00",
+      "model": "gemini-3.5-flash-lite",
+      "question_id": 19,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0509",
+      "experiment": "Exp5_Larger_API_T00",
+      "model": "gemini-3.5-flash-lite",
+      "question_id": 20,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0510",
+      "experiment": "Exp5_Larger_API_T00",
+      "model": "gemini-3.5-flash-lite",
+      "question_id": 21,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0373",
+      "experiment": "Exp5_Larger_API_T00",
+      "model": "gemini-3.5-flash-lite",
+      "question_id": 22,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0511",
+      "experiment": "Exp5_Larger_API_T00",
+      "model": "gemini-3.5-flash-lite",
+      "question_id": 23,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0143",
+      "experiment": "Exp5_Larger_API_T00",
+      "model": "gemini-3.5-flash-lite",
+      "question_id": 24,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0070",
+      "experiment": "Exp5_Larger_API_T00",
+      "model": "gemini-3.5-flash-lite",
+      "question_id": 25,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0071",
+      "experiment": "Exp5_Larger_API_T00",
+      "model": "gemini-3.5-flash-lite",
+      "question_id": 26,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0073",
+      "experiment": "Exp5_Larger_API_T00",
+      "model": "gemini-3.5-flash-lite",
+      "question_id": 27,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0075",
+      "experiment": "Exp5_Larger_API_T00",
+      "model": "gemini-3.5-flash-lite",
+      "question_id": 28,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0512",
+      "experiment": "Exp5_Larger_API_T00",
+      "model": "gemini-3.5-flash-lite",
+      "question_id": 29,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0513",
+      "experiment": "Exp5_Larger_API_T00",
+      "model": "gemini-3.5-flash-lite",
+      "question_id": 30,
+      "run_idx": 1,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0491",
+      "experiment": "Exp5_Larger_API_T00",
+      "model": "gemini-3.5-flash-lite",
+      "question_id": 1,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0248",
+      "experiment": "Exp5_Larger_API_T00",
+      "model": "gemini-3.5-flash-lite",
+      "question_id": 2,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0514",
+      "experiment": "Exp5_Larger_API_T00",
+      "model": "gemini-3.5-flash-lite",
+      "question_id": 3,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0515",
+      "experiment": "Exp5_Larger_API_T00",
+      "model": "gemini-3.5-flash-lite",
+      "question_id": 4,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0516",
+      "experiment": "Exp5_Larger_API_T00",
+      "model": "gemini-3.5-flash-lite",
+      "question_id": 5,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0517",
+      "experiment": "Exp5_Larger_API_T00",
+      "model": "gemini-3.5-flash-lite",
+      "question_id": 6,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0518",
+      "experiment": "Exp5_Larger_API_T00",
+      "model": "gemini-3.5-flash-lite",
+      "question_id": 7,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0497",
+      "experiment": "Exp5_Larger_API_T00",
+      "model": "gemini-3.5-flash-lite",
+      "question_id": 8,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0519",
+      "experiment": "Exp5_Larger_API_T00",
+      "model": "gemini-3.5-flash-lite",
+      "question_id": 9,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0520",
+      "experiment": "Exp5_Larger_API_T00",
+      "model": "gemini-3.5-flash-lite",
+      "question_id": 10,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0521",
+      "experiment": "Exp5_Larger_API_T00",
+      "model": "gemini-3.5-flash-lite",
+      "question_id": 11,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0522",
+      "experiment": "Exp5_Larger_API_T00",
+      "model": "gemini-3.5-flash-lite",
+      "question_id": 12,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0502",
+      "experiment": "Exp5_Larger_API_T00",
+      "model": "gemini-3.5-flash-lite",
+      "question_id": 13,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0523",
+      "experiment": "Exp5_Larger_API_T00",
+      "model": "gemini-3.5-flash-lite",
+      "question_id": 14,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0524",
+      "experiment": "Exp5_Larger_API_T00",
+      "model": "gemini-3.5-flash-lite",
+      "question_id": 15,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0525",
+      "experiment": "Exp5_Larger_API_T00",
+      "model": "gemini-3.5-flash-lite",
+      "question_id": 16,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0526",
+      "experiment": "Exp5_Larger_API_T00",
+      "model": "gemini-3.5-flash-lite",
+      "question_id": 17,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0527",
+      "experiment": "Exp5_Larger_API_T00",
+      "model": "gemini-3.5-flash-lite",
+      "question_id": 18,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0528",
+      "experiment": "Exp5_Larger_API_T00",
+      "model": "gemini-3.5-flash-lite",
+      "question_id": 19,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0529",
+      "experiment": "Exp5_Larger_API_T00",
+      "model": "gemini-3.5-flash-lite",
+      "question_id": 20,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0530",
+      "experiment": "Exp5_Larger_API_T00",
+      "model": "gemini-3.5-flash-lite",
+      "question_id": 21,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0373",
+      "experiment": "Exp5_Larger_API_T00",
+      "model": "gemini-3.5-flash-lite",
+      "question_id": 22,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0531",
+      "experiment": "Exp5_Larger_API_T00",
+      "model": "gemini-3.5-flash-lite",
+      "question_id": 23,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0143",
+      "experiment": "Exp5_Larger_API_T00",
+      "model": "gemini-3.5-flash-lite",
+      "question_id": 24,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0070",
+      "experiment": "Exp5_Larger_API_T00",
+      "model": "gemini-3.5-flash-lite",
+      "question_id": 25,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0071",
+      "experiment": "Exp5_Larger_API_T00",
+      "model": "gemini-3.5-flash-lite",
+      "question_id": 26,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0073",
+      "experiment": "Exp5_Larger_API_T00",
+      "model": "gemini-3.5-flash-lite",
+      "question_id": 27,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0075",
+      "experiment": "Exp5_Larger_API_T00",
+      "model": "gemini-3.5-flash-lite",
+      "question_id": 28,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0512",
+      "experiment": "Exp5_Larger_API_T00",
+      "model": "gemini-3.5-flash-lite",
+      "question_id": 29,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0532",
+      "experiment": "Exp5_Larger_API_T00",
+      "model": "gemini-3.5-flash-lite",
+      "question_id": 30,
+      "run_idx": 2,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0533",
+      "experiment": "Exp5_Larger_API_T00",
+      "model": "gemini-3.5-flash-lite",
+      "question_id": 1,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0534",
+      "experiment": "Exp5_Larger_API_T00",
+      "model": "gemini-3.5-flash-lite",
+      "question_id": 2,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0514",
+      "experiment": "Exp5_Larger_API_T00",
+      "model": "gemini-3.5-flash-lite",
+      "question_id": 3,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0535",
+      "experiment": "Exp5_Larger_API_T00",
+      "model": "gemini-3.5-flash-lite",
+      "question_id": 4,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0536",
+      "experiment": "Exp5_Larger_API_T00",
+      "model": "gemini-3.5-flash-lite",
+      "question_id": 5,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0537",
+      "experiment": "Exp5_Larger_API_T00",
+      "model": "gemini-3.5-flash-lite",
+      "question_id": 6,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0538",
+      "experiment": "Exp5_Larger_API_T00",
+      "model": "gemini-3.5-flash-lite",
+      "question_id": 7,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0539",
+      "experiment": "Exp5_Larger_API_T00",
+      "model": "gemini-3.5-flash-lite",
+      "question_id": 8,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0540",
+      "experiment": "Exp5_Larger_API_T00",
+      "model": "gemini-3.5-flash-lite",
+      "question_id": 9,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0499",
+      "experiment": "Exp5_Larger_API_T00",
+      "model": "gemini-3.5-flash-lite",
+      "question_id": 10,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0541",
+      "experiment": "Exp5_Larger_API_T00",
+      "model": "gemini-3.5-flash-lite",
+      "question_id": 11,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0542",
+      "experiment": "Exp5_Larger_API_T00",
+      "model": "gemini-3.5-flash-lite",
+      "question_id": 12,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0502",
+      "experiment": "Exp5_Larger_API_T00",
+      "model": "gemini-3.5-flash-lite",
+      "question_id": 13,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0543",
+      "experiment": "Exp5_Larger_API_T00",
+      "model": "gemini-3.5-flash-lite",
+      "question_id": 14,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0544",
+      "experiment": "Exp5_Larger_API_T00",
+      "model": "gemini-3.5-flash-lite",
+      "question_id": 15,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0545",
+      "experiment": "Exp5_Larger_API_T00",
+      "model": "gemini-3.5-flash-lite",
+      "question_id": 16,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0546",
+      "experiment": "Exp5_Larger_API_T00",
+      "model": "gemini-3.5-flash-lite",
+      "question_id": 17,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0547",
+      "experiment": "Exp5_Larger_API_T00",
+      "model": "gemini-3.5-flash-lite",
+      "question_id": 18,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0548",
+      "experiment": "Exp5_Larger_API_T00",
+      "model": "gemini-3.5-flash-lite",
+      "question_id": 19,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0549",
+      "experiment": "Exp5_Larger_API_T00",
+      "model": "gemini-3.5-flash-lite",
+      "question_id": 20,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0550",
+      "experiment": "Exp5_Larger_API_T00",
+      "model": "gemini-3.5-flash-lite",
+      "question_id": 21,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0373",
+      "experiment": "Exp5_Larger_API_T00",
+      "model": "gemini-3.5-flash-lite",
+      "question_id": 22,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0551",
+      "experiment": "Exp5_Larger_API_T00",
+      "model": "gemini-3.5-flash-lite",
+      "question_id": 23,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0143",
+      "experiment": "Exp5_Larger_API_T00",
+      "model": "gemini-3.5-flash-lite",
+      "question_id": 24,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0070",
+      "experiment": "Exp5_Larger_API_T00",
+      "model": "gemini-3.5-flash-lite",
+      "question_id": 25,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0071",
+      "experiment": "Exp5_Larger_API_T00",
+      "model": "gemini-3.5-flash-lite",
+      "question_id": 26,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0073",
+      "experiment": "Exp5_Larger_API_T00",
+      "model": "gemini-3.5-flash-lite",
+      "question_id": 27,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0075",
+      "experiment": "Exp5_Larger_API_T00",
+      "model": "gemini-3.5-flash-lite",
+      "question_id": 28,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0512",
+      "experiment": "Exp5_Larger_API_T00",
+      "model": "gemini-3.5-flash-lite",
+      "question_id": 29,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": true
+    },
+    {
+      "judge_id": "JV3_0552",
+      "experiment": "Exp5_Larger_API_T00",
+      "model": "gemini-3.5-flash-lite",
+      "question_id": 30,
+      "run_idx": 3,
+      "use_rag": true,
+      "carried_from_v2": true
+    }
+  ]
+}

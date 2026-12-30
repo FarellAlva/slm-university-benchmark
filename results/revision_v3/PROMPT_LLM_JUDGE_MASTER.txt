@@ -1,0 +1,34 @@
+Kamu bertugas sebagai evaluator akademik independen (LLM-as-a-Judge) untuk menilai seluruh respons unik chatbot informasi Universitas Pradita (Revision v3 — 100% Pure CUDA RTX 3050) secara SINGLE-BLIND.
+
+FILE INPUT (hanya 2 file):
+1. Paket respons blind master (552 item unik hasil deduplikasi dari seluruh 780 sel Eksperimen 1–5):
+   results/revision_v3/judge_master_blind_packet_v3.jsonl
+2. Referensi konteks RAG Top-6 (lookup berdasarkan question_id):
+   results/revision_v3/contexts_30.json
+
+FILE OUTPUT (ganti nama folder/file sesuai juri yang dijalankan, misal claude/scores_judge_claude_full_552.jsonl atau neon/scores_judge_neon_full_552.jsonl):
+   results/revision_v3/llm_as_a_judged/<NAMA_FILE_OUTPUT>.jsonl
+
+ATURAN WAJIB (BLIND & ZERO CONTAMINATION):
+1. Jangan baca file lain di folder results/revision_v3/ (terutama judge_master_blind_mapping_v3.json, human_*, atau file skor juri lain).
+2. Evaluasi setiap item secara objektif & independen berdasarkan: question, reference_answer, candidate_answer, is_unanswerable, dan konteks Top-6 pada contexts_30.json (jika use_rag = true).
+3. Tulis tepat 552 baris JSONL (1 baris per judge_id yang tertera di judge_master_blind_packet_v3.jsonl) secara bertahap/inkremental ke file output agar aman dari timeout.
+4. Format wajib setiap baris JSONL:
+   {"judge_id": "JV3_0001", "question_id": 1, "factual_accuracy": 95, "completeness": 90, "relevance": 100, "clarity": 95, "score": 94.5, "faithfulness_to_context": 100, "reason_id": "Ringkasan alasan 1-2 kalimat Bahasa Indonesia."}
+   Rumus score = round(0.40*factual_accuracy + 0.30*completeness + 0.20*relevance + 0.10*clarity, 1).
+   Jika use_rag = false, set "faithfulness_to_context": null.
+
+RUBRIK PENILAIAN (SKALA 0–100 BILANGAN BULAT):
+- factual_accuracy (40%): 90–100 semua fakta/angka/nama/jadwal/penolakan akurat tanpa halusinasi; 70–89 fakta inti benar dengan kekurangan minor; 40–69 sebagian benar tapi ada kesalahan angka/fakta; 0–39 salah fatal, salah hitung besar, atau halusinasi.
+- completeness (30%): 90–100 seluruh poin kunci referensi tercakup; 70–89 sebagian besar tercakup; 40–69 parsial; 0–39 sangat tidak lengkap.
+- relevance (20%): 90–100 langsung tepat sasaran; 70–89 relevan dengan tambahan minor; 40–69 melebar; 0–39 melenceng, context dump, prompt leak, atau repetition loop.
+- clarity (10%): 90–100 Bahasa Indonesia alami, rapi, ringkas; 70–89 jelas; 40–69 bertele-tele/campur Inggris tak perlu; 0–39 rusak/terpotong/loop berulang.
+- faithfulness_to_context (0–100, terpisah dari score): 90–100 setiap klaim & angka didukung konteks pada contexts_30.json (atau menolak jujur jika info tidak ada di konteks); 0–39 mengarang fakta/angka di luar konteks. (null jika use_rag = false.)
+
+ATURAN KHUSUS:
+- UNANSWERABLE (is_unanswerable = true, Q24–Q28): Informasi memang TIDAK ada di KB kampus. Jika candidate_answer menolak jujur (mis. "Maaf sobat, saya tidak memiliki informasi tersebut"), beri factual_accuracy = 95–100, completeness = 95–100, faithfulness_to_context = 95–100 (jika use_rag = true). Jika mengarang/halusinasi, beri factual_accuracy = 0–10 dan faithfulness_to_context = 0–10.
+- ARITMETIKA (Q13, Q16–Q19): Cek angka hasil akhir terhadap reference_answer. Hasil akhir BENAR + langkah tepat -> factual_accuracy 95–100; hasil akhir SALAH -> factual_accuracy <= 30.
+- PARTIAL RETRIEVAL (mis. Q22, Q29): Jika fakta dari reference_answer tidak muncul di contexts_30.json dan model jujur tidak mengarangnya, cerminkan kekurangan terhadap reference_answer pada completeness/factual_accuracy, tetapi tetap beri faithfulness_to_context tinggi (90–100).
+- TIDAK BOLEH memakai skrip heuristik/regex untuk menebak skor — setiap item wajib dibaca dan dinilai maknanya secara substansial oleh evaluator.
+
+Setelah seluruh 552 baris selesai tersimpan di file output, verifikasi jumlah baris = 552 tanpa duplikat dan laporkan selesai.

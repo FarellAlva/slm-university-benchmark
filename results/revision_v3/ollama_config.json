@@ -1,0 +1,97 @@
+{
+  "captured_at": "2026-12-25T12:00:04.545986",
+  "revision": "v3_pure_cuda_rtx3050",
+  "ollama_version": "0.30.9",
+  "ollama_vulkan_override": "OLLAMA_VULKAN=0 (explicitly disabled to enforce CUDA0)",
+  "gpu_hardware": "NVIDIA GeForce RTX 3050 Laptop GPU, 4096 MiB, driver 617.14",
+  "inference_defaults": {
+    "num_ctx": 4096,
+    "num_predict": 4096,
+    "top_p": 0.9,
+    "keep_alive": "10m",
+    "top_k_retrieval": 6
+  },
+  "models": [
+    {
+      "name": "llama3.2:1b-instruct-q4_K_M",
+      "digest": "22bc6b92eb0160c4629782fca05a9032c59d306ab2058b7dacc8a4644fbafa02",
+      "size_bytes": 807709787,
+      "size_gib": 0.752,
+      "family": "llama",
+      "parameter_size": "1.2B",
+      "quantization_level": "Q4_K_M"
+    },
+    {
+      "name": "gemma2:2b-instruct-q4_K_M",
+      "digest": "cb2d06dce81356b9799c814de8dab1f2dd265084d16ea22f88e1bff70206fabd",
+      "size_bytes": 1708591777,
+      "size_gib": 1.591,
+      "family": "gemma2",
+      "parameter_size": "2.6B",
+      "quantization_level": "Q4_K_M"
+    },
+    {
+      "name": "minimax-m3:cloud",
+      "digest": "d03a959f45c04ab183e245922ecb46ebccfb9d5e55bdee5e9055271ee70195e3",
+      "size_bytes": 362,
+      "size_gib": 0.0,
+      "family": "minimax-m3",
+      "parameter_size": "",
+      "quantization_level": ""
+    },
+    {
+      "name": "qwen3:1.7b",
+      "digest": "8f68893c685c3ddff2aa3fffce2aa60a30bb2da65ca488b61fff134a4d1730e7",
+      "size_bytes": 1359293444,
+      "size_gib": 1.266,
+      "family": "qwen3",
+      "parameter_size": "2.0B",
+      "quantization_level": "Q4_K_M"
+    },
+    {
+      "name": "llama3.2:1b",
+      "digest": "baf6a787fdffd633537aa2eb51cfd54cb93ff08e28040095462bb63daf552878",
+      "size_bytes": 1321098329,
+      "size_gib": 1.23,
+      "family": "llama",
+      "parameter_size": "1.2B",
+      "quantization_level": "Q8_0"
+    },
+    {
+      "name": "gemma2:2b",
+      "digest": "8ccf136fdd5298f3ffe2d69862750ea7fb56555fa4d5b18c04e3fa4d82ee09d7",
+      "size_bytes": 1629518495,
+      "size_gib": 1.518,
+      "family": "gemma2",
+      "parameter_size": "2.6B",
+      "quantization_level": "Q4_0"
+    },
+    {
+      "name": "qwen3.5:0.8b",
+      "digest": "f3817196d142eaf72ce79dfebe53dcb20bd21da87ce13e138a8f8e10a866b3a4",
+      "size_bytes": 1036046583,
+      "size_gib": 0.965,
+      "family": "qwen35",
+      "parameter_size": "873.44M",
+      "quantization_level": "Q8_0"
+    },
+    {
+      "name": "gemma4:31b-cloud",
+      "digest": "c382fbfbc73b6fdd08c8549c23caedc6e62eb09933c65a1fb82dbf3398320a4e",
+      "size_bytes": 342,
+      "size_gib": 0.0,
+      "family": "",
+      "parameter_size": "",
+      "quantization_level": ""
+    },
+    {
+      "name": "gemma3:4b-cloud",
+      "digest": "89c58fea54206bf968b98f99e7b5ed496bc9e992d19bce1b0af077072bb684a6",
+      "size_bytes": 370,
+      "size_gib": 0.0,
+      "family": "gemma3",
+      "parameter_size": "4000000000",
+      "quantization_level": "bf16"
+    }
+  ]
+}

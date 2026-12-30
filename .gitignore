@@ -17,6 +17,10 @@ chroma_db_backup*/
 data/jadwal/*.pdf
 data/jadwal_ocr/
 
+# Generated workbooks & manuscript drafts (not archived in public repo)
+results/revision_v3/*.xlsx
+*.docx
+
 # IDE & OS artifacts
 .vscode/
 .idea/
