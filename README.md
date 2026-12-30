@@ -2,7 +2,7 @@
 
 Code, 30-question evaluation benchmark, Ollama GGUF digests and configuration, raw model outputs (**780** scored cells across five controlled experiments plus **36** pilot CUDA concurrency calls), anonymized three-rater blind human scores, blind dual-LLM judge packets and score logs, dedicated 4 GiB RTX 3050 CUDA VRAM/latency traces, and deterministic statistical and plotting scripts accompanying the paper:
 
-> **Performance Comparison of Small Language Models as University Information Service Assistants: A Case Study at an Indonesian University**  
+> **Performance Comparison of Small Language Models as University Information Service Assistants**  
 > Farell Alvaro Theriono\*, Handri Santoso, Erick Dazki  
 > Department of Informatics Program, Universitas Pradita, Tangerang, Indonesia
 

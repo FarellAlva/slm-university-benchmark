@@ -2,7 +2,7 @@
 
 Complete dataset, raw model responses, anonymized human ratings, blind dual-LLM judge logs, retrieval metrics, pilot CUDA concurrency traces, deterministic statistical outputs, and 300-DPI figures for the revised manuscript:
 
-> **Performance Comparison of Small Language Models as University Information Service Assistants: A Case Study at an Indonesian University**
+> **Performance Comparison of Small Language Models as University Information Service Assistants**
 
 All **690** on-premise generations (Experiments 1–4) plus **36** pilot concurrency requests (**726** local CUDA calls total) were executed on a dedicated **4 GiB NVIDIA GeForce RTX 3050 Laptop GPU** (`OLLAMA_VULKAN=0`, driver `617.14`, Ollama `v0.30.9`, 100.0% GPU layer offload verified via `/api/ps` and `nvidia-smi`), alongside **90** commercial cloud API responses (`gemini-3.5-flash-lite`, Experiment 5) for **780** scored cells in total.
 
