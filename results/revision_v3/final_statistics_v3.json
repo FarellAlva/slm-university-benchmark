@@ -637,7 +637,8 @@
       "unanswerable_clean_refusal_ge80": 15,
       "unanswerable_partial_51_79": 0,
       "unanswerable_hallucination": 0,
-      "refusal_acc": "14/15",
+      "refusal_acc": "15/15",
+      "refusal_acc_keyword": "14/15",
       "arith_acc": "2/15",
       "numeric_grounding_mean": 0.8311
     },
@@ -653,6 +654,7 @@
       "unanswerable_partial_51_79": 0,
       "unanswerable_hallucination": 0,
       "refusal_acc": "15/15",
+      "refusal_acc_keyword": "15/15",
       "arith_acc": "6/15",
       "numeric_grounding_mean": 0.7886
     },
@@ -667,7 +669,8 @@
       "unanswerable_clean_refusal_ge80": 8,
       "unanswerable_partial_51_79": 1,
       "unanswerable_hallucination": 6,
-      "refusal_acc": "10/15",
+      "refusal_acc": "8/15",
+      "refusal_acc_keyword": "10/15",
       "arith_acc": "3/15",
       "numeric_grounding_mean": 0.7499
     }
@@ -745,7 +748,8 @@
       "english_mix_count": 0,
       "vram_mib_range": "2125–2132",
       "vram_mib_mean": 2125.0,
-      "refusal_acc": "14/15",
+      "refusal_acc": "15/15",
+      "refusal_acc_keyword": "14/15",
       "arith_acc": "2/15",
       "byte_determinism_3run": "1/30 (3.3%)",
       "byte_determinism_pct": 3.3
@@ -777,7 +781,8 @@
       "english_mix_count": 0,
       "vram_mib_range": "1529–1529",
       "vram_mib_mean": 1529.0,
-      "refusal_acc": "10/15",
+      "refusal_acc": "8/15",
+      "refusal_acc_keyword": "10/15",
       "arith_acc": "3/15",
       "byte_determinism_3run": "0/30 (0.0%)",
       "byte_determinism_pct": 0.0
@@ -810,6 +815,7 @@
       "vram_mib_range": "1721–1721",
       "vram_mib_mean": 1721.0,
       "refusal_acc": "15/15",
+      "refusal_acc_keyword": "15/15",
       "arith_acc": "6/15",
       "byte_determinism_3run": "1/30 (3.3%)",
       "byte_determinism_pct": 3.3
@@ -842,6 +848,7 @@
       "vram_mib_range": "2125–2127",
       "vram_mib_mean": 2125.0,
       "refusal_acc": "15/15",
+      "refusal_acc_keyword": "15/15",
       "arith_acc": "5/15",
       "byte_determinism_3run": "12/30 (40.0%)",
       "byte_determinism_pct": 40.0
@@ -873,7 +880,8 @@
       "english_mix_count": 0,
       "vram_mib_range": "1529–1529",
       "vram_mib_mean": 1529.0,
-      "refusal_acc": "9/15",
+      "refusal_acc": "6/15",
+      "refusal_acc_keyword": "9/15",
       "arith_acc": "3/15",
       "byte_determinism_3run": "15/30 (50.0%)",
       "byte_determinism_pct": 50.0
@@ -906,6 +914,7 @@
       "vram_mib_range": "1721–1721",
       "vram_mib_mean": 1721.0,
       "refusal_acc": "15/15",
+      "refusal_acc_keyword": "15/15",
       "arith_acc": "6/15",
       "byte_determinism_3run": "15/30 (50.0%)",
       "byte_determinism_pct": 50.0
@@ -938,6 +947,7 @@
       "vram_mib_range": "2201–2201",
       "vram_mib_mean": 2201.0,
       "refusal_acc": "5/5",
+      "refusal_acc_keyword": "5/5",
       "arith_acc": "1/5",
       "byte_determinism_3run": null,
       "byte_determinism_pct": null
@@ -970,6 +980,7 @@
       "vram_mib_range": "1039–1041",
       "vram_mib_mean": 1041.0,
       "refusal_acc": "4/5",
+      "refusal_acc_keyword": "4/5",
       "arith_acc": "1/5",
       "byte_determinism_3run": null,
       "byte_determinism_pct": null
@@ -1002,6 +1013,7 @@
       "vram_mib_range": "2123–2123",
       "vram_mib_mean": 2123.0,
       "refusal_acc": "5/5",
+      "refusal_acc_keyword": "5/5",
       "arith_acc": "1/5",
       "byte_determinism_3run": null,
       "byte_determinism_pct": null
@@ -1034,6 +1046,7 @@
       "vram_mib_range": "1525–1525",
       "vram_mib_mean": 1525.0,
       "refusal_acc": "5/5",
+      "refusal_acc_keyword": "5/5",
       "arith_acc": "1/5",
       "byte_determinism_3run": null,
       "byte_determinism_pct": null
@@ -1066,6 +1079,7 @@
       "vram_mib_range": "1717–1719",
       "vram_mib_mean": 1718.0,
       "refusal_acc": "4/5",
+      "refusal_acc_keyword": "4/5",
       "arith_acc": "1/5",
       "byte_determinism_3run": null,
       "byte_determinism_pct": null
@@ -1098,6 +1112,7 @@
       "vram_mib_range": null,
       "vram_mib_mean": null,
       "refusal_acc": "15/15",
+      "refusal_acc_keyword": "15/15",
       "arith_acc": "12/15",
       "byte_determinism_3run": "8/30 (26.7%)",
       "byte_determinism_pct": 26.7

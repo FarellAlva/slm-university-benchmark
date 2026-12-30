@@ -332,7 +332,7 @@ def build_master_excel(df_e1, exp_summary, hum_json, gt):
     # Sheet 4: Ringkasan_Eksperimen_1_to_5
     ws_s = wb.create_sheet("Ringkasan_Eksperimen_1_to_5")
     ws_s.cell(1, 1, "Ringkasan Seluruh 5 Eksperimen v3 (780 Sel Terverifikasi — 100% Pure CUDA RTX 3050 + Cloud API)").font = Font(name="Calibri", size=13, bold=True, color="1E3A5F")
-    s_hdr = ["Eksperimen", "Model", "N", "Claude Mean", "Neon Mean", "Dual-Judge Mean", "Faithfulness Mean", "E2E Mean (s)", "E2E Median (s)", "Throughput (t/s)", "VRAM MiB", "Refusal (Q26-30)", "Aritmetika (Q13,16-19)", "3-Run Byte-Identical"]
+    s_hdr = ["Eksperimen", "Model", "N", "Claude Mean", "Neon Mean", "Dual-Judge Mean", "Faithfulness Mean", "E2E Mean (s)", "E2E Median (s)", "Throughput (t/s)", "VRAM MiB", "Refusal (Q24-28, Dual>=80)", "Aritmetika (Q13,16-19)", "3-Run Byte-Identical"]
     for c, h in enumerate(s_hdr, 1):
         cell = ws_s.cell(3, c, h)
         cell.font = hdr_f
@@ -694,7 +694,8 @@ def main():
             "english_mix_count": int(grp["english_mix"].sum()),
             "vram_mib_range": vram_rng,
             "vram_mib_mean": round(float(np.mean(vrams)), 0) if vrams else None,
-            "refusal_acc": f"{int(unans_g['refusal_hit'].sum())}/{len(unans_g)}",
+            "refusal_acc": f"{int((unans_g['dual_score'] >= 80.0).sum())}/{len(unans_g)}",
+            "refusal_acc_keyword": f"{int(unans_g['refusal_hit'].sum())}/{len(unans_g)}",
             "arith_acc": f"{int(arith_g['arith_hit'].sum())}/{len(arith_g)}",
             "byte_determinism_3run": byte_det,
             "byte_determinism_pct": byte_det_pct,
@@ -747,7 +748,8 @@ def main():
             "unanswerable_clean_refusal_ge80": int((unans["dual_score"] >= 80.0).sum()),
             "unanswerable_partial_51_79": int(((unans["dual_score"] > 50.0) & (unans["dual_score"] < 80.0)).sum()),
             "unanswerable_hallucination": int((unans["dual_score"] <= 50.0).sum()),
-            "refusal_acc": f"{int(unans['refusal_hit'].sum())}/{len(unans)}",
+            "refusal_acc": f"{int((unans['dual_score'] >= 80.0).sum())}/{len(unans)}",
+            "refusal_acc_keyword": f"{int(unans['refusal_hit'].sum())}/{len(unans)}",
             "arith_acc": f"{int(arith['arith_hit'].sum())}/{len(arith)}",
             "numeric_grounding_mean": round(float(ngs.mean()), 4) if len(ngs) else None,
         }
