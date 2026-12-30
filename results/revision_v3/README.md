@@ -31,9 +31,9 @@ All **690** on-premise generations (Experiments 1–4) plus **36** pilot concurr
 | :--- | :--- | :--- |
 | `human_3raters_90_anonymized.csv` | Clean anonymized per-rater scores (`F, C, R, L` and weighted total) from 3 blind human raters (`Rater 1` internal, `Rater 2` BINUS, `Rater 3` Gunadarma) across all 90 Run-1 Exp 1 responses. | Sec. 3.6, 4.2, Table VII–VIII |
 | `human_3raters_90.json` | Anonymized JSON summary containing `ICC(2,1)`, `ICC(2,k)`, Krippendorff's α, bimodal decomposition (mid-range `20–90` vs. extremes), external-only IRR, and affiliation-bias ANOVA. | Sec. 4.2, Table VII |
-| `PROMPT_LLM_JUDGE_MASTER.txt` | Verbatim Bahasa Indonesia prompt and rubric used by both frontier judges. | Appendix A |
+| `PROMPT_LLM_JUDGE_MASTER.txt` | Bahasa Indonesia blind LLM-as-a-Judge prompt and scoring rubric shared by both frontier judges. | Appendix A |
 | `judge_master_blind_packet_v3.jsonl` | Complete 552-item deduplicated blind evaluation packet stripped of model, quantization, and temperature identifiers. | Sec. 3.6 |
-| `judge_master_blind_mapping_v3.json` | Mapping linking the 552 unique blind `judge_id` records back to all 780 experiment cells (noting 119 items retained from an earlier identical-judge/prompt session and 433 scored in the later session). | Sec. 3.6 |
+| `judge_master_blind_mapping_v3.json` | Mapping linking the 552 unique blind `judge_id` records back to all 780 experiment cells (noting 119 items retained from an earlier session with the same judge models and scoring rubric and 433 scored in the later session). | Sec. 3.6 |
 | `llm_as_a_judged/claude/scores_judge_claude_full_552.jsonl` | Judge 1 (`Claude Opus 5.5 High`, Anthropic) raw JSONL scores + `faithfulness_to_context` (`552` items). | Sec. 3.6, 4.2–4.6 |
 | `llm_as_a_judged/neon/scores_judge_neon_full_552.jsonl` | Judge 2 (`Gemini Neon High`, Google) raw JSONL scores + `faithfulness_to_context` (`552` items). | Sec. 3.6, 4.2–4.6 |
 | `independent_metrics_all.json` | Dual-embedding cosine similarity (`mE5-base` vs. independent `paraphrase-multilingual-mpnet-base-v2`), numeric grounding rate, refusal/arithmetic flags, and failure taxonomy. | Sec. 4.4, 4.6, Table X, XII |
