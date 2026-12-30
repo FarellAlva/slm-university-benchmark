@@ -1,9 +1,11 @@
-# Multi-User Concurrency & GPU Offload Benchmark (`R2-R2`)
+# Pilot Multi-User Concurrency & GPU Offload Benchmark (4 GiB RTX 3050 CUDA)
 
 - **Timestamp:** `2026-12-24T16:50:33.350585`
-- **Runtime:** Ollama `v0.30.9` (`OLLAMA_NUM_PARALLEL=default (auto)`)
+- **Runtime:** Ollama `v0.30.9` (`OLLAMA_VULKAN=0`, `OLLAMA_NUM_PARALLEL=default (auto)` — serialized 1-slot queuing on 4 GiB VRAM)
 - **Hardware:** NVIDIA GeForce RTX 3050 Laptop GPU (`4096 MiB` total VRAM; idle baseline `0 MiB`)
-- **Workload:** 4 representative real RAG queries (`Q01`, `Q07`, `Q13`, `Q20`) from `contexts_30.json` using the frozen `EVAL_SYSTEM_PROMPT` (`T = 0.0`, `top_p = 0.9`, `num_ctx = 4096`, `num_predict = 4096`).
+- **Workload:** 4 representative real RAG queries (`Q01`, `Q07`, `Q13`, `Q20`) from `contexts_30.json` using the frozen `EVAL_SYSTEM_PROMPT` (`T = 0.0`, `top_p = 0.9`, `num_ctx = 4096`, `num_predict = 4096`; 36 requests total).
+
+> **Interpretation Note:** Per-request completion timestamps at `C = 4` (e.g., `gemma2:2b`: `2.37 s → 4.14 s → 5.55 s → 7.50 s`, unchanged decode speed `63.3 tok/s`) confirm strictly serialized 1-slot GPU execution. Shorter batch wall time at `C = 4` (`7.50 s`) vs. `C = 1` (`10.55 s`) reflects warm KV prompt-prefix caching across consecutive waves (`prompt_eval` dropping from `1.79 s` cold at `C = 1` to `0.23 s` warm at `C = 4`), amortized `~0.48 s` load checks across queued threads, and `29` fewer output tokens on `Q07` (`101` vs. `130`), rather than parallel multi-slot GPU batching.
 
 ## Summary Results Table (All 3 Local SLMs × Concurrency `C = 1, 2, 4`)
 

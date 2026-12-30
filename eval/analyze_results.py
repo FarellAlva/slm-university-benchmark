@@ -1,5 +1,5 @@
-"""Reproduce all paper tables, paired statistical tests, and inter-rater correlations
-directly from results/model_outputs_135.csv and results/evaluation_scores_135.csv.
+"""Reproduce archived initial-submission (15-question, 135-cell) tables, paired statistical tests,
+and inter-rater correlations from results/initial_submission_15q/.
 """
 
 import csv
@@ -11,7 +11,11 @@ import numpy as np
 from scipy import stats
 
 ROOT = Path(__file__).resolve().parent.parent
-RESULTS_DIR = ROOT / "results"
+RESULTS_DIR = (
+    (ROOT / "results" / "initial_submission_15q")
+    if (ROOT / "results" / "initial_submission_15q").exists()
+    else (ROOT / "results")
+)
 MODELS = ["gemma2:2b", "qwen3:1.7b", "llama3.2:1b"]
 
 

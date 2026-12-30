@@ -71,8 +71,17 @@ slm-university-benchmark/
 │   ├── analyze_results_v3.py                  # Deterministic REML MixedLM, 10k cluster bootstrap, Wilcoxon, McNemar
 │   └── generate_figures_v3.py                 # Reproduces all 5 publication-ready 300-DPI PNG figures
 └── results/
-    ├── README.md                              # Legacy 15-question (135-cell) results documentation
-    └── revision_v3/                           # Complete pure-CUDA 5-experiment benchmark archive
+    ├── README.md                              # Master index separating final benchmark vs. archived initial submission
+    ├── initial_submission_15q/                # Archived initial 15-question (135-cell) submission & figures
+    │   ├── README.md
+    │   ├── model_outputs_135.csv
+    │   ├── evaluation_scores_135.csv
+    │   ├── overall_summary.csv
+    │   ├── paired_tests.csv
+    │   ├── per_question_scores.csv
+    │   └── figures/
+    └── revision_v3/                           # ACTIVE FINAL BENCHMARK (30Q, 5 experiments / 780 cells, 4 GiB CUDA)
+        ├── README.md                          # Complete file inventory & reproduction guide
         ├── ollama_config.json                 # Exact Ollama v0.30.9 tags, GGUF digests & GPU metadata
         ├── contexts_30.json                   # Frozen Top-6 retrieved contexts for Q01–Q30
         ├── retrieval_metrics.json             # Recall@1/3/6, MRR, Full Coverage@6, retrieval timing
@@ -82,7 +91,7 @@ slm-university-benchmark/
         ├── all30_t00_no_rag.jsonl             # Exp 4 (90 cells, closed-book No-RAG, T = 0.0)
         ├── all30_t00_larger_baseline.jsonl    # Exp 5 (90 cells, gemini-3.5-flash-lite, T = 0.0)
         ├── human_3raters_90_anonymized.csv    # Clean anonymized per-rater 3-human scores (90 Run-1 items)
-        ├── human_3raters_90.json              # Full 3-rater human consensus, IRR, bimodal & ANOVA JSON
+        ├── human_3raters_90.json              # Anonymized 3-rater human consensus, IRR, bimodal & ANOVA JSON
         ├── independent_metrics_all.json       # mE5 vs. independent MPNet, numeric grounding & error taxonomy
         ├── PROMPT_LLM_JUDGE_MASTER.txt        # Verbatim blind LLM-as-a-Judge prompt
         ├── judge_master_blind_mapping_v3.json # Mapping for 552 deduplicated blind items
@@ -91,7 +100,7 @@ slm-university-benchmark/
         ├── final_statistics_v3.json           # Deterministic complete statistical report
         ├── FINAL_TABLES_AND_STATS_v3.md       # Clean summary tables
         ├── uji_concurrency/                   # Pilot C=1,2,4 CUDA concurrency logs & nvidia-smi CSV traces
-        └── figures/                           # 5 publication-ready 300-DPI PNG figures
+        └── figures/                           # 5 publication-ready 300-DPI Arial PNG figures
 ```
 
 ---
