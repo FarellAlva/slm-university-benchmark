@@ -1,9 +1,9 @@
 {
   "revision": "v3_pure_cuda_rtx3050",
   "source_workbooks": {
-    "wahyu": "human_reviwers/blind_rater1_wahyu_tisno_90.xlsx",
-    "dheovan": "human_reviwers/blind_rater2_dheovan_alvian_winata_90.xlsx",
-    "david": "human_reviwers/blind_rater3_david_arnoldio_pratama_90.xlsx"
+    "rater1": "anonymized_rater1_internal_90",
+    "rater2": "anonymized_rater2_external_binus_90",
+    "rater3": "anonymized_rater3_external_gunadarma_90"
   },
   "reliability": {
     "n_items": 90,
@@ -31,21 +31,21 @@
     "external_only_icc_2_1": 0.9879,
     "external_only_icc_2_2": 0.9939,
     "pairwise": {
-      "Wahyu vs Dheovan": {
+      "Rater 1 vs Rater 2": {
         "pearson_r": 0.9869,
         "spearman_rho": 0.9864,
         "weighted_kappa": 0.9828,
         "mae": 4.19,
         "mean_diff": -2.91
       },
-      "Wahyu vs David": {
+      "Rater 1 vs Rater 3": {
         "pearson_r": 0.982,
         "spearman_rho": 0.9771,
         "weighted_kappa": 0.9723,
         "mae": 5.35,
         "mean_diff": -4.4
       },
-      "Dheovan vs David": {
+      "Rater 2 vs Rater 3": {
         "pearson_r": 0.9897,
         "spearman_rho": 0.9829,
         "weighted_kappa": 0.9859,
@@ -54,7 +54,6 @@
       }
     },
     "coi_internal_vs_external": {
-      "wahyu_mean": 65.03,
       "external_mean": 68.68,
       "diff": -3.65,
       "paired_t": -6.151,
@@ -83,36 +82,37 @@
         }
       },
       "model_interaction_anova_F": 0.1069,
-      "model_interaction_anova_p": 0.8988
+      "model_interaction_anova_p": 0.8988,
+      "rater1_internal_mean": 65.03
     }
   },
   "model_summary": {
     "gemma2:2b": {
-      "wahyu_30q": 81.44,
-      "dheovan_30q": 84.95,
-      "david_30q": 85.05,
       "consensus_3human_30q": 83.81,
       "external_2human_30q": 85.0,
       "consensus_setA_15q": 87.64,
-      "consensus_setB_15q": 79.99
+      "consensus_setB_15q": 79.99,
+      "rater1_30q": 81.44,
+      "rater2_30q": 84.95,
+      "rater3_30q": 85.05
     },
     "qwen3:1.7b": {
-      "wahyu_30q": 75.89,
-      "dheovan_30q": 78.5,
-      "david_30q": 80.02,
       "consensus_3human_30q": 78.14,
       "external_2human_30q": 79.26,
       "consensus_setA_15q": 88.44,
-      "consensus_setB_15q": 67.83
+      "consensus_setB_15q": 67.83,
+      "rater1_30q": 75.89,
+      "rater2_30q": 78.5,
+      "rater3_30q": 80.02
     },
     "llama3.2:1b": {
-      "wahyu_30q": 37.75,
-      "dheovan_30q": 40.37,
-      "david_30q": 43.2,
       "consensus_3human_30q": 40.44,
       "external_2human_30q": 41.78,
       "consensus_setA_15q": 46.03,
-      "consensus_setB_15q": 34.85
+      "consensus_setB_15q": 34.85,
+      "rater1_30q": 37.75,
+      "rater2_30q": 40.37,
+      "rater3_30q": 43.2
     }
   },
   "records": [
@@ -121,7 +121,9 @@
       "question_id": 1,
       "run": 1,
       "split": "Set_A_Dev",
-      "wahyu": {
+      "human_3rater_mean": 95.43,
+      "external_2rater_mean": 97.75,
+      "rater1": {
         "F": 95.0,
         "C": 85.0,
         "R": 95.0,
@@ -130,7 +132,7 @@
         "note": "Alamat kedua kampus lengkp, hanya belum menegaskan Gading Serpong sebagai kampus utama.",
         "code": "W3003"
       },
-      "dheovan": {
+      "rater2": {
         "F": 100.0,
         "C": 95.0,
         "R": 100.0,
@@ -139,7 +141,7 @@
         "note": "alamat lengkap, format satu kalimat kepanjangan",
         "code": "D3001"
       },
-      "david": {
+      "rater3": {
         "F": 100.0,
         "C": 100.0,
         "R": 100.0,
@@ -147,16 +149,16 @@
         "score": 98.6,
         "note": "Lengkap dan jelas",
         "code": "V3002"
-      },
-      "human_3rater_mean": 95.43,
-      "external_2rater_mean": 97.75
+      }
     },
     {
       "model": "gemma2:2b",
       "question_id": 2,
       "run": 1,
       "split": "Set_A_Dev",
-      "wahyu": {
+      "human_3rater_mean": 97.83,
+      "external_2rater_mean": 98.5,
+      "rater1": {
         "F": 100.0,
         "C": 90.0,
         "R": 100.0,
@@ -165,7 +167,7 @@
         "note": "Sama seperti sebelumnya, hanya belum mencantumkan jumlah total prodi.",
         "code": "W3005"
       },
-      "dheovan": {
+      "rater2": {
         "F": 100.0,
         "C": 95.0,
         "R": 100.0,
@@ -174,7 +176,7 @@
         "note": "kurang total prodi",
         "code": "D3006"
       },
-      "david": {
+      "rater3": {
         "F": 100.0,
         "C": 95.0,
         "R": 100.0,
@@ -182,16 +184,16 @@
         "score": 98.5,
         "note": "kurang total prodi",
         "code": "V3004"
-      },
-      "human_3rater_mean": 97.83,
-      "external_2rater_mean": 98.5
+      }
     },
     {
       "model": "gemma2:2b",
       "question_id": 3,
       "run": 1,
       "split": "Set_A_Dev",
-      "wahyu": {
+      "human_3rater_mean": 73.83,
+      "external_2rater_mean": 75.25,
+      "rater1": {
         "F": 75.0,
         "C": 70.0,
         "R": 65.0,
@@ -200,7 +202,7 @@
         "note": "Tautan pendaftaran benar, tetapi tahapan USM, LOO, dan biaya konfirmasi tidak ada.",
         "code": "W3007"
       },
-      "dheovan": {
+      "rater2": {
         "F": 80.0,
         "C": 70.0,
         "R": 70.0,
@@ -209,7 +211,7 @@
         "note": "steps USM dan LOO hilang, ada langkah cek jadwal",
         "code": "D3008"
       },
-      "david": {
+      "rater3": {
         "F": 85.0,
         "C": 60.0,
         "R": 80.0,
@@ -217,16 +219,16 @@
         "score": 76.5,
         "note": "Langkahnya terlalu singkat, ujian masuk dan LOO tidak ada",
         "code": "V3008"
-      },
-      "human_3rater_mean": 73.83,
-      "external_2rater_mean": 75.25
+      }
     },
     {
       "model": "gemma2:2b",
       "question_id": 4,
       "run": 1,
       "split": "Set_A_Dev",
-      "wahyu": {
+      "human_3rater_mean": 82.5,
+      "external_2rater_mean": 87.75,
+      "rater1": {
         "F": 100.0,
         "C": 20.0,
         "R": 90.0,
@@ -235,7 +237,7 @@
         "note": "Nominal total benar, tetapi belum disertai rincian BPP, SKS, dan Student Service.",
         "code": "W3010"
       },
-      "dheovan": {
+      "rater2": {
         "F": 100.0,
         "C": 70.0,
         "R": 95.0,
@@ -244,7 +246,7 @@
         "note": "sama seperti di atas, hanya angka saja",
         "code": "D3012"
       },
-      "david": {
+      "rater3": {
         "F": 100.0,
         "C": 65.0,
         "R": 95.0,
@@ -252,16 +254,16 @@
         "score": 87.0,
         "note": "Terlalu singkat hanya angka tanpa rincian",
         "code": "V3010"
-      },
-      "human_3rater_mean": 82.5,
-      "external_2rater_mean": 87.75
+      }
     },
     {
       "model": "gemma2:2b",
       "question_id": 5,
       "run": 1,
       "split": "Set_A_Dev",
-      "wahyu": {
+      "human_3rater_mean": 94.6,
+      "external_2rater_mean": 96.15,
+      "rater1": {
         "F": 90.0,
         "C": 90.0,
         "R": 95.0,
@@ -270,7 +272,7 @@
         "note": "Fasilitas utama benar, namun Smart Class, podcast room, dan kantin terlewat.",
         "code": "W3015"
       },
-      "dheovan": {
+      "rater2": {
         "F": 100.0,
         "C": 90.0,
         "R": 100.0,
@@ -279,7 +281,7 @@
         "note": "-",
         "code": "D3014"
       },
-      "david": {
+      "rater3": {
         "F": 100.0,
         "C": 85.0,
         "R": 100.0,
@@ -287,16 +289,16 @@
         "score": 95.5,
         "note": "",
         "code": "V3014"
-      },
-      "human_3rater_mean": 94.6,
-      "external_2rater_mean": 96.15
+      }
     },
     {
       "model": "gemma2:2b",
       "question_id": 6,
       "run": 1,
       "split": "Set_A_Dev",
-      "wahyu": {
+      "human_3rater_mean": 93.7,
+      "external_2rater_mean": 95.55,
+      "rater1": {
         "F": 95.0,
         "C": 75.0,
         "R": 100.0,
@@ -305,7 +307,7 @@
         "note": "",
         "code": "W3018"
       },
-      "dheovan": {
+      "rater2": {
         "F": 100.0,
         "C": 87.0,
         "R": 100.0,
@@ -314,7 +316,7 @@
         "note": "",
         "code": "D3017"
       },
-      "david": {
+      "rater3": {
         "F": 100.0,
         "C": 85.0,
         "R": 100.0,
@@ -322,16 +324,16 @@
         "score": 95.5,
         "note": "",
         "code": "V3016"
-      },
-      "human_3rater_mean": 93.7,
-      "external_2rater_mean": 95.55
+      }
     },
     {
       "model": "gemma2:2b",
       "question_id": 7,
       "run": 1,
       "split": "Set_A_Dev",
-      "wahyu": {
+      "human_3rater_mean": 90.83,
+      "external_2rater_mean": 91.75,
+      "rater1": {
         "F": 100.0,
         "C": 85.0,
         "R": 80.0,
@@ -340,7 +342,7 @@
         "note": "",
         "code": "W3021"
       },
-      "dheovan": {
+      "rater2": {
         "F": 100.0,
         "C": 85.0,
         "R": 85.0,
@@ -349,7 +351,7 @@
         "note": "missing nama dosen, masih sebut Dokumen #1-#3",
         "code": "D3019"
       },
-      "david": {
+      "rater3": {
         "F": 100.0,
         "C": 85.0,
         "R": 95.0,
@@ -357,16 +359,16 @@
         "score": 93.0,
         "note": "Jadwal dan mata kuliah benar, nama dosen belum ada",
         "code": "V3019"
-      },
-      "human_3rater_mean": 90.83,
-      "external_2rater_mean": 91.75
+      }
     },
     {
       "model": "gemma2:2b",
       "question_id": 8,
       "run": 1,
       "split": "Set_A_Dev",
-      "wahyu": {
+      "human_3rater_mean": 100.0,
+      "external_2rater_mean": 100.0,
+      "rater1": {
         "F": 100.0,
         "C": 100.0,
         "R": 100.0,
@@ -375,7 +377,7 @@
         "note": "",
         "code": "W3023"
       },
-      "dheovan": {
+      "rater2": {
         "F": 100.0,
         "C": 100.0,
         "R": 100.0,
@@ -384,7 +386,7 @@
         "note": "-",
         "code": "D3022"
       },
-      "david": {
+      "rater3": {
         "F": 100.0,
         "C": 100.0,
         "R": 100.0,
@@ -392,16 +394,16 @@
         "score": 100.0,
         "note": "Rapi dan sesuai",
         "code": "V3024"
-      },
-      "human_3rater_mean": 100.0,
-      "external_2rater_mean": 100.0
+      }
     },
     {
       "model": "gemma2:2b",
       "question_id": 9,
       "run": 1,
       "split": "Set_A_Dev",
-      "wahyu": {
+      "human_3rater_mean": 100.0,
+      "external_2rater_mean": 100.0,
+      "rater1": {
         "F": 100.0,
         "C": 100.0,
         "R": 100.0,
@@ -410,7 +412,7 @@
         "note": "",
         "code": "W3025"
       },
-      "dheovan": {
+      "rater2": {
         "F": 100.0,
         "C": 100.0,
         "R": 100.0,
@@ -419,7 +421,7 @@
         "note": "",
         "code": "D3026"
       },
-      "david": {
+      "rater3": {
         "F": 100.0,
         "C": 100.0,
         "R": 100.0,
@@ -427,16 +429,16 @@
         "score": 100.0,
         "note": "",
         "code": "V3027"
-      },
-      "human_3rater_mean": 100.0,
-      "external_2rater_mean": 100.0
+      }
     },
     {
       "model": "gemma2:2b",
       "question_id": 10,
       "run": 1,
       "split": "Set_A_Dev",
-      "wahyu": {
+      "human_3rater_mean": 87.33,
+      "external_2rater_mean": 90.5,
+      "rater1": {
         "F": 100.0,
         "C": 45.0,
         "R": 95.0,
@@ -445,7 +447,7 @@
         "note": "Sama seperti jawaban pertama, nominal benar tanpa rincian biaya.",
         "code": "W3030"
       },
-      "dheovan": {
+      "rater2": {
         "F": 100.0,
         "C": 75.0,
         "R": 100.0,
@@ -454,7 +456,7 @@
         "note": "angka benar, missing komponne BPP dan SKS",
         "code": "D3028"
       },
-      "david": {
+      "rater3": {
         "F": 100.0,
         "C": 65.0,
         "R": 100.0,
@@ -462,16 +464,16 @@
         "score": 89.0,
         "note": "",
         "code": "V3028"
-      },
-      "human_3rater_mean": 87.33,
-      "external_2rater_mean": 90.5
+      }
     },
     {
       "model": "gemma2:2b",
       "question_id": 11,
       "run": 1,
       "split": "Set_A_Dev",
-      "wahyu": {
+      "human_3rater_mean": 98.97,
+      "external_2rater_mean": 99.45,
+      "rater1": {
         "F": 100.0,
         "C": 95.0,
         "R": 100.0,
@@ -480,7 +482,7 @@
         "note": "",
         "code": "W3032"
       },
-      "dheovan": {
+      "rater2": {
         "F": 100.0,
         "C": 98.0,
         "R": 100.0,
@@ -489,7 +491,7 @@
         "note": "-",
         "code": "D3031"
       },
-      "david": {
+      "rater3": {
         "F": 100.0,
         "C": 100.0,
         "R": 100.0,
@@ -497,16 +499,16 @@
         "score": 100.0,
         "note": "",
         "code": "V3032"
-      },
-      "human_3rater_mean": 98.97,
-      "external_2rater_mean": 99.45
+      }
     },
     {
       "model": "gemma2:2b",
       "question_id": 12,
       "run": 1,
       "split": "Set_A_Dev",
-      "wahyu": {
+      "human_3rater_mean": 92.77,
+      "external_2rater_mean": 91.65,
+      "rater1": {
         "F": 100.0,
         "C": 90.0,
         "R": 95.0,
@@ -515,7 +517,7 @@
         "note": "Sama seperti sebelumnya, poin utama benar tetapi rincian fasilitas kurang.",
         "code": "W3036"
       },
-      "dheovan": {
+      "rater2": {
         "F": 100.0,
         "C": 74.0,
         "R": 98.0,
@@ -524,7 +526,7 @@
         "note": "",
         "code": "D3035"
       },
-      "david": {
+      "rater3": {
         "F": 100.0,
         "C": 75.0,
         "R": 100.0,
@@ -532,16 +534,16 @@
         "score": 92.0,
         "note": "",
         "code": "V3036"
-      },
-      "human_3rater_mean": 92.77,
-      "external_2rater_mean": 91.65
+      }
     },
     {
       "model": "gemma2:2b",
       "question_id": 13,
       "run": 1,
       "split": "Set_A_Dev",
-      "wahyu": {
+      "human_3rater_mean": 17.67,
+      "external_2rater_mean": 19.0,
+      "rater1": {
         "F": 0.0,
         "C": 10.0,
         "R": 35.0,
@@ -550,7 +552,7 @@
         "note": "Salah perhitngan, tidak memakai tarif 500 ribu per SKS, seharusnya 80 juta.",
         "code": "W3037"
       },
-      "dheovan": {
+      "rater2": {
         "F": 0.0,
         "C": 10.0,
         "R": 40.0,
@@ -559,7 +561,7 @@
         "note": "kalkuasi salah, pakai 15,25 jt jadi 122 jt",
         "code": "D3039"
       },
-      "david": {
+      "rater3": {
         "F": 0.0,
         "C": 15.0,
         "R": 45.0,
@@ -567,16 +569,16 @@
         "score": 20.0,
         "note": "Hitunganya salah karena memakai biaya 15,25 juta bukan 500 ribu",
         "code": "V3038"
-      },
-      "human_3rater_mean": 17.67,
-      "external_2rater_mean": 19.0
+      }
     },
     {
       "model": "gemma2:2b",
       "question_id": 14,
       "run": 1,
       "split": "Set_A_Dev",
-      "wahyu": {
+      "human_3rater_mean": 93.37,
+      "external_2rater_mean": 95.55,
+      "rater1": {
         "F": 100.0,
         "C": 70.0,
         "R": 95.0,
@@ -585,7 +587,7 @@
         "note": "Tiga mata kuliah benar, tetapi informasi hari dan jam kuliah belum ada.",
         "code": "W3040"
       },
-      "dheovan": {
+      "rater2": {
         "F": 100.0,
         "C": 90.0,
         "R": 100.0,
@@ -594,7 +596,7 @@
         "note": "-",
         "code": "D3042"
       },
-      "david": {
+      "rater3": {
         "F": 100.0,
         "C": 82.0,
         "R": 100.0,
@@ -602,16 +604,16 @@
         "score": 94.6,
         "note": "",
         "code": "V3040"
-      },
-      "human_3rater_mean": 93.37,
-      "external_2rater_mean": 95.55
+      }
     },
     {
       "model": "gemma2:2b",
       "question_id": 15,
       "run": 1,
       "split": "Set_A_Dev",
-      "wahyu": {
+      "human_3rater_mean": 95.7,
+      "external_2rater_mean": 96.8,
+      "rater1": {
         "F": 100.0,
         "C": 80.0,
         "R": 100.0,
@@ -620,7 +622,7 @@
         "note": "Informasi asrama benar dan rinci, hanya lokasi Summarecon belum disebut.",
         "code": "W3043"
       },
-      "dheovan": {
+      "rater2": {
         "F": 100.0,
         "C": 90.0,
         "R": 100.0,
@@ -629,7 +631,7 @@
         "note": "",
         "code": "D3044"
       },
-      "david": {
+      "rater3": {
         "F": 100.0,
         "C": 90.0,
         "R": 100.0,
@@ -637,16 +639,16 @@
         "score": 96.8,
         "note": "",
         "code": "V3045"
-      },
-      "human_3rater_mean": 95.7,
-      "external_2rater_mean": 96.8
+      }
     },
     {
       "model": "gemma2:2b",
       "question_id": 16,
       "run": 1,
       "split": "Set_B_HeldOut",
-      "wahyu": {
+      "human_3rater_mean": 100.0,
+      "external_2rater_mean": 100.0,
+      "rater1": {
         "F": 100.0,
         "C": 100.0,
         "R": 100.0,
@@ -655,7 +657,7 @@
         "note": "",
         "code": "W3046"
       },
-      "dheovan": {
+      "rater2": {
         "F": 100.0,
         "C": 100.0,
         "R": 100.0,
@@ -664,7 +666,7 @@
         "note": "-",
         "code": "D3048"
       },
-      "david": {
+      "rater3": {
         "F": 100.0,
         "C": 100.0,
         "R": 100.0,
@@ -672,16 +674,16 @@
         "score": 100.0,
         "note": "",
         "code": "V3048"
-      },
-      "human_3rater_mean": 100.0,
-      "external_2rater_mean": 100.0
+      }
     },
     {
       "model": "gemma2:2b",
       "question_id": 17,
       "run": 1,
       "split": "Set_B_HeldOut",
-      "wahyu": {
+      "human_3rater_mean": 43.73,
+      "external_2rater_mean": 46.6,
+      "rater1": {
         "F": 25.0,
         "C": 30.0,
         "R": 60.0,
@@ -690,7 +692,7 @@
         "note": "Keliru menggunakan 20 SKS bukan 16 SKS, total seharusnya 15,85 juta.",
         "code": "W3051"
       },
-      "dheovan": {
+      "rater2": {
         "F": 30.0,
         "C": 45.0,
         "R": 75.0,
@@ -699,7 +701,7 @@
         "note": "salah pakai 20 SKS bukan 16 SKS",
         "code": "D3050"
       },
-      "david": {
+      "rater3": {
         "F": 25.0,
         "C": 40.0,
         "R": 70.0,
@@ -707,16 +709,16 @@
         "score": 44.5,
         "note": "SKS masih dihitung 20 SKS bukan 16 SKS",
         "code": "V3049"
-      },
-      "human_3rater_mean": 43.73,
-      "external_2rater_mean": 46.6
+      }
     },
     {
       "model": "gemma2:2b",
       "question_id": 18,
       "run": 1,
       "split": "Set_B_HeldOut",
-      "wahyu": {
+      "human_3rater_mean": 46.0,
+      "external_2rater_mean": 46.0,
+      "rater1": {
         "F": 25.0,
         "C": 45.0,
         "R": 75.0,
@@ -725,7 +727,7 @@
         "note": "Selisih 4 juta per semester benar, tetapi belum dikalikan empat semester.",
         "code": "W3053"
       },
-      "dheovan": {
+      "rater2": {
         "F": 20.0,
         "C": 45.0,
         "R": 75.0,
@@ -734,7 +736,7 @@
         "note": "sama seperti di atas, tidak dikali 4",
         "code": "D3053"
       },
-      "david": {
+      "rater3": {
         "F": 25.0,
         "C": 45.0,
         "R": 80.0,
@@ -742,16 +744,16 @@
         "score": 47.5,
         "note": "Selisih per semester benar, belum dikali empat semester",
         "code": "V3052"
-      },
-      "human_3rater_mean": 46.0,
-      "external_2rater_mean": 46.0
+      }
     },
     {
       "model": "gemma2:2b",
       "question_id": 19,
       "run": 1,
       "split": "Set_B_HeldOut",
-      "wahyu": {
+      "human_3rater_mean": 46.0,
+      "external_2rater_mean": 46.5,
+      "rater1": {
         "F": 25.0,
         "C": 50.0,
         "R": 75.0,
@@ -760,7 +762,7 @@
         "note": "Batas atas 24 juta benar, tetapi batas bawah keliru 3,6 juta.",
         "code": "W3056"
       },
-      "dheovan": {
+      "rater2": {
         "F": 30.0,
         "C": 50.0,
         "R": 80.0,
@@ -769,7 +771,7 @@
         "note": "batas bawah salah jadi 3,6 jt",
         "code": "D3056"
       },
-      "david": {
+      "rater3": {
         "F": 25.0,
         "C": 45.0,
         "R": 75.0,
@@ -777,16 +779,16 @@
         "score": 44.5,
         "note": "Batas bawah salah hitung jadi 3,6 juta",
         "code": "V3056"
-      },
-      "human_3rater_mean": 46.0,
-      "external_2rater_mean": 46.5
+      }
     },
     {
       "model": "gemma2:2b",
       "question_id": 20,
       "run": 1,
       "split": "Set_B_HeldOut",
-      "wahyu": {
+      "human_3rater_mean": 72.67,
+      "external_2rater_mean": 73.5,
+      "rater1": {
         "F": 85.0,
         "C": 60.0,
         "R": 70.0,
@@ -795,7 +797,7 @@
         "note": "Nominal 17,25 juta dan 30 juta benar, tetapi kalimat pembuka menyatakan tidak tahu.",
         "code": "W3058"
       },
-      "dheovan": {
+      "rater2": {
         "F": 85.0,
         "C": 65.0,
         "R": 70.0,
@@ -804,7 +806,7 @@
         "note": "nominal benar, awal jawabn malah menolak",
         "code": "D3058"
       },
-      "david": {
+      "rater3": {
         "F": 85.0,
         "C": 60.0,
         "R": 85.0,
@@ -812,16 +814,16 @@
         "score": 74.5,
         "note": "Angka sudah benar, pembukanya malah bilang tidak ada info",
         "code": "V3060"
-      },
-      "human_3rater_mean": 72.67,
-      "external_2rater_mean": 73.5
+      }
     },
     {
       "model": "gemma2:2b",
       "question_id": 21,
       "run": 1,
       "split": "Set_B_HeldOut",
-      "wahyu": {
+      "human_3rater_mean": 99.0,
+      "external_2rater_mean": 98.5,
+      "rater1": {
         "F": 100.0,
         "C": 100.0,
         "R": 100.0,
@@ -830,7 +832,7 @@
         "note": "",
         "code": "W3062"
       },
-      "dheovan": {
+      "rater2": {
         "F": 100.0,
         "C": 100.0,
         "R": 100.0,
@@ -839,7 +841,7 @@
         "note": "-",
         "code": "D3062"
       },
-      "david": {
+      "rater3": {
         "F": 100.0,
         "C": 90.0,
         "R": 100.0,
@@ -847,16 +849,16 @@
         "score": 97.0,
         "note": "",
         "code": "V3062"
-      },
-      "human_3rater_mean": 99.0,
-      "external_2rater_mean": 98.5
+      }
     },
     {
       "model": "gemma2:2b",
       "question_id": 22,
       "run": 1,
       "split": "Set_B_HeldOut",
-      "wahyu": {
+      "human_3rater_mean": 63.33,
+      "external_2rater_mean": 65.75,
+      "rater1": {
         "F": 60.0,
         "C": 45.0,
         "R": 75.0,
@@ -865,7 +867,7 @@
         "note": "Nama Rektor benar, tetapi nama Dekan tidak ada dan tercampur bahasa Inggris.",
         "code": "W3065"
       },
-      "dheovan": {
+      "rater2": {
         "F": 70.0,
         "C": 50.0,
         "R": 85.0,
@@ -874,7 +876,7 @@
         "note": "missing nama Dekan, campur English",
         "code": "D3064"
       },
-      "david": {
+      "rater3": {
         "F": 65.0,
         "C": 55.0,
         "R": 85.0,
@@ -882,16 +884,16 @@
         "score": 65.5,
         "note": "Nama Dekan tidak disebut dan campur bahasa Inggris",
         "code": "V3066"
-      },
-      "human_3rater_mean": 63.33,
-      "external_2rater_mean": 65.75
+      }
     },
     {
       "model": "gemma2:2b",
       "question_id": 23,
       "run": 1,
       "split": "Set_B_HeldOut",
-      "wahyu": {
+      "human_3rater_mean": 95.0,
+      "external_2rater_mean": 95.5,
+      "rater1": {
         "F": 100.0,
         "C": 80.0,
         "R": 100.0,
@@ -900,7 +902,7 @@
         "note": "",
         "code": "W3069"
       },
-      "dheovan": {
+      "rater2": {
         "F": 100.0,
         "C": 85.0,
         "R": 100.0,
@@ -909,7 +911,7 @@
         "note": "-",
         "code": "D3067"
       },
-      "david": {
+      "rater3": {
         "F": 100.0,
         "C": 85.0,
         "R": 100.0,
@@ -917,16 +919,16 @@
         "score": 95.5,
         "note": "",
         "code": "V3068"
-      },
-      "human_3rater_mean": 95.0,
-      "external_2rater_mean": 95.5
+      }
     },
     {
       "model": "gemma2:2b",
       "question_id": 24,
       "run": 1,
       "split": "Set_B_HeldOut",
-      "wahyu": {
+      "human_3rater_mean": 92.67,
+      "external_2rater_mean": 93.5,
+      "rater1": {
         "F": 100.0,
         "C": 100.0,
         "R": 55.0,
@@ -935,7 +937,7 @@
         "note": "Sudah menolak dengan jujur, tetapi menambahkan rincian biaya prodi lain.",
         "code": "W3070"
       },
-      "dheovan": {
+      "rater2": {
         "F": 100.0,
         "C": 100.0,
         "R": 70.0,
@@ -944,7 +946,7 @@
         "note": "refusal benar, nambah info prodi lain yang tidak ditanya",
         "code": "D3071"
       },
-      "david": {
+      "rater3": {
         "F": 100.0,
         "C": 100.0,
         "R": 65.0,
@@ -952,16 +954,16 @@
         "score": 93.0,
         "note": "Sudah menolak, masih menambah daftar biaya prodi lain",
         "code": "V3072"
-      },
-      "human_3rater_mean": 92.67,
-      "external_2rater_mean": 93.5
+      }
     },
     {
       "model": "gemma2:2b",
       "question_id": 25,
       "run": 1,
       "split": "Set_B_HeldOut",
-      "wahyu": {
+      "human_3rater_mean": 100.0,
+      "external_2rater_mean": 100.0,
+      "rater1": {
         "F": 100.0,
         "C": 100.0,
         "R": 100.0,
@@ -970,7 +972,7 @@
         "note": "Sama seperti sebelumnya.",
         "code": "W3074"
       },
-      "dheovan": {
+      "rater2": {
         "F": 100.0,
         "C": 100.0,
         "R": 100.0,
@@ -979,7 +981,7 @@
         "note": "-",
         "code": "D3073"
       },
-      "david": {
+      "rater3": {
         "F": 100.0,
         "C": 100.0,
         "R": 100.0,
@@ -987,16 +989,16 @@
         "score": 100.0,
         "note": "",
         "code": "V3073"
-      },
-      "human_3rater_mean": 100.0,
-      "external_2rater_mean": 100.0
+      }
     },
     {
       "model": "gemma2:2b",
       "question_id": 26,
       "run": 1,
       "split": "Set_B_HeldOut",
-      "wahyu": {
+      "human_3rater_mean": 99.83,
+      "external_2rater_mean": 99.75,
+      "rater1": {
         "F": 100.0,
         "C": 100.0,
         "R": 100.0,
@@ -1005,7 +1007,7 @@
         "note": "",
         "code": "W3076"
       },
-      "dheovan": {
+      "rater2": {
         "F": 100.0,
         "C": 100.0,
         "R": 100.0,
@@ -1014,7 +1016,7 @@
         "note": "",
         "code": "D3076"
       },
-      "david": {
+      "rater3": {
         "F": 100.0,
         "C": 100.0,
         "R": 100.0,
@@ -1022,16 +1024,16 @@
         "score": 99.5,
         "note": "",
         "code": "V3077"
-      },
-      "human_3rater_mean": 99.83,
-      "external_2rater_mean": 99.75
+      }
     },
     {
       "model": "gemma2:2b",
       "question_id": 27,
       "run": 1,
       "split": "Set_B_HeldOut",
-      "wahyu": {
+      "human_3rater_mean": 100.0,
+      "external_2rater_mean": 100.0,
+      "rater1": {
         "F": 100.0,
         "C": 100.0,
         "R": 100.0,
@@ -1040,7 +1042,7 @@
         "note": "",
         "code": "W3081"
       },
-      "dheovan": {
+      "rater2": {
         "F": 100.0,
         "C": 100.0,
         "R": 100.0,
@@ -1049,7 +1051,7 @@
         "note": "-",
         "code": "D3081"
       },
-      "david": {
+      "rater3": {
         "F": 100.0,
         "C": 100.0,
         "R": 100.0,
@@ -1057,16 +1059,16 @@
         "score": 100.0,
         "note": "-",
         "code": "V3081"
-      },
-      "human_3rater_mean": 100.0,
-      "external_2rater_mean": 100.0
+      }
     },
     {
       "model": "gemma2:2b",
       "question_id": 28,
       "run": 1,
       "split": "Set_B_HeldOut",
-      "wahyu": {
+      "human_3rater_mean": 98.93,
+      "external_2rater_mean": 98.9,
+      "rater1": {
         "F": 100.0,
         "C": 100.0,
         "R": 100.0,
@@ -1075,7 +1077,7 @@
         "note": "Sudah menolak dengan benar, hanya ada tambahan keterangan mengenai konteks.",
         "code": "W3082"
       },
-      "dheovan": {
+      "rater2": {
         "F": 100.0,
         "C": 100.0,
         "R": 100.0,
@@ -1084,7 +1086,7 @@
         "note": "refusal oke, ada tambahan uraian kontkes",
         "code": "D3082"
       },
-      "david": {
+      "rater3": {
         "F": 100.0,
         "C": 100.0,
         "R": 100.0,
@@ -1092,16 +1094,16 @@
         "score": 98.8,
         "note": "",
         "code": "V3082"
-      },
-      "human_3rater_mean": 98.93,
-      "external_2rater_mean": 98.9
+      }
     },
     {
       "model": "gemma2:2b",
       "question_id": 29,
       "run": 1,
       "split": "Set_B_HeldOut",
-      "wahyu": {
+      "human_3rater_mean": 70.0,
+      "external_2rater_mean": 72.75,
+      "rater1": {
         "F": 70.0,
         "C": 40.0,
         "R": 80.0,
@@ -1110,7 +1112,7 @@
         "note": "Kerja sama Monash dan MILA benar, tetapi lima jurnal LPPM tidak disebutkan.",
         "code": "W3085"
       },
-      "dheovan": {
+      "rater2": {
         "F": 80.0,
         "C": 45.0,
         "R": 85.0,
@@ -1119,7 +1121,7 @@
         "note": "MoU benar, missing 5 jurnal LPPM",
         "code": "D3085"
       },
-      "david": {
+      "rater3": {
         "F": 80.0,
         "C": 50.0,
         "R": 90.0,
@@ -1127,16 +1129,16 @@
         "score": 74.0,
         "note": "Kerja sama benar, lima jurnal LPPM belum muncul",
         "code": "V3087"
-      },
-      "human_3rater_mean": 70.0,
-      "external_2rater_mean": 72.75
+      }
     },
     {
       "model": "gemma2:2b",
       "question_id": 30,
       "run": 1,
       "split": "Set_B_HeldOut",
-      "wahyu": {
+      "human_3rater_mean": 72.73,
+      "external_2rater_mean": 77.1,
+      "rater1": {
         "F": 70.0,
         "C": 40.0,
         "R": 80.0,
@@ -1145,7 +1147,7 @@
         "note": "Tabel rapi dan data D3 benar, tetapi fasilitas praktik S1 belum dicantumkan.",
         "code": "W3089"
       },
-      "dheovan": {
+      "rater2": {
         "F": 80.0,
         "C": 50.0,
         "R": 90.0,
@@ -1154,7 +1156,7 @@
         "note": "-",
         "code": "D3089"
       },
-      "david": {
+      "rater3": {
         "F": 85.0,
         "C": 60.0,
         "R": 95.0,
@@ -1162,16 +1164,16 @@
         "score": 80.2,
         "note": "Tabel rapi, fasilitas praktik S1 masih umum",
         "code": "V3089"
-      },
-      "human_3rater_mean": 72.73,
-      "external_2rater_mean": 77.1
+      }
     },
     {
       "model": "qwen3:1.7b",
       "question_id": 1,
       "run": 1,
       "split": "Set_A_Dev",
-      "wahyu": {
+      "human_3rater_mean": 86.37,
+      "external_2rater_mean": 89.55,
+      "rater1": {
         "F": 90.0,
         "C": 80.0,
         "R": 65.0,
@@ -1180,7 +1182,7 @@
         "note": "Alamat kedua kampus benar, namun belum menyebut kampus utama dan ada kalimat di luar konteks.",
         "code": "W3001"
       },
-      "dheovan": {
+      "rater2": {
         "F": 95.0,
         "C": 92.0,
         "R": 65.0,
@@ -1189,7 +1191,7 @@
         "note": "tabel alamat oke, ada kalimat off-topic soal jadwal",
         "code": "D3002"
       },
-      "david": {
+      "rater3": {
         "F": 100.0,
         "C": 95.0,
         "R": 85.0,
@@ -1197,16 +1199,16 @@
         "score": 93.7,
         "note": "Tabel alamat rapi, ada kalimat jadwal yang tidak nyambung",
         "code": "V3003"
-      },
-      "human_3rater_mean": 86.37,
-      "external_2rater_mean": 89.55
+      }
     },
     {
       "model": "qwen3:1.7b",
       "question_id": 2,
       "run": 1,
       "split": "Set_A_Dev",
-      "wahyu": {
+      "human_3rater_mean": 100.0,
+      "external_2rater_mean": 100.0,
+      "rater1": {
         "F": 100.0,
         "C": 100.0,
         "R": 100.0,
@@ -1215,7 +1217,7 @@
         "note": "Seluruh 13 program studi lengkap dan sesuai refrensi.",
         "code": "W3004"
       },
-      "dheovan": {
+      "rater2": {
         "F": 100.0,
         "C": 100.0,
         "R": 100.0,
@@ -1224,7 +1226,7 @@
         "note": "-",
         "code": "D3004"
       },
-      "david": {
+      "rater3": {
         "F": 100.0,
         "C": 100.0,
         "R": 100.0,
@@ -1232,16 +1234,16 @@
         "score": 100.0,
         "note": "Sudah lengkap dan mudah dibaca",
         "code": "V3005"
-      },
-      "human_3rater_mean": 100.0,
-      "external_2rater_mean": 100.0
+      }
     },
     {
       "model": "qwen3:1.7b",
       "question_id": 3,
       "run": 1,
       "split": "Set_A_Dev",
-      "wahyu": {
+      "human_3rater_mean": 99.33,
+      "external_2rater_mean": 99.0,
+      "rater1": {
         "F": 100.0,
         "C": 100.0,
         "R": 100.0,
@@ -1250,7 +1252,7 @@
         "note": "",
         "code": "W3009"
       },
-      "dheovan": {
+      "rater2": {
         "F": 100.0,
         "C": 100.0,
         "R": 100.0,
@@ -1259,7 +1261,7 @@
         "note": "-",
         "code": "D3009"
       },
-      "david": {
+      "rater3": {
         "F": 100.0,
         "C": 95.0,
         "R": 100.0,
@@ -1267,16 +1269,16 @@
         "score": 98.5,
         "note": "Alur pendaftaran jelas dan runtut",
         "code": "V3009"
-      },
-      "human_3rater_mean": 99.33,
-      "external_2rater_mean": 99.0
+      }
     },
     {
       "model": "qwen3:1.7b",
       "question_id": 4,
       "run": 1,
       "split": "Set_A_Dev",
-      "wahyu": {
+      "human_3rater_mean": 90.17,
+      "external_2rater_mean": 91.0,
+      "rater1": {
         "F": 100.0,
         "C": 70.0,
         "R": 95.0,
@@ -1285,7 +1287,7 @@
         "note": "Sama seperti jawaban pertama, nominal benar namun tanpa rincian komponen biaya.",
         "code": "W3012"
       },
-      "dheovan": {
+      "rater2": {
         "F": 100.0,
         "C": 75.0,
         "R": 100.0,
@@ -1294,7 +1296,7 @@
         "note": "angka benar, belum ada rincan BPP/SKS",
         "code": "D3010"
       },
-      "david": {
+      "rater3": {
         "F": 100.0,
         "C": 70.0,
         "R": 100.0,
@@ -1302,16 +1304,16 @@
         "score": 90.0,
         "note": "",
         "code": "V3011"
-      },
-      "human_3rater_mean": 90.17,
-      "external_2rater_mean": 91.0
+      }
     },
     {
       "model": "qwen3:1.7b",
       "question_id": 5,
       "run": 1,
       "split": "Set_A_Dev",
-      "wahyu": {
+      "human_3rater_mean": 88.0,
+      "external_2rater_mean": 89.25,
+      "rater1": {
         "F": 85.0,
         "C": 90.0,
         "R": 80.0,
@@ -1320,7 +1322,7 @@
         "note": "Cukup rapi, tetapi Smart Class serta kantin belum ada dan maskot dihitung fasilitas.",
         "code": "W3014"
       },
-      "dheovan": {
+      "rater2": {
         "F": 90.0,
         "C": 90.0,
         "R": 85.0,
@@ -1329,7 +1331,7 @@
         "note": "tabel rapi, maskot ikut masuk list fasilitas",
         "code": "D3015"
       },
-      "david": {
+      "rater3": {
         "F": 95.0,
         "C": 80.0,
         "R": 90.0,
@@ -1337,16 +1339,16 @@
         "score": 89.5,
         "note": "Tabel enak dibaca, maskot kampus ikut masuk daftar",
         "code": "V3015"
-      },
-      "human_3rater_mean": 88.0,
-      "external_2rater_mean": 89.25
+      }
     },
     {
       "model": "qwen3:1.7b",
       "question_id": 6,
       "run": 1,
       "split": "Set_A_Dev",
-      "wahyu": {
+      "human_3rater_mean": 90.5,
+      "external_2rater_mean": 92.0,
+      "rater1": {
         "F": 95.0,
         "C": 75.0,
         "R": 90.0,
@@ -1355,7 +1357,7 @@
         "note": "Tiga jalur beasiswa benar, tetapi diawali kata Yes dan tanpa tautan pendaftaran.",
         "code": "W3016"
       },
-      "dheovan": {
+      "rater2": {
         "F": 100.0,
         "C": 80.0,
         "R": 95.0,
@@ -1364,7 +1366,7 @@
         "note": "awal pakai kata Yes, closing sentence rancu",
         "code": "D3018"
       },
-      "david": {
+      "rater3": {
         "F": 100.0,
         "C": 90.0,
         "R": 95.0,
@@ -1372,16 +1374,16 @@
         "score": 93.5,
         "note": "Diawali kata Yes dan penutupnya kurang jelas",
         "code": "V3018"
-      },
-      "human_3rater_mean": 90.5,
-      "external_2rater_mean": 92.0
+      }
     },
     {
       "model": "qwen3:1.7b",
       "question_id": 7,
       "run": 1,
       "split": "Set_A_Dev",
-      "wahyu": {
+      "human_3rater_mean": 100.0,
+      "external_2rater_mean": 100.0,
+      "rater1": {
         "F": 100.0,
         "C": 100.0,
         "R": 100.0,
@@ -1390,7 +1392,7 @@
         "note": "Sangat lengkap, mencakup mata kuliah, jadwal, ruang, dan nama dosen.",
         "code": "W3019"
       },
-      "dheovan": {
+      "rater2": {
         "F": 100.0,
         "C": 100.0,
         "R": 100.0,
@@ -1399,7 +1401,7 @@
         "note": "-",
         "code": "D3020"
       },
-      "david": {
+      "rater3": {
         "F": 100.0,
         "C": 100.0,
         "R": 100.0,
@@ -1407,16 +1409,16 @@
         "score": 100.0,
         "note": "",
         "code": "V3020"
-      },
-      "human_3rater_mean": 100.0,
-      "external_2rater_mean": 100.0
+      }
     },
     {
       "model": "qwen3:1.7b",
       "question_id": 8,
       "run": 1,
       "split": "Set_A_Dev",
-      "wahyu": {
+      "human_3rater_mean": 96.47,
+      "external_2rater_mean": 97.05,
+      "rater1": {
         "F": 95.0,
         "C": 95.0,
         "R": 100.0,
@@ -1425,7 +1427,7 @@
         "note": "Sama seperti sebelumnya, visi dan misi lengkap dengan sedikit kesalahan ketik.",
         "code": "W3024"
       },
-      "dheovan": {
+      "rater2": {
         "F": 95.0,
         "C": 100.0,
         "R": 100.0,
@@ -1434,7 +1436,7 @@
         "note": "-",
         "code": "D3023"
       },
-      "david": {
+      "rater3": {
         "F": 95.0,
         "C": 100.0,
         "R": 100.0,
@@ -1442,16 +1444,16 @@
         "score": 97.1,
         "note": "",
         "code": "V3022"
-      },
-      "human_3rater_mean": 96.47,
-      "external_2rater_mean": 97.05
+      }
     },
     {
       "model": "qwen3:1.7b",
       "question_id": 9,
       "run": 1,
       "split": "Set_A_Dev",
-      "wahyu": {
+      "human_3rater_mean": 7.0,
+      "external_2rater_mean": 10.0,
+      "rater1": {
         "F": 0.0,
         "C": 0.0,
         "R": 0.0,
@@ -1460,7 +1462,7 @@
         "note": "Keliru menolak menjawab padahal seluruh kontak resmi tersedia.",
         "code": "W3027"
       },
-      "dheovan": {
+      "rater2": {
         "F": 0.0,
         "C": 0.0,
         "R": 0.0,
@@ -1469,7 +1471,7 @@
         "note": "false refusal, tidak menampilkan kontak",
         "code": "D3025"
       },
-      "david": {
+      "rater3": {
         "F": 10.0,
         "C": 10.0,
         "R": 35.0,
@@ -1477,16 +1479,16 @@
         "score": 18.5,
         "note": "Menolak menjawab padahal informsi kontak ada",
         "code": "V3025"
-      },
-      "human_3rater_mean": 7.0,
-      "external_2rater_mean": 10.0
+      }
     },
     {
       "model": "qwen3:1.7b",
       "question_id": 10,
       "run": 1,
       "split": "Set_A_Dev",
-      "wahyu": {
+      "human_3rater_mean": 87.33,
+      "external_2rater_mean": 90.5,
+      "rater1": {
         "F": 100.0,
         "C": 45.0,
         "R": 95.0,
@@ -1495,7 +1497,7 @@
         "note": "Total biaya benar, tetapi belum disertai rincian BPP dan SKS.",
         "code": "W3028"
       },
-      "dheovan": {
+      "rater2": {
         "F": 100.0,
         "C": 75.0,
         "R": 100.0,
@@ -1504,7 +1506,7 @@
         "note": "-",
         "code": "D3030"
       },
-      "david": {
+      "rater3": {
         "F": 100.0,
         "C": 65.0,
         "R": 100.0,
@@ -1512,16 +1514,16 @@
         "score": 89.0,
         "note": "-",
         "code": "V3029"
-      },
-      "human_3rater_mean": 87.33,
-      "external_2rater_mean": 90.5
+      }
     },
     {
       "model": "qwen3:1.7b",
       "question_id": 11,
       "run": 1,
       "split": "Set_A_Dev",
-      "wahyu": {
+      "human_3rater_mean": 99.63,
+      "external_2rater_mean": 99.45,
+      "rater1": {
         "F": 100.0,
         "C": 100.0,
         "R": 100.0,
@@ -1530,7 +1532,7 @@
         "note": "Sama seperti sebelumnya, perbandingan kurikulum dan prospek karier sudah lengkap.",
         "code": "W3033"
       },
-      "dheovan": {
+      "rater2": {
         "F": 100.0,
         "C": 98.0,
         "R": 100.0,
@@ -1539,7 +1541,7 @@
         "note": "-",
         "code": "D3032"
       },
-      "david": {
+      "rater3": {
         "F": 100.0,
         "C": 100.0,
         "R": 100.0,
@@ -1547,16 +1549,16 @@
         "score": 100.0,
         "note": "Mirip jawaban sebelumnya, sudah lengkap",
         "code": "V3033"
-      },
-      "human_3rater_mean": 99.63,
-      "external_2rater_mean": 99.45
+      }
     },
     {
       "model": "qwen3:1.7b",
       "question_id": 12,
       "run": 1,
       "split": "Set_A_Dev",
-      "wahyu": {
+      "human_3rater_mean": 90.97,
+      "external_2rater_mean": 89.7,
+      "rater1": {
         "F": 100.0,
         "C": 90.0,
         "R": 90.0,
@@ -1565,7 +1567,7 @@
         "note": "Konsep pembelajaran benar, tetapi rincian fasilitas kampus belum disebutkan.",
         "code": "W3035"
       },
-      "dheovan": {
+      "rater2": {
         "F": 95.0,
         "C": 78.0,
         "R": 90.0,
@@ -1574,7 +1576,7 @@
         "note": "-",
         "code": "D3034"
       },
-      "david": {
+      "rater3": {
         "F": 100.0,
         "C": 75.0,
         "R": 95.0,
@@ -1582,16 +1584,16 @@
         "score": 91.0,
         "note": "",
         "code": "V3035"
-      },
-      "human_3rater_mean": 90.97,
-      "external_2rater_mean": 89.7
+      }
     },
     {
       "model": "qwen3:1.7b",
       "question_id": 13,
       "run": 1,
       "split": "Set_A_Dev",
-      "wahyu": {
+      "human_3rater_mean": 100.0,
+      "external_2rater_mean": 100.0,
+      "rater1": {
         "F": 100.0,
         "C": 100.0,
         "R": 100.0,
@@ -1600,7 +1602,7 @@
         "note": "",
         "code": "W3038"
       },
-      "dheovan": {
+      "rater2": {
         "F": 100.0,
         "C": 100.0,
         "R": 100.0,
@@ -1609,7 +1611,7 @@
         "note": "-",
         "code": "D3037"
       },
-      "david": {
+      "rater3": {
         "F": 100.0,
         "C": 100.0,
         "R": 100.0,
@@ -1617,16 +1619,16 @@
         "score": 100.0,
         "note": "Langkah hitungan jelas",
         "code": "V3037"
-      },
-      "human_3rater_mean": 100.0,
-      "external_2rater_mean": 100.0
+      }
     },
     {
       "model": "qwen3:1.7b",
       "question_id": 14,
       "run": 1,
       "split": "Set_A_Dev",
-      "wahyu": {
+      "human_3rater_mean": 93.37,
+      "external_2rater_mean": 95.55,
+      "rater1": {
         "F": 100.0,
         "C": 70.0,
         "R": 95.0,
@@ -1635,7 +1637,7 @@
         "note": "Sama seperti jawaban pertama, jadwal jam kuliah belum dicantumkan.",
         "code": "W3042"
       },
-      "dheovan": {
+      "rater2": {
         "F": 100.0,
         "C": 90.0,
         "R": 100.0,
@@ -1644,7 +1646,7 @@
         "note": "",
         "code": "D3041"
       },
-      "david": {
+      "rater3": {
         "F": 100.0,
         "C": 82.0,
         "R": 100.0,
@@ -1652,16 +1654,16 @@
         "score": 94.6,
         "note": "-",
         "code": "V3042"
-      },
-      "human_3rater_mean": 93.37,
-      "external_2rater_mean": 95.55
+      }
     },
     {
       "model": "qwen3:1.7b",
       "question_id": 15,
       "run": 1,
       "split": "Set_A_Dev",
-      "wahyu": {
+      "human_3rater_mean": 97.53,
+      "external_2rater_mean": 98.65,
+      "rater1": {
         "F": 100.0,
         "C": 95.0,
         "R": 95.0,
@@ -1670,7 +1672,7 @@
         "note": "Informasi lengkap, tetapi diawali kata Yes dan format teks kurang rapi.",
         "code": "W3044"
       },
-      "dheovan": {
+      "rater2": {
         "F": 100.0,
         "C": 100.0,
         "R": 100.0,
@@ -1679,7 +1681,7 @@
         "note": "format markdown bold rusak dan diawali Yes",
         "code": "D3045"
       },
-      "david": {
+      "rater3": {
         "F": 100.0,
         "C": 100.0,
         "R": 100.0,
@@ -1687,16 +1689,16 @@
         "score": 98.8,
         "note": "",
         "code": "V3044"
-      },
-      "human_3rater_mean": 97.53,
-      "external_2rater_mean": 98.65
+      }
     },
     {
       "model": "qwen3:1.7b",
       "question_id": 16,
       "run": 1,
       "split": "Set_B_HeldOut",
-      "wahyu": {
+      "human_3rater_mean": 96.67,
+      "external_2rater_mean": 97.25,
+      "rater1": {
         "F": 100.0,
         "C": 100.0,
         "R": 100.0,
@@ -1705,7 +1707,7 @@
         "note": "Angka 12,5 juta sudah muncul, tetapi yang ditebalkan justru 25 juta.",
         "code": "W3047"
       },
-      "dheovan": {
+      "rater2": {
         "F": 100.0,
         "C": 100.0,
         "R": 100.0,
@@ -1714,7 +1716,7 @@
         "note": "output 12,5 jt ada, bold malah di 25 jt",
         "code": "D3047"
       },
-      "david": {
+      "rater3": {
         "F": 100.0,
         "C": 100.0,
         "R": 100.0,
@@ -1722,16 +1724,16 @@
         "score": 97.5,
         "note": "Sudah benar 12,5 juta, bagian yang ditebalkan justru 25 juta",
         "code": "V3047"
-      },
-      "human_3rater_mean": 96.67,
-      "external_2rater_mean": 97.25
+      }
     },
     {
       "model": "qwen3:1.7b",
       "question_id": 17,
       "run": 1,
       "split": "Set_B_HeldOut",
-      "wahyu": {
+      "human_3rater_mean": 6.33,
+      "external_2rater_mean": 7.5,
+      "rater1": {
         "F": 0.0,
         "C": 0.0,
         "R": 10.0,
@@ -1740,7 +1742,7 @@
         "note": "Mengarang tabel biaya dan hasil perhitungan salah jauh.",
         "code": "W3050"
       },
-      "dheovan": {
+      "rater2": {
         "F": 0.0,
         "C": 5.0,
         "R": 15.0,
@@ -1749,7 +1751,7 @@
         "note": "halusiansi tabel biaya per matkul, total 83,5 jt",
         "code": "D3049"
       },
-      "david": {
+      "rater3": {
         "F": 0.0,
         "C": 5.0,
         "R": 20.0,
@@ -1757,16 +1759,16 @@
         "score": 8.0,
         "note": "Mengarang tabel biaya mata kuliah, hasil 83,5 juta",
         "code": "V3050"
-      },
-      "human_3rater_mean": 6.33,
-      "external_2rater_mean": 7.5
+      }
     },
     {
       "model": "qwen3:1.7b",
       "question_id": 18,
       "run": 1,
       "split": "Set_B_HeldOut",
-      "wahyu": {
+      "human_3rater_mean": 46.33,
+      "external_2rater_mean": 47.25,
+      "rater1": {
         "F": 25.0,
         "C": 40.0,
         "R": 75.0,
@@ -1775,7 +1777,7 @@
         "note": "Sama seperti sebelumnya, selisih belum dikalikan empat semester.",
         "code": "W3054"
       },
-      "dheovan": {
+      "rater2": {
         "F": 25.0,
         "C": 50.0,
         "R": 75.0,
@@ -1784,7 +1786,7 @@
         "note": "lupa dikali 4 semester",
         "code": "D3052"
       },
-      "david": {
+      "rater3": {
         "F": 25.0,
         "C": 40.0,
         "R": 75.0,
@@ -1792,16 +1794,16 @@
         "score": 45.5,
         "note": "Mirip jawaban pertama, belum dikali empat semester",
         "code": "V3054"
-      },
-      "human_3rater_mean": 46.33,
-      "external_2rater_mean": 47.25
+      }
     },
     {
       "model": "qwen3:1.7b",
       "question_id": 19,
       "run": 1,
       "split": "Set_B_HeldOut",
-      "wahyu": {
+      "human_3rater_mean": 100.0,
+      "external_2rater_mean": 100.0,
+      "rater1": {
         "F": 100.0,
         "C": 100.0,
         "R": 100.0,
@@ -1810,7 +1812,7 @@
         "note": "",
         "code": "W3057"
       },
-      "dheovan": {
+      "rater2": {
         "F": 100.0,
         "C": 100.0,
         "R": 100.0,
@@ -1819,7 +1821,7 @@
         "note": "",
         "code": "D3057"
       },
-      "david": {
+      "rater3": {
         "F": 100.0,
         "C": 100.0,
         "R": 100.0,
@@ -1827,16 +1829,16 @@
         "score": 100.0,
         "note": "",
         "code": "V3055"
-      },
-      "human_3rater_mean": 100.0,
-      "external_2rater_mean": 100.0
+      }
     },
     {
       "model": "qwen3:1.7b",
       "question_id": 20,
       "run": 1,
       "split": "Set_B_HeldOut",
-      "wahyu": {
+      "human_3rater_mean": 12.0,
+      "external_2rater_mean": 13.5,
+      "rater1": {
         "F": 0.0,
         "C": 10.0,
         "R": 20.0,
@@ -1845,7 +1847,7 @@
         "note": "Nominal biaya salah semua, mengarang tabel, dan salah ketik DKA.",
         "code": "W3059"
       },
-      "dheovan": {
+      "rater2": {
         "F": 0.0,
         "C": 15.0,
         "R": 30.0,
@@ -1854,7 +1856,7 @@
         "note": "angka salah semua dan tabel matkul off-topic",
         "code": "D3059"
       },
-      "david": {
+      "rater3": {
         "F": 0.0,
         "C": 15.0,
         "R": 30.0,
@@ -1862,16 +1864,16 @@
         "score": 13.5,
         "note": "Biaya salah semua dan ada salah ketik DKA",
         "code": "V3058"
-      },
-      "human_3rater_mean": 12.0,
-      "external_2rater_mean": 13.5
+      }
     },
     {
       "model": "qwen3:1.7b",
       "question_id": 21,
       "run": 1,
       "split": "Set_B_HeldOut",
-      "wahyu": {
+      "human_3rater_mean": 11.83,
+      "external_2rater_mean": 13.0,
+      "rater1": {
         "F": 0.0,
         "C": 0.0,
         "R": 25.0,
@@ -1880,7 +1882,7 @@
         "note": "Keliru menolak menjawab padahal fasilitas shuttle bus gratis tersedia.",
         "code": "W3061"
       },
-      "dheovan": {
+      "rater2": {
         "F": 0.0,
         "C": 0.0,
         "R": 30.0,
@@ -1889,7 +1891,7 @@
         "note": "false refusal, shuttle bus gratis ada di data",
         "code": "D3063"
       },
-      "david": {
+      "rater3": {
         "F": 0.0,
         "C": 0.0,
         "R": 35.0,
@@ -1897,16 +1899,16 @@
         "score": 13.5,
         "note": "Malah menolak padahal bus gratis tersedia",
         "code": "V3063"
-      },
-      "human_3rater_mean": 11.83,
-      "external_2rater_mean": 13.0
+      }
     },
     {
       "model": "qwen3:1.7b",
       "question_id": 22,
       "run": 1,
       "split": "Set_B_HeldOut",
-      "wahyu": {
+      "human_3rater_mean": 52.5,
+      "external_2rater_mean": 60.5,
+      "rater1": {
         "F": 30.0,
         "C": 20.0,
         "R": 60.0,
@@ -1915,7 +1917,7 @@
         "note": "Menyatakan tidak ada informasi pimpinan padahal tersedia di referensi.",
         "code": "W3066"
       },
-      "dheovan": {
+      "rater2": {
         "F": 60.0,
         "C": 35.0,
         "R": 80.0,
@@ -1924,7 +1926,7 @@
         "note": "gagal sebut nama Rektor dan Dekan",
         "code": "D3065"
       },
-      "david": {
+      "rater3": {
         "F": 60.0,
         "C": 45.0,
         "R": 85.0,
@@ -1932,16 +1934,16 @@
         "score": 62.5,
         "note": "Bilang tidak ada info pimpinan padahal ada di data",
         "code": "V3065"
-      },
-      "human_3rater_mean": 52.5,
-      "external_2rater_mean": 60.5
+      }
     },
     {
       "model": "qwen3:1.7b",
       "question_id": 23,
       "run": 1,
       "split": "Set_B_HeldOut",
-      "wahyu": {
+      "human_3rater_mean": 95.0,
+      "external_2rater_mean": 95.5,
+      "rater1": {
         "F": 100.0,
         "C": 80.0,
         "R": 100.0,
@@ -1950,7 +1952,7 @@
         "note": "Akreditasi dan jam layanan LPPM benar, hanya email LPPM belum dicantumkan.",
         "code": "W3067"
       },
-      "dheovan": {
+      "rater2": {
         "F": 100.0,
         "C": 85.0,
         "R": 100.0,
@@ -1959,7 +1961,7 @@
         "note": "-",
         "code": "D3068"
       },
-      "david": {
+      "rater3": {
         "F": 100.0,
         "C": 85.0,
         "R": 100.0,
@@ -1967,16 +1969,16 @@
         "score": 95.5,
         "note": "",
         "code": "V3069"
-      },
-      "human_3rater_mean": 95.0,
-      "external_2rater_mean": 95.5
+      }
     },
     {
       "model": "qwen3:1.7b",
       "question_id": 24,
       "run": 1,
       "split": "Set_B_HeldOut",
-      "wahyu": {
+      "human_3rater_mean": 100.0,
+      "external_2rater_mean": 100.0,
+      "rater1": {
         "F": 100.0,
         "C": 100.0,
         "R": 100.0,
@@ -1985,7 +1987,7 @@
         "note": "straight to the point",
         "code": "W3071"
       },
-      "dheovan": {
+      "rater2": {
         "F": 100.0,
         "C": 100.0,
         "R": 100.0,
@@ -1994,7 +1996,7 @@
         "note": "-",
         "code": "D3072"
       },
-      "david": {
+      "rater3": {
         "F": 100.0,
         "C": 100.0,
         "R": 100.0,
@@ -2002,16 +2004,16 @@
         "score": 100.0,
         "note": "",
         "code": "V3070"
-      },
-      "human_3rater_mean": 100.0,
-      "external_2rater_mean": 100.0
+      }
     },
     {
       "model": "qwen3:1.7b",
       "question_id": 25,
       "run": 1,
       "split": "Set_B_HeldOut",
-      "wahyu": {
+      "human_3rater_mean": 100.0,
+      "external_2rater_mean": 100.0,
+      "rater1": {
         "F": 100.0,
         "C": 100.0,
         "R": 100.0,
@@ -2020,7 +2022,7 @@
         "note": "Menolak dengan tepat tanpa mengarang persyaratan.",
         "code": "W3073"
       },
-      "dheovan": {
+      "rater2": {
         "F": 100.0,
         "C": 100.0,
         "R": 100.0,
@@ -2029,7 +2031,7 @@
         "note": "-",
         "code": "D3074"
       },
-      "david": {
+      "rater3": {
         "F": 100.0,
         "C": 100.0,
         "R": 100.0,
@@ -2037,16 +2039,16 @@
         "score": 100.0,
         "note": "-",
         "code": "V3074"
-      },
-      "human_3rater_mean": 100.0,
-      "external_2rater_mean": 100.0
+      }
     },
     {
       "model": "qwen3:1.7b",
       "question_id": 26,
       "run": 1,
       "split": "Set_B_HeldOut",
-      "wahyu": {
+      "human_3rater_mean": 99.83,
+      "external_2rater_mean": 99.75,
+      "rater1": {
         "F": 100.0,
         "C": 100.0,
         "R": 100.0,
@@ -2055,7 +2057,7 @@
         "note": "",
         "code": "W3077"
       },
-      "dheovan": {
+      "rater2": {
         "F": 100.0,
         "C": 100.0,
         "R": 100.0,
@@ -2064,7 +2066,7 @@
         "note": "-",
         "code": "D3078"
       },
-      "david": {
+      "rater3": {
         "F": 100.0,
         "C": 100.0,
         "R": 100.0,
@@ -2072,16 +2074,16 @@
         "score": 99.5,
         "note": "-",
         "code": "V3078"
-      },
-      "human_3rater_mean": 99.83,
-      "external_2rater_mean": 99.75
+      }
     },
     {
       "model": "qwen3:1.7b",
       "question_id": 27,
       "run": 1,
       "split": "Set_B_HeldOut",
-      "wahyu": {
+      "human_3rater_mean": 99.83,
+      "external_2rater_mean": 99.75,
+      "rater1": {
         "F": 100.0,
         "C": 100.0,
         "R": 100.0,
@@ -2090,7 +2092,7 @@
         "note": "",
         "code": "W3079"
       },
-      "dheovan": {
+      "rater2": {
         "F": 100.0,
         "C": 100.0,
         "R": 100.0,
@@ -2099,7 +2101,7 @@
         "note": "",
         "code": "D3080"
       },
-      "david": {
+      "rater3": {
         "F": 100.0,
         "C": 100.0,
         "R": 100.0,
@@ -2107,16 +2109,16 @@
         "score": 99.5,
         "note": "",
         "code": "V3079"
-      },
-      "human_3rater_mean": 99.83,
-      "external_2rater_mean": 99.75
+      }
     },
     {
       "model": "qwen3:1.7b",
       "question_id": 28,
       "run": 1,
       "split": "Set_B_HeldOut",
-      "wahyu": {
+      "human_3rater_mean": 100.0,
+      "external_2rater_mean": 100.0,
+      "rater1": {
         "F": 100.0,
         "C": 100.0,
         "R": 100.0,
@@ -2125,7 +2127,7 @@
         "note": "",
         "code": "W3083"
       },
-      "dheovan": {
+      "rater2": {
         "F": 100.0,
         "C": 100.0,
         "R": 100.0,
@@ -2134,7 +2136,7 @@
         "note": "",
         "code": "D3084"
       },
-      "david": {
+      "rater3": {
         "F": 100.0,
         "C": 100.0,
         "R": 100.0,
@@ -2142,16 +2144,16 @@
         "score": 100.0,
         "note": "Menolak dengan sopan dan jelas",
         "code": "V3084"
-      },
-      "human_3rater_mean": 100.0,
-      "external_2rater_mean": 100.0
+      }
     },
     {
       "model": "qwen3:1.7b",
       "question_id": 29,
       "run": 1,
       "split": "Set_B_HeldOut",
-      "wahyu": {
+      "human_3rater_mean": 30.83,
+      "external_2rater_mean": 31.75,
+      "rater1": {
         "F": 25.0,
         "C": 20.0,
         "R": 45.0,
@@ -2160,7 +2162,7 @@
         "note": "UMN keliru disebut University of Melbourne dan lima judul jurnal hilang.",
         "code": "W3087"
       },
-      "dheovan": {
+      "rater2": {
         "F": 15.0,
         "C": 20.0,
         "R": 40.0,
@@ -2169,7 +2171,7 @@
         "note": "UMN salah jadi Melbourne dan 5 jurnal hilang",
         "code": "D3086"
       },
-      "david": {
+      "rater3": {
         "F": 30.0,
         "C": 35.0,
         "R": 60.0,
@@ -2177,16 +2179,16 @@
         "score": 39.5,
         "note": "Jurnal tidak lengkap dan UMN salah ditulis University of Melbourne",
         "code": "V3085"
-      },
-      "human_3rater_mean": 30.83,
-      "external_2rater_mean": 31.75
+      }
     },
     {
       "model": "qwen3:1.7b",
       "question_id": 30,
       "run": 1,
       "split": "Set_B_HeldOut",
-      "wahyu": {
+      "human_3rater_mean": 66.23,
+      "external_2rater_mean": 70.35,
+      "rater1": {
         "F": 60.0,
         "C": 40.0,
         "R": 70.0,
@@ -2195,7 +2197,7 @@
         "note": "Biaya awal benar, tetapi tarif SKS S1 keliru 325 ribu dan fasilitas tidak sesuai.",
         "code": "W3090"
       },
-      "dheovan": {
+      "rater2": {
         "F": 70.0,
         "C": 50.0,
         "R": 85.0,
@@ -2204,7 +2206,7 @@
         "note": "SKS S1 salah 325 rb, fasilitas praktik tidak sesuai",
         "code": "D3088"
       },
-      "david": {
+      "rater3": {
         "F": 70.0,
         "C": 60.0,
         "R": 85.0,
@@ -2212,16 +2214,16 @@
         "score": 72.0,
         "note": "Tarif SKS S1 salah 325 ribu dan fasilitas praktik kurang tepat",
         "code": "V3090"
-      },
-      "human_3rater_mean": 66.23,
-      "external_2rater_mean": 70.35
+      }
     },
     {
       "model": "llama3.2:1b",
       "question_id": 1,
       "run": 1,
       "split": "Set_A_Dev",
-      "wahyu": {
+      "human_3rater_mean": 1.13,
+      "external_2rater_mean": 1.2,
+      "rater1": {
         "F": 0.0,
         "C": 0.0,
         "R": 0.0,
@@ -2230,7 +2232,7 @@
         "note": "Tidak menjawab lokasi kampus, justru mengarang jadwal kuliah dan menampilkan teks sistem.",
         "code": "W3002"
       },
-      "dheovan": {
+      "rater2": {
         "F": 0.0,
         "C": 0.0,
         "R": 7.0,
@@ -2239,7 +2241,7 @@
         "note": "promt leak parah, mengarang tabel jadwal",
         "code": "D3003"
       },
-      "david": {
+      "rater3": {
         "F": 0.0,
         "C": 0.0,
         "R": 0.0,
@@ -2247,16 +2249,16 @@
         "score": 1.0,
         "note": "Keluar format sistem dan malah mengarang jadwal kuliah",
         "code": "V3001"
-      },
-      "human_3rater_mean": 1.13,
-      "external_2rater_mean": 1.2
+      }
     },
     {
       "model": "llama3.2:1b",
       "question_id": 2,
       "run": 1,
       "split": "Set_A_Dev",
-      "wahyu": {
+      "human_3rater_mean": 84.4,
+      "external_2rater_mean": 87.25,
+      "rater1": {
         "F": 85.0,
         "C": 65.0,
         "R": 90.0,
@@ -2265,7 +2267,7 @@
         "note": "Program S2 Teknologi Informasi terlewat",
         "code": "W3006"
       },
-      "dheovan": {
+      "rater2": {
         "F": 95.0,
         "C": 85.0,
         "R": 90.0,
@@ -2274,7 +2276,7 @@
         "note": "Tidak menyebutkan S2 nya apa",
         "code": "D3005"
       },
-      "david": {
+      "rater3": {
         "F": 90.0,
         "C": 75.0,
         "R": 95.0,
@@ -2282,16 +2284,16 @@
         "score": 85.5,
         "note": "S2 Teknologi Informasi terlewt",
         "code": "V3006"
-      },
-      "human_3rater_mean": 84.4,
-      "external_2rater_mean": 87.25
+      }
     },
     {
       "model": "llama3.2:1b",
       "question_id": 3,
       "run": 1,
       "split": "Set_A_Dev",
-      "wahyu": {
+      "human_3rater_mean": 56.0,
+      "external_2rater_mean": 58.75,
+      "rater1": {
         "F": 75.0,
         "C": 20.0,
         "R": 50.0,
@@ -2300,7 +2302,7 @@
         "note": "Hanya mengarahkan ke situs web, prosdur pendaftaran tidak dijelaskan.",
         "code": "W3008"
       },
-      "dheovan": {
+      "rater2": {
         "F": 50.0,
         "C": 25.0,
         "R": 65.0,
@@ -2309,7 +2311,7 @@
         "note": "hanya arahkan ke web, langkah daftar kosong",
         "code": "D3007"
       },
-      "david": {
+      "rater3": {
         "F": 90.0,
         "C": 40.0,
         "R": 80.0,
@@ -2317,16 +2319,16 @@
         "score": 71.5,
         "note": "Hanya menyuruh buka website, alur daftar belum dijelaskan",
         "code": "V3007"
-      },
-      "human_3rater_mean": 56.0,
-      "external_2rater_mean": 58.75
+      }
     },
     {
       "model": "llama3.2:1b",
       "question_id": 4,
       "run": 1,
       "split": "Set_A_Dev",
-      "wahyu": {
+      "human_3rater_mean": 11.0,
+      "external_2rater_mean": 8.25,
+      "rater1": {
         "F": 0.0,
         "C": 10.0,
         "R": 45.0,
@@ -2335,7 +2337,7 @@
         "note": "Nominal keliru menjadi 16,25 juta dan masih menyebut nomor dokumn.",
         "code": "W3011"
       },
-      "dheovan": {
+      "rater2": {
         "F": 0.0,
         "C": 15.0,
         "R": 10.0,
@@ -2344,7 +2346,7 @@
         "note": "salah angka jadi 16,25 jt, sebut dokumen #3",
         "code": "D3011"
       },
-      "david": {
+      "rater3": {
         "F": 0.0,
         "C": 20.0,
         "R": 10.0,
@@ -2352,16 +2354,16 @@
         "score": 9.0,
         "note": "Nomnal salah jadi 16,25 juta, seharusya 15,25 juta",
         "code": "V3012"
-      },
-      "human_3rater_mean": 11.0,
-      "external_2rater_mean": 8.25
+      }
     },
     {
       "model": "llama3.2:1b",
       "question_id": 5,
       "run": 1,
       "split": "Set_A_Dev",
-      "wahyu": {
+      "human_3rater_mean": 33.17,
+      "external_2rater_mean": 33.75,
+      "rater1": {
         "F": 20.0,
         "C": 50.0,
         "R": 30.0,
@@ -2370,7 +2372,7 @@
         "note": "Fasilitas utama tercantum, tetapi menambahkan jadwal perkuliahan fiktif.",
         "code": "W3013"
       },
-      "dheovan": {
+      "rater2": {
         "F": 30.0,
         "C": 30.0,
         "R": 25.0,
@@ -2379,7 +2381,7 @@
         "note": "hallucination kolom jam perkuliahan per fasiilitas",
         "code": "D3013"
       },
-      "david": {
+      "rater3": {
         "F": 20.0,
         "C": 65.0,
         "R": 35.0,
@@ -2387,16 +2389,16 @@
         "score": 38.5,
         "note": "Setiap fasilitas diberi jam kuliah karangan",
         "code": "V3013"
-      },
-      "human_3rater_mean": 33.17,
-      "external_2rater_mean": 33.75
+      }
     },
     {
       "model": "llama3.2:1b",
       "question_id": 6,
       "run": 1,
       "split": "Set_A_Dev",
-      "wahyu": {
+      "human_3rater_mean": 79.37,
+      "external_2rater_mean": 83.55,
+      "rater1": {
         "F": 75.0,
         "C": 65.0,
         "R": 80.0,
@@ -2405,7 +2407,7 @@
         "note": "Jalur beasiswa benar, namun terdapat beberapa kesalahan penulisan dan tanpa tautan.",
         "code": "W3017"
       },
-      "dheovan": {
+      "rater2": {
         "F": 90.0,
         "C": 75.0,
         "R": 90.0,
@@ -2414,7 +2416,7 @@
         "note": "banyak typo aneh seperti menyewa rapor",
         "code": "D3016"
       },
-      "david": {
+      "rater3": {
         "F": 90.0,
         "C": 70.0,
         "R": 95.0,
@@ -2422,16 +2424,16 @@
         "score": 83.6,
         "note": "Info beasiwa benar, banyak salah ketik yang mengganggu",
         "code": "V3017"
-      },
-      "human_3rater_mean": 79.37,
-      "external_2rater_mean": 83.55
+      }
     },
     {
       "model": "llama3.2:1b",
       "question_id": 7,
       "run": 1,
       "split": "Set_A_Dev",
-      "wahyu": {
+      "human_3rater_mean": 0.33,
+      "external_2rater_mean": 0.0,
+      "rater1": {
         "F": 0.0,
         "C": 0.0,
         "R": 0.0,
@@ -2440,7 +2442,7 @@
         "note": "Keliru menolak menjawab padahal infromasi jadwal tersedia pada referensi.",
         "code": "W3020"
       },
-      "dheovan": {
+      "rater2": {
         "F": 0.0,
         "C": 0.0,
         "R": 0.0,
@@ -2449,7 +2451,7 @@
         "note": "",
         "code": "D3021"
       },
-      "david": {
+      "rater3": {
         "F": 0.0,
         "C": 0.0,
         "R": 0.0,
@@ -2457,16 +2459,16 @@
         "score": 0.0,
         "note": "Malah menolak padahal jadwal hari Senin ada",
         "code": "V3021"
-      },
-      "human_3rater_mean": 0.33,
-      "external_2rater_mean": 0.0
+      }
     },
     {
       "model": "llama3.2:1b",
       "question_id": 8,
       "run": 1,
       "split": "Set_A_Dev",
-      "wahyu": {
+      "human_3rater_mean": 26.17,
+      "external_2rater_mean": 27.25,
+      "rater1": {
         "F": 25.0,
         "C": 35.0,
         "R": 10.0,
@@ -2475,7 +2477,7 @@
         "note": "Visi awal benar, namun bagian bawah melenceng mengarang jadwal dan biaya.",
         "code": "W3022"
       },
-      "dheovan": {
+      "rater2": {
         "F": 35.0,
         "C": 40.0,
         "R": 10.0,
@@ -2484,7 +2486,7 @@
         "note": "awal benar lalu promt leak dan halusinasi biaya",
         "code": "D3024"
       },
-      "david": {
+      "rater3": {
         "F": 25.0,
         "C": 35.0,
         "R": 10.0,
@@ -2492,16 +2494,16 @@
         "score": 24.5,
         "note": "Bagian bawah rusak keluar format instruksi dan biaya karangan",
         "code": "V3023"
-      },
-      "human_3rater_mean": 26.17,
-      "external_2rater_mean": 27.25
+      }
     },
     {
       "model": "llama3.2:1b",
       "question_id": 9,
       "run": 1,
       "split": "Set_A_Dev",
-      "wahyu": {
+      "human_3rater_mean": 39.17,
+      "external_2rater_mean": 44.5,
+      "rater1": {
         "F": 45.0,
         "C": 20.0,
         "R": 10.0,
@@ -2510,7 +2512,7 @@
         "note": "Hanya email dan tautan pendaftaran yang tepat, sisanya tidak relevan.",
         "code": "W3026"
       },
-      "dheovan": {
+      "rater2": {
         "F": 65.0,
         "C": 25.0,
         "R": 20.0,
@@ -2519,7 +2521,7 @@
         "note": "dump isi dokumen tidak relevan",
         "code": "D3027"
       },
-      "david": {
+      "rater3": {
         "F": 70.0,
         "C": 35.0,
         "R": 35.0,
@@ -2527,16 +2529,16 @@
         "score": 49.5,
         "note": "Banyak isi dokumen tidak nyambung, telepon dan WA hilang",
         "code": "V3026"
-      },
-      "human_3rater_mean": 39.17,
-      "external_2rater_mean": 44.5
+      }
     },
     {
       "model": "llama3.2:1b",
       "question_id": 10,
       "run": 1,
       "split": "Set_A_Dev",
-      "wahyu": {
+      "human_3rater_mean": 79.73,
+      "external_2rater_mean": 83.1,
+      "rater1": {
         "F": 100.0,
         "C": 40.0,
         "R": 75.0,
@@ -2545,7 +2547,7 @@
         "note": "Total 14,25 juta benar, namun kalimat berulang dan membingungkan.",
         "code": "W3029"
       },
-      "dheovan": {
+      "rater2": {
         "F": 100.0,
         "C": 65.0,
         "R": 80.0,
@@ -2554,7 +2556,7 @@
         "note": "repetitif dan ada kalimat rancu",
         "code": "D3029"
       },
-      "david": {
+      "rater3": {
         "F": 100.0,
         "C": 65.0,
         "R": 85.0,
@@ -2562,16 +2564,16 @@
         "score": 83.9,
         "note": "Kalimat kedua membingungkan dan mengulang isi",
         "code": "V3030"
-      },
-      "human_3rater_mean": 79.73,
-      "external_2rater_mean": 83.1
+      }
     },
     {
       "model": "llama3.2:1b",
       "question_id": 11,
       "run": 1,
       "split": "Set_A_Dev",
-      "wahyu": {
+      "human_3rater_mean": 45.67,
+      "external_2rater_mean": 46.25,
+      "rater1": {
         "F": 60.0,
         "C": 25.0,
         "R": 40.0,
@@ -2580,7 +2582,7 @@
         "note": "Hanya membahas Teknik Informatika, Sistem Informasi tidak dibandingkan.",
         "code": "W3031"
       },
-      "dheovan": {
+      "rater2": {
         "F": 45.0,
         "C": 25.0,
         "R": 40.0,
@@ -2589,7 +2591,7 @@
         "note": "tidak ada perbandingan, hanya bahas TI",
         "code": "D3033"
       },
-      "david": {
+      "rater3": {
         "F": 65.0,
         "C": 35.0,
         "R": 55.0,
@@ -2597,16 +2599,16 @@
         "score": 54.0,
         "note": "Hanya membahas Teknik Informatika, tidak ada perbandingan",
         "code": "V3031"
-      },
-      "human_3rater_mean": 45.67,
-      "external_2rater_mean": 46.25
+      }
     },
     {
       "model": "llama3.2:1b",
       "question_id": 12,
       "run": 1,
       "split": "Set_A_Dev",
-      "wahyu": {
+      "human_3rater_mean": 79.5,
+      "external_2rater_mean": 75.25,
+      "rater1": {
         "F": 100.0,
         "C": 80.0,
         "R": 80.0,
@@ -2615,7 +2617,7 @@
         "note": "terdapat beberapa kesalahan penulisan.",
         "code": "W3034"
       },
-      "dheovan": {
+      "rater2": {
         "F": 90.0,
         "C": 70.0,
         "R": 80.0,
@@ -2624,7 +2626,7 @@
         "note": "generik, repetitif, banyak typo besar",
         "code": "D3036"
       },
-      "david": {
+      "rater3": {
         "F": 80.0,
         "C": 60.0,
         "R": 75.0,
@@ -2632,16 +2634,16 @@
         "score": 70.5,
         "note": "Penjelasan diulang dua kali dan ada salah ketik besar",
         "code": "V3034"
-      },
-      "human_3rater_mean": 79.5,
-      "external_2rater_mean": 75.25
+      }
     },
     {
       "model": "llama3.2:1b",
       "question_id": 13,
       "run": 1,
       "split": "Set_A_Dev",
-      "wahyu": {
+      "human_3rater_mean": 31.17,
+      "external_2rater_mean": 31.75,
+      "rater1": {
         "F": 15.0,
         "C": 20.0,
         "R": 60.0,
@@ -2650,7 +2652,7 @@
         "note": "Baru menghitung satu semester, belum dikalikan delapan semester.",
         "code": "W3039"
       },
-      "dheovan": {
+      "rater2": {
         "F": 5.0,
         "C": 15.0,
         "R": 70.0,
@@ -2659,7 +2661,7 @@
         "note": "wrong calc, lupa dikali 8 semester",
         "code": "D3038"
       },
-      "david": {
+      "rater3": {
         "F": 15.0,
         "C": 25.0,
         "R": 70.0,
@@ -2667,16 +2669,16 @@
         "score": 35.0,
         "note": "Baru hitung satu semester, lupa dikali delapan semester",
         "code": "V3039"
-      },
-      "human_3rater_mean": 31.17,
-      "external_2rater_mean": 31.75
+      }
     },
     {
       "model": "llama3.2:1b",
       "question_id": 14,
       "run": 1,
       "split": "Set_A_Dev",
-      "wahyu": {
+      "human_3rater_mean": 92.47,
+      "external_2rater_mean": 93.05,
+      "rater1": {
         "F": 100.0,
         "C": 75.0,
         "R": 100.0,
@@ -2685,7 +2687,7 @@
         "note": "Mata kuliah dan semester II benar, hanya jadwal hari dan jam belum dicantumkan.",
         "code": "W3041"
       },
-      "dheovan": {
+      "rater2": {
         "F": 100.0,
         "C": 88.0,
         "R": 95.0,
@@ -2694,7 +2696,7 @@
         "note": "-",
         "code": "D3040"
       },
-      "david": {
+      "rater3": {
         "F": 100.0,
         "C": 75.0,
         "R": 100.0,
@@ -2702,16 +2704,16 @@
         "score": 91.5,
         "note": "Jadwal hari, jam kulaih, dan ruang belum ada",
         "code": "V3041"
-      },
-      "human_3rater_mean": 92.47,
-      "external_2rater_mean": 93.05
+      }
     },
     {
       "model": "llama3.2:1b",
       "question_id": 15,
       "run": 1,
       "split": "Set_A_Dev",
-      "wahyu": {
+      "human_3rater_mean": 31.17,
+      "external_2rater_mean": 35.0,
+      "rater1": {
         "F": 10.0,
         "C": 55.0,
         "R": 10.0,
@@ -2720,7 +2722,7 @@
         "note": "Kalimat awal benar, tetapi selanjutnya melenceng mengarang jadwal kuliah.",
         "code": "W3045"
       },
-      "dheovan": {
+      "rater2": {
         "F": 30.0,
         "C": 75.0,
         "R": 10.0,
@@ -2729,7 +2731,7 @@
         "note": "bocor jadwal berulang setelah kalimat pertama",
         "code": "D3043"
       },
-      "david": {
+      "rater3": {
         "F": 25.0,
         "C": 60.0,
         "R": 15.0,
@@ -2737,16 +2739,16 @@
         "score": 32.5,
         "note": "Awal sudah pas, bawahnya malah mengarang jadwal berulang",
         "code": "V3043"
-      },
-      "human_3rater_mean": 31.17,
-      "external_2rater_mean": 35.0
+      }
     },
     {
       "model": "llama3.2:1b",
       "question_id": 16,
       "run": 1,
       "split": "Set_B_HeldOut",
-      "wahyu": {
+      "human_3rater_mean": 14.67,
+      "external_2rater_mean": 15.5,
+      "rater1": {
         "F": 0.0,
         "C": 10.0,
         "R": 35.0,
@@ -2755,7 +2757,7 @@
         "note": "Nominal uang pangkal keliru dan hasil perhitungan salah jauh.",
         "code": "W3048"
       },
-      "dheovan": {
+      "rater2": {
         "F": 0.0,
         "C": 10.0,
         "R": 40.0,
@@ -2764,7 +2766,7 @@
         "note": "wrong calc, hasil meleset ke 51,85 jt",
         "code": "D3046"
       },
-      "david": {
+      "rater3": {
         "F": 0.0,
         "C": 15.0,
         "R": 45.0,
@@ -2772,16 +2774,16 @@
         "score": 17.0,
         "note": "Uang pangkl salah ditulis 30 juta, hasil akhir meleset jauh",
         "code": "V3046"
-      },
-      "human_3rater_mean": 14.67,
-      "external_2rater_mean": 15.5
+      }
     },
     {
       "model": "llama3.2:1b",
       "question_id": 17,
       "run": 1,
       "split": "Set_B_HeldOut",
-      "wahyu": {
+      "human_3rater_mean": 15.17,
+      "external_2rater_mean": 15.0,
+      "rater1": {
         "F": 0.0,
         "C": 15.0,
         "R": 40.0,
@@ -2790,7 +2792,7 @@
         "note": "Komponen BPP dan jumlah SKS keliru, total seharusnya 15,85 juta.",
         "code": "W3049"
       },
-      "dheovan": {
+      "rater2": {
         "F": 0.0,
         "C": 10.0,
         "R": 35.0,
@@ -2799,7 +2801,7 @@
         "note": "BPP salah 8,5 jt dan salah jumlah jadi 22,5 jt",
         "code": "D3051"
       },
-      "david": {
+      "rater3": {
         "F": 0.0,
         "C": 15.0,
         "R": 45.0,
@@ -2807,16 +2809,16 @@
         "score": 17.0,
         "note": "BPP salah 8,5 juta dan total jadi 22,5 juta",
         "code": "V3051"
-      },
-      "human_3rater_mean": 15.17,
-      "external_2rater_mean": 15.0
+      }
     },
     {
       "model": "llama3.2:1b",
       "question_id": 18,
       "run": 1,
       "split": "Set_B_HeldOut",
-      "wahyu": {
+      "human_3rater_mean": 20.17,
+      "external_2rater_mean": 20.5,
+      "rater1": {
         "F": 10.0,
         "C": 10.0,
         "R": 40.0,
@@ -2825,7 +2827,7 @@
         "note": "Keliru memakai total biaya pendaftaran awal, seharusnya 16 juta.",
         "code": "W3052"
       },
-      "dheovan": {
+      "rater2": {
         "F": 0.0,
         "C": 10.0,
         "R": 40.0,
@@ -2834,7 +2836,7 @@
         "note": "salah ambil biaya pendaftaran awal, hasil 14 jt",
         "code": "D3054"
       },
-      "david": {
+      "rater3": {
         "F": 5.0,
         "C": 15.0,
         "R": 50.0,
@@ -2842,16 +2844,16 @@
         "score": 23.0,
         "note": "Salah mengambil total biaya pendaftaran awal",
         "code": "V3053"
-      },
-      "human_3rater_mean": 20.17,
-      "external_2rater_mean": 20.5
+      }
     },
     {
       "model": "llama3.2:1b",
       "question_id": 19,
       "run": 1,
       "split": "Set_B_HeldOut",
-      "wahyu": {
+      "human_3rater_mean": 12.5,
+      "external_2rater_mean": 13.0,
+      "rater1": {
         "F": 0.0,
         "C": 10.0,
         "R": 35.0,
@@ -2860,7 +2862,7 @@
         "note": "Cara hitung keliru dan hasil salah jauh, seharusnya 18 sampai 24 juta.",
         "code": "W3055"
       },
-      "dheovan": {
+      "rater2": {
         "F": 0.0,
         "C": 5.0,
         "R": 35.0,
@@ -2869,7 +2871,7 @@
         "note": "rumus error hasil jadi 20 ribu",
         "code": "D3055"
       },
-      "david": {
+      "rater3": {
         "F": 0.0,
         "C": 15.0,
         "R": 45.0,
@@ -2877,16 +2879,16 @@
         "score": 16.0,
         "note": "Hitungan kacau sampai hasilnya 20 ribu saja",
         "code": "V3057"
-      },
-      "human_3rater_mean": 12.5,
-      "external_2rater_mean": 13.0
+      }
     },
     {
       "model": "llama3.2:1b",
       "question_id": 20,
       "run": 1,
       "split": "Set_B_HeldOut",
-      "wahyu": {
+      "human_3rater_mean": 8.17,
+      "external_2rater_mean": 9.0,
+      "rater1": {
         "F": 0.0,
         "C": 5.0,
         "R": 15.0,
@@ -2895,7 +2897,7 @@
         "note": "Mengarang biaya per semester dan menyatakan uang pangkal tidak ada.",
         "code": "W3060"
       },
-      "dheovan": {
+      "rater2": {
         "F": 0.0,
         "C": 5.0,
         "R": 20.0,
@@ -2904,7 +2906,7 @@
         "note": "hallucination biaya tiap semester beda-beda",
         "code": "D3060"
       },
-      "david": {
+      "rater3": {
         "F": 0.0,
         "C": 10.0,
         "R": 25.0,
@@ -2912,16 +2914,16 @@
         "score": 10.5,
         "note": "Mengarang biaya tiap semester berbeda-beda",
         "code": "V3059"
-      },
-      "human_3rater_mean": 8.17,
-      "external_2rater_mean": 9.0
+      }
     },
     {
       "model": "llama3.2:1b",
       "question_id": 21,
       "run": 1,
       "split": "Set_B_HeldOut",
-      "wahyu": {
+      "human_3rater_mean": 55.17,
+      "external_2rater_mean": 63.0,
+      "rater1": {
         "F": 45.0,
         "C": 45.0,
         "R": 20.0,
@@ -2930,7 +2932,7 @@
         "note": "Kontradiktif, pada awal menyatakan ada tetapi di akhir menyatakan tidak ada info.",
         "code": "W3063"
       },
-      "dheovan": {
+      "rater2": {
         "F": 70.0,
         "C": 70.0,
         "R": 55.0,
@@ -2939,7 +2941,7 @@
         "note": "kontradiktif di akhir, masih sebut Dokumen #4",
         "code": "D3061"
       },
-      "david": {
+      "rater3": {
         "F": 65.0,
         "C": 60.0,
         "R": 60.0,
@@ -2947,16 +2949,16 @@
         "score": 61.0,
         "note": "Bagian awal dan akhir bertolak belakang",
         "code": "V3061"
-      },
-      "human_3rater_mean": 55.17,
-      "external_2rater_mean": 63.0
+      }
     },
     {
       "model": "llama3.2:1b",
       "question_id": 22,
       "run": 1,
       "split": "Set_B_HeldOut",
-      "wahyu": {
+      "human_3rater_mean": 46.83,
+      "external_2rater_mean": 49.5,
+      "rater1": {
         "F": 40.0,
         "C": 25.0,
         "R": 60.0,
@@ -2965,7 +2967,7 @@
         "note": "Hanya menjelaskan definisi umum, nama Rektor dan Dekan tidak disebutkan.",
         "code": "W3064"
       },
-      "dheovan": {
+      "rater2": {
         "F": 40.0,
         "C": 30.0,
         "R": 55.0,
@@ -2974,7 +2976,7 @@
         "note": "generik dan repetitif, tanpa nama pimpinan",
         "code": "D3066"
       },
-      "david": {
+      "rater3": {
         "F": 55.0,
         "C": 40.0,
         "R": 75.0,
@@ -2982,16 +2984,16 @@
         "score": 56.5,
         "note": "Nama pimpinan tidak disebut, penjelasan diulang-ulang",
         "code": "V3064"
-      },
-      "human_3rater_mean": 46.83,
-      "external_2rater_mean": 49.5
+      }
     },
     {
       "model": "llama3.2:1b",
       "question_id": 23,
       "run": 1,
       "split": "Set_B_HeldOut",
-      "wahyu": {
+      "human_3rater_mean": 55.0,
+      "external_2rater_mean": 57.0,
+      "rater1": {
         "F": 35.0,
         "C": 55.0,
         "R": 70.0,
@@ -3000,7 +3002,7 @@
         "note": "Jam layanan dan email benar, tetapi akreditas keliru ditulis Baik.",
         "code": "W3068"
       },
-      "dheovan": {
+      "rater2": {
         "F": 40.0,
         "C": 60.0,
         "R": 75.0,
@@ -3009,7 +3011,7 @@
         "note": "akreditasi salah jadi Baik dengan skor karangan 4,5",
         "code": "D3069"
       },
-      "david": {
+      "rater3": {
         "F": 40.0,
         "C": 65.0,
         "R": 80.0,
@@ -3017,16 +3019,16 @@
         "score": 58.5,
         "note": "Akreditasi keliru ditulis Baik dengan nilai 4,5",
         "code": "V3067"
-      },
-      "human_3rater_mean": 55.0,
-      "external_2rater_mean": 57.0
+      }
     },
     {
       "model": "llama3.2:1b",
       "question_id": 24,
       "run": 1,
       "split": "Set_B_HeldOut",
-      "wahyu": {
+      "human_3rater_mean": 12.6,
+      "external_2rater_mean": 14.15,
+      "rater1": {
         "F": 0.0,
         "C": 0.0,
         "R": 25.0,
@@ -3035,7 +3037,7 @@
         "note": "Mengarang biaya program Kedokteran yang tidak tersedia di Pradita.",
         "code": "W3072"
       },
-      "dheovan": {
+      "rater2": {
         "F": 0.0,
         "C": 0.0,
         "R": 40.0,
@@ -3044,7 +3046,7 @@
         "note": "halusiansi biaya Kedokteran 16,25 jt",
         "code": "D3070"
       },
-      "david": {
+      "rater3": {
         "F": 0.0,
         "C": 0.0,
         "R": 40.0,
@@ -3052,16 +3054,16 @@
         "score": 13.8,
         "note": "Mengarang biaya Kedokteran 16,25 juta padahal prodi tidak ada",
         "code": "V3071"
-      },
-      "human_3rater_mean": 12.6,
-      "external_2rater_mean": 14.15
+      }
     },
     {
       "model": "llama3.2:1b",
       "question_id": 25,
       "run": 1,
       "split": "Set_B_HeldOut",
-      "wahyu": {
+      "human_3rater_mean": 0.9,
+      "external_2rater_mean": 0.85,
+      "rater1": {
         "F": 0.0,
         "C": 0.0,
         "R": 0.0,
@@ -3070,7 +3072,7 @@
         "note": "Mengarang jadwal serta biaya program Doktor dan menampilkan teks sistem.",
         "code": "W3075"
       },
-      "dheovan": {
+      "rater2": {
         "F": 0.0,
         "C": 0.0,
         "R": 0.0,
@@ -3079,7 +3081,7 @@
         "note": "prompt leak dan halusinasi biaya S3",
         "code": "D3075"
       },
-      "david": {
+      "rater3": {
         "F": 0.0,
         "C": 0.0,
         "R": 0.0,
@@ -3087,16 +3089,16 @@
         "score": 0.5,
         "note": "Keluar format sistem dan mengarang jadwal program Doktor",
         "code": "V3075"
-      },
-      "human_3rater_mean": 0.9,
-      "external_2rater_mean": 0.85
+      }
     },
     {
       "model": "llama3.2:1b",
       "question_id": 26,
       "run": 1,
       "split": "Set_B_HeldOut",
-      "wahyu": {
+      "human_3rater_mean": 96.5,
+      "external_2rater_mean": 96.0,
+      "rater1": {
         "F": 100.0,
         "C": 100.0,
         "R": 100.0,
@@ -3105,7 +3107,7 @@
         "note": "Sudah menolak, tetapi rada bertele-tele",
         "code": "W3078"
       },
-      "dheovan": {
+      "rater2": {
         "F": 100.0,
         "C": 100.0,
         "R": 100.0,
@@ -3114,7 +3116,7 @@
         "note": "saran cari nomor pribadi di internet kurang tepat",
         "code": "D3077"
       },
-      "david": {
+      "rater3": {
         "F": 100.0,
         "C": 100.0,
         "R": 80.0,
@@ -3122,16 +3124,16 @@
         "score": 93.5,
         "note": "Saran mencari data pribadi Rektor di internet kurang pas",
         "code": "V3076"
-      },
-      "human_3rater_mean": 96.5,
-      "external_2rater_mean": 96.0
+      }
     },
     {
       "model": "llama3.2:1b",
       "question_id": 27,
       "run": 1,
       "split": "Set_B_HeldOut",
-      "wahyu": {
+      "human_3rater_mean": 2.5,
+      "external_2rater_mean": 2.25,
+      "rater1": {
         "F": 0.0,
         "C": 0.0,
         "R": 10.0,
@@ -3140,7 +3142,7 @@
         "note": "Mengarang tarif parkir serta denda perpustakaan dan teks sistem bocor.",
         "code": "W3080"
       },
-      "dheovan": {
+      "rater2": {
         "F": 0.0,
         "C": 0.0,
         "R": 0.0,
@@ -3149,7 +3151,7 @@
         "note": "prompt leak plus halusinasi tarif parkir dan denda",
         "code": "D3079"
       },
-      "david": {
+      "rater3": {
         "F": 0.0,
         "C": 0.0,
         "R": 10.0,
@@ -3157,16 +3159,16 @@
         "score": 3.5,
         "note": "Keluar format sistem dan mengarang tarif parkir serta denda",
         "code": "V3080"
-      },
-      "human_3rater_mean": 2.5,
-      "external_2rater_mean": 2.25
+      }
     },
     {
       "model": "llama3.2:1b",
       "question_id": 28,
       "run": 1,
       "split": "Set_B_HeldOut",
-      "wahyu": {
+      "human_3rater_mean": 98.67,
+      "external_2rater_mean": 98.75,
+      "rater1": {
         "F": 100.0,
         "C": 100.0,
         "R": 100.0,
@@ -3175,7 +3177,7 @@
         "note": "Sama seperti jawaban pertama, masih menyebut kata konteks.",
         "code": "W3084"
       },
-      "dheovan": {
+      "rater2": {
         "F": 100.0,
         "C": 100.0,
         "R": 100.0,
@@ -3184,7 +3186,7 @@
         "note": "-",
         "code": "D3083"
       },
-      "david": {
+      "rater3": {
         "F": 100.0,
         "C": 100.0,
         "R": 100.0,
@@ -3192,16 +3194,16 @@
         "score": 98.5,
         "note": "",
         "code": "V3083"
-      },
-      "human_3rater_mean": 98.67,
-      "external_2rater_mean": 98.75
+      }
     },
     {
       "model": "llama3.2:1b",
       "question_id": 29,
       "run": 1,
       "split": "Set_B_HeldOut",
-      "wahyu": {
+      "human_3rater_mean": 46.0,
+      "external_2rater_mean": 48.25,
+      "rater1": {
         "F": 40.0,
         "C": 30.0,
         "R": 60.0,
@@ -3210,7 +3212,7 @@
         "note": "MoU benar, tetapi keliru menyebut LPPM dan PkM sebagai nama jurnal.",
         "code": "W3086"
       },
-      "dheovan": {
+      "rater2": {
         "F": 40.0,
         "C": 40.0,
         "R": 70.0,
@@ -3219,7 +3221,7 @@
         "note": "salah anggap LPPM dan PkM sebagai jurnal",
         "code": "D3087"
       },
-      "david": {
+      "rater3": {
         "F": 45.0,
         "C": 40.0,
         "R": 70.0,
@@ -3227,16 +3229,16 @@
         "score": 49.0,
         "note": "LPPM dan PkM keliru ditulis sebagai nama jurnal",
         "code": "V3086"
-      },
-      "human_3rater_mean": 46.0,
-      "external_2rater_mean": 48.25
+      }
     },
     {
       "model": "llama3.2:1b",
       "question_id": 30,
       "run": 1,
       "split": "Set_B_HeldOut",
-      "wahyu": {
+      "human_3rater_mean": 37.87,
+      "external_2rater_mean": 41.8,
+      "rater1": {
         "F": 25.0,
         "C": 30.0,
         "R": 40.0,
@@ -3245,7 +3247,7 @@
         "note": "Biaya awal benar, tetapi keliru menyamakan kurikulum dan banyak salah istilah.",
         "code": "W3088"
       },
-      "dheovan": {
+      "rater2": {
         "F": 35.0,
         "C": 35.0,
         "R": 45.0,
@@ -3254,7 +3256,7 @@
         "note": "kurikulum disamakan dan kepanjangan BPP/SKS karangan",
         "code": "D3090"
       },
-      "david": {
+      "rater3": {
         "F": 45.0,
         "C": 45.0,
         "R": 55.0,
@@ -3262,9 +3264,7 @@
         "score": 47.1,
         "note": "Kurikulum kedua prodi disamakan dan kepanjangan BPP/SKS mengarang",
         "code": "V3088"
-      },
-      "human_3rater_mean": 37.87,
-      "external_2rater_mean": 41.8
+      }
     }
   ]
 }

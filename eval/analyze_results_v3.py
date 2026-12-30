@@ -236,7 +236,7 @@ def build_master_excel(df_e1, exp_summary, hum_json, gt):
     ws_d.cell(1, 1, "JUTI Revision v3 (100% Pure Dedicated CUDA RTX 3050 4 GB) — Master Evaluation Workbook").font = Font(name="Calibri", size=13, bold=True, color="1E3A5F")
     ws_d.cell(2, 1, f"3-Rater Human IRR (N=90): ICC(2,1)={hum_json['reliability']['icc_2_1']:.4f} | ICC(2,k)={hum_json['reliability']['icc_2_k']:.4f} | Krippendorff alpha={hum_json['reliability']['krippendorff_alpha']:.4f} | COI p={hum_json['reliability']['coi_internal_vs_external']['paired_p']:.4f}").font = Font(name="Calibri", size=10, italic=True)
 
-    d_hdr = ["Model", "Wahyu (Internal)", "Dheovan (BINUS)", "David (Gunadarma)", "3-Human Consensus (90)", "Claude Judge (270)", "Neon Judge (270)", "Dual-Judge (270)", "Faithfulness (270)", "E2E Mean (s)", "Throughput (t/s)"]
+    d_hdr = ["Model", "Rater 1 (Internal)", "Rater 2 (BINUS)", "Rater 3 (Gunadarma)", "3-Human Consensus (90)", "Claude Judge (270)", "Neon Judge (270)", "Dual-Judge (270)", "Faithfulness (270)", "E2E Mean (s)", "Throughput (t/s)"]
     for c, h in enumerate(d_hdr, 1):
         cell = ws_d.cell(4, c, h)
         cell.font = hdr_f
@@ -249,7 +249,7 @@ def build_master_excel(df_e1, exp_summary, hum_json, gt):
         hm = hum_json["model_summary"][m]
         ex = exp_summary[f"Exp1_Main_T04__{m}"]
         vals = [
-            m, hm["wahyu_30q"], hm["dheovan_30q"], hm["david_30q"], hm["consensus_3human_30q"],
+            m, hm["rater1_30q"], hm["rater2_30q"], hm["rater3_30q"], hm["consensus_3human_30q"],
             ex["claude_mean"], ex["neon_mean"], ex["dual_mean"], ex["dual_faith_mean"],
             ex["e2e_mean_s"], ex["tps_mean"],
         ]
@@ -266,10 +266,10 @@ def build_master_excel(df_e1, exp_summary, hum_json, gt):
     ws_h = wb.create_sheet("Exp1_Run1_90_3Humans_2Judges")
     h_hdr = [
         "Model", "Q_ID", "Split", "Category", "Question", "Reference_Answer", "Model_Answer",
-        "Wahyu_Score", "Dheovan_Score", "David_Score", "Human_3Rater_Mean",
+        "Rater1_Score", "Rater2_Score", "Rater3_Score", "Human_3Rater_Mean",
         "Claude_Score", "Neon_Score", "Dual_Judge_Score", "Dual_Faithfulness",
         "mE5_Sim", "MPNet_Sim", "E2E_s", "Throughput_tps", "VRAM_MiB",
-        "Wahyu_Note", "Dheovan_Note", "David_Note", "Claude_Reason", "Neon_Reason"
+        "Rater1_Note", "Rater2_Note", "Rater3_Note", "Claude_Reason", "Neon_Reason"
     ]
     for c, h in enumerate(h_hdr, 1):
         cell = ws_h.cell(1, c, h)
@@ -287,10 +287,10 @@ def build_master_excel(df_e1, exp_summary, hum_json, gt):
         vals = [
             row["model"], f"Q{qid:02d}", row["split"], gt[qid]["category"], gt[qid]["question"],
             gt[qid]["reference_answer"], row["answer"],
-            hr["wahyu"]["score"], hr["dheovan"]["score"], hr["david"]["score"], hr["human_3rater_mean"],
+            hr["rater1"]["score"], hr["rater2"]["score"], hr["rater3"]["score"], hr["human_3rater_mean"],
             row["claude_score"], row["neon_score"], row["dual_score"], row["dual_faith"],
             row["sim_me5"], row["sim_mpnet"], round(row["e2e_s"], 2), round(row["tps"], 1), row["vram_mib"],
-            hr["wahyu"]["note"], hr["dheovan"]["note"], hr["david"]["note"], row["claude_reason"], row["neon_reason"],
+            hr["rater1"]["note"], hr["rater2"]["note"], hr["rater3"]["note"], row["claude_reason"], row["neon_reason"],
         ]
         for c, v in enumerate(vals, 1):
             cell = ws_h.cell(r_i, c, v)
@@ -438,9 +438,9 @@ def main():
             "neon_reason": nr.get("reason_id", ""),
             "human_3rater": hrec["human_3rater_mean"] if hrec else None,
             "human_ext2": hrec["external_2rater_mean"] if hrec else None,
-            "human_wahyu": hrec["wahyu"]["score"] if hrec else None,
-            "human_dheovan": hrec["dheovan"]["score"] if hrec else None,
-            "human_david": hrec["david"]["score"] if hrec else None,
+            "human_rater1": hrec["rater1"]["score"] if hrec else None,
+            "human_rater2": hrec["rater2"]["score"] if hrec else None,
+            "human_rater3": hrec["rater3"]["score"] if hrec else None,
             "sim_me5": ind["sim_me5"],
             "sim_mpnet": ind["sim_mpnet"],
             "faith_ctx_mpnet": ind["faithfulness_ctx_mpnet"],
@@ -491,7 +491,7 @@ def main():
 
     hum_long = []
     for _, row in df_e1_r1.iterrows():
-        for rname, col in [("Wahyu", "human_wahyu"), ("Dheovan", "human_dheovan"), ("David", "human_david")]:
+        for rname, col in [("Rater 1", "human_rater1"), ("Rater 2", "human_rater2"), ("Rater 3", "human_rater3")]:
             hum_long.append({"model": row["model"], "question_id": row["question_id"], "rater": rname, "score": float(row[col])})
     df_hum_long = pd.DataFrame(hum_long)
     mlm_e1_hum_vs_gemma = fit_mixedlm_pairwise(df_hum_long, "gemma2:2b", ["qwen3:1.7b", "llama3.2:1b"])
@@ -853,8 +853,8 @@ def main():
         "",
         "## 1. Multi-Rater Human Reliability & COI Audit (`N = 90` Run-1 items)",
         f"- **3-Rater `ICC(2,1)`** = `{hr['icc_2_1']:.4f}` | **`ICC(2,k)`** = `{hr['icc_2_k']:.4f}` | **Krippendorff's α** = `{hr['krippendorff_alpha']:.4f}`",
-        f"- **External-Only (`Dheovan` BINUS vs `David` Gunadarma)**: `ICC(2,1)` = `{hr['external_only_icc_2_1']:.4f}`, `ICC(2,2)` = `{hr['external_only_icc_2_2']:.4f}`",
-        f"- **COI Audit (`Wahyu` Internal vs External Mean)**: `{hr['coi_internal_vs_external']['wahyu_mean']:.2f}` vs `{hr['coi_internal_vs_external']['external_mean']:.2f}` (Δ = `{hr['coi_internal_vs_external']['diff']:+.2f}`, paired t = `{hr['coi_internal_vs_external']['paired_t']:.3f}`, **p = `{hr['coi_internal_vs_external']['paired_p']:.4f}`**, Wilcoxon p = `{hr['coi_internal_vs_external']['wilcoxon_p']:.4f}`)",
+        f"- **External-Only (Rater 2 BINUS vs Rater 3 Gunadarma)**: `ICC(2,1)` = `{hr['external_only_icc_2_1']:.4f}`, `ICC(2,2)` = `{hr['external_only_icc_2_2']:.4f}`",
+        f"- **Affiliation Audit (`Rater 1` Internal vs External Mean)**: `{hr['coi_internal_vs_external']['rater1_internal_mean']:.2f}` vs `{hr['coi_internal_vs_external']['external_mean']:.2f}` (Δ = `{hr['coi_internal_vs_external']['diff']:+.2f}`, paired t = `{hr['coi_internal_vs_external']['paired_t']:.3f}`, **p = `{hr['coi_internal_vs_external']['paired_p']:.4f}`**, Wilcoxon p = `{hr['coi_internal_vs_external']['wilcoxon_p']:.4f}`)",
         "",
         "## 2. Judge Validation & Exp 1 Main Benchmark (`T = 0.4`, 30Q)",
         f"- **Cross-Judge (552 unique)**: r = `{jv['cross_judge_552_unique']['pearson_r']:.4f}`, rho = `{jv['cross_judge_552_unique']['spearman_rho']:.4f}`, MAE = `{jv['cross_judge_552_unique']['mae']:.2f}`",

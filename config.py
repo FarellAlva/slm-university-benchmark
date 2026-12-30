@@ -25,7 +25,7 @@ DATA_DIR      = os.path.join(BASE_DIR, "data")
 CHROMA_DIR    = os.path.join(BASE_DIR, "chroma_db")
 
 OLLAMA_BASE_URL     = os.environ.get("OLLAMA_BASE_URL", "http://localhost:11434")
-DEFAULT_MODEL       = os.environ.get("DEFAULT_MODEL", "gemma4:31b-cloud")
+DEFAULT_MODEL       = os.environ.get("DEFAULT_MODEL", "gemma2:2b")
 OLLAMA_API_URL      = f"{OLLAMA_BASE_URL}/v1/chat/completions"
 OLLAMA_CHAT_API_URL = f"{OLLAMA_BASE_URL}/api/chat"
 MAX_INPUT_CHARS     = int(os.environ.get("MAX_INPUT_CHARS", 1000))

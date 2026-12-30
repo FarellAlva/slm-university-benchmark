@@ -4,8 +4,8 @@
 
 ## 1. Multi-Rater Human Reliability & COI Audit (`N = 90` Run-1 items)
 - **3-Rater `ICC(2,1)`** = `0.9816` | **`ICC(2,k)`** = `0.9938` | **Krippendorff's α** = `0.9815`
-- **External-Only (`Dheovan` BINUS vs `David` Gunadarma)**: `ICC(2,1)` = `0.9879`, `ICC(2,2)` = `0.9939`
-- **COI Audit (`Wahyu` Internal vs External Mean)**: `65.03` vs `68.68` (Δ = `-3.65`, paired t = `-6.151`, **p = `0.0000`**, Wilcoxon p = `0.0000`)
+- **External-Only (Rater 2 BINUS vs Rater 3 Gunadarma)**: `ICC(2,1)` = `0.9879`, `ICC(2,2)` = `0.9939`
+- **Affiliation Audit (`Rater 1` Internal vs External Mean)**: `65.03` vs `68.68` (Δ = `-3.65`, paired t = `-6.151`, **p = `0.0000`**, Wilcoxon p = `0.0000`)
 
 ## 2. Judge Validation & Exp 1 Main Benchmark (`T = 0.4`, 30Q)
 - **Cross-Judge (552 unique)**: r = `0.9841`, rho = `0.9808`, MAE = `3.72`

@@ -26,21 +26,21 @@
     "external_only_icc_2_1": 0.9879,
     "external_only_icc_2_2": 0.9939,
     "pairwise": {
-      "Wahyu vs Dheovan": {
+      "Rater 1 vs Rater 2": {
         "pearson_r": 0.9869,
         "spearman_rho": 0.9864,
         "weighted_kappa": 0.9828,
         "mae": 4.19,
         "mean_diff": -2.91
       },
-      "Wahyu vs David": {
+      "Rater 1 vs Rater 3": {
         "pearson_r": 0.982,
         "spearman_rho": 0.9771,
         "weighted_kappa": 0.9723,
         "mae": 5.35,
         "mean_diff": -4.4
       },
-      "Dheovan vs David": {
+      "Rater 2 vs Rater 3": {
         "pearson_r": 0.9897,
         "spearman_rho": 0.9829,
         "weighted_kappa": 0.9859,
@@ -49,7 +49,6 @@
       }
     },
     "coi_internal_vs_external": {
-      "wahyu_mean": 65.03,
       "external_mean": 68.68,
       "diff": -3.65,
       "paired_t": -6.151,
@@ -78,7 +77,8 @@
         }
       },
       "model_interaction_anova_F": 0.1069,
-      "model_interaction_anova_p": 0.8988
+      "model_interaction_anova_p": 0.8988,
+      "rater1_internal_mean": 65.03
     }
   },
   "judge_validation": {

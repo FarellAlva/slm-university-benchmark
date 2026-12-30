@@ -2,7 +2,7 @@
 
 Code, 30-question evaluation benchmark, Ollama GGUF digests and configuration, raw model outputs (**780** scored cells across five controlled experiments plus **36** pilot CUDA concurrency calls), anonymized three-rater blind human scores, blind dual-LLM judge packets and score logs, dedicated 4 GiB RTX 3050 CUDA VRAM/latency traces, and deterministic statistical and plotting scripts accompanying the paper:
 
-> **Performance Comparison of Small Language Models as University Information Service Assistants**  
+> **Performance Comparison of Small Language Models as University Information Service Assistants: A Case Study at an Indonesian University**  
 > Farell Alvaro Theriono\*, Handri Santoso, Erick Dazki  
 > Department of Informatics Program, Universitas Pradita, Tangerang, Indonesia
 
@@ -35,7 +35,7 @@ This repository archives an on-premise Indonesian Retrieval-Augmented Generation
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
 | **`gemma2:2b`** (`2.6B`, `Q4_0` / `Q4_K_M`) | **83.81** | **84.58** *(Faith 91.8)* | **85.06** | **84.03** | 46.76 *(RAG +38.30)* | 2.84 s / 2.58 s / 5.41 s | `2,125–2,201 MiB` (`2.08–2.15 GiB`) | 40.0% (`12/30`) |
 | **`qwen3:1.7b`** (`2.0B tot.`, `Q4_K_M`, `think=false`) | 78.13 *(NS p=0.362)* | 79.26 *(Faith 81.1)* | 81.16 | 81.16 *(native)* | 42.55 *(RAG +38.61)* | **2.46 s** / **2.27 s** / **4.96 s** | `1,721 MiB` (`1.68 GiB`) | **50.0%** (`15/30`) |
-| **`llama3.2:1b`** (`1.2B`, `Q8_0` / `Q4_K_M`) | 40.44 | 49.44 *(Faith 54.0)* | 56.58 | 54.93 *(1×4K loop)* | 39.59 *(RAG +16.99)* | 3.60 s / 3.08 s / 6.72 s | `1,529 / 1,041 MiB` (`1.49 / 1.02 GiB`) | **50.0%** (`15/30`) |
+| **`llama3.2:1b`** (`1.2B`, `Q8_0` / `Q4_K_M`) | 40.44 | 49.44 *(Faith 54.0)* | 56.58 | 54.93 *(1×4K loop)* | 39.59 *(RAG +16.99)* | 3.60 s / 3.08 s / 6.94 s | `1,529 / 1,041 MiB` (`1.49 / 1.02 GiB`) | **50.0%** (`15/30`) |
 | **`gemini-3.5-flash-lite`** (Cloud API, Exp 5) | — | — | **90.68** *(p_W ≤ 0.024)* | — | — | 3.90 s / 2.33 s / 9.96 s | Hosted Cloud | 26.7% (`8/30`) |
 
 - **Pareto Trade-Off (`gemma2:2b` vs. `qwen3:1.7b`)**: Overall paired tests across 30 questions are non-significant (`p_t = 0.362` human, `p_t = 0.189` judge; REML MixedLM marginal `p = 0.060–0.090`). `gemma2:2b` offers stronger context faithfulness (`91.8` vs. `81.1`) and held-out colloquial robustness (`82.5` vs. `42.8`), whereas `qwen3:1.7b` delivers lower mean CUDA E2E latency (`2.46 s` vs. `2.84 s`, `p = 0.013`), lower VRAM (`1.68` vs. `2.08 GiB`), and higher arithmetic accuracy (`69.9` vs. `50.7`).

@@ -62,9 +62,9 @@ def fig1_exp1_quality():
     ex = STATS["all_5_experiments_summary"]
 
     evals = [
-        ("Rater 1 (Internal)", [hm[m]["wahyu_30q"] for m in models], "#1D4ED8"),
-        ("Rater 2 (BINUS)", [hm[m]["dheovan_30q"] for m in models], "#3B82F6"),
-        ("Rater 3 (Gunadarma)", [hm[m]["david_30q"] for m in models], "#93C5FD"),
+        ("Rater 1 (Internal)", [hm[m]["rater1_30q"] for m in models], "#1D4ED8"),
+        ("Rater 2 (BINUS)", [hm[m]["rater2_30q"] for m in models], "#3B82F6"),
+        ("Rater 3 (Gunadarma)", [hm[m]["rater3_30q"] for m in models], "#93C5FD"),
         ("Judge 1 (Claude)", [ex[f"Exp1_Main_T04__{m}"]["claude_mean"] for m in models], "#0F766E"),
         ("Judge 2 (Neon)", [ex[f"Exp1_Main_T04__{m}"]["neon_mean"] for m in models], "#14B8A6"),
     ]
