@@ -1254,17 +1254,23 @@
       "gemma2:2b": {
         "human_3rater": 91.61,
         "dual_judge_t04": 90.93,
-        "faithfulness_t04": 98.92
+        "faithfulness_t04": 98.92,
+        "dual_judge_t00": 89.14,
+        "faithfulness_t00": 98.17
       },
       "qwen3:1.7b": {
         "human_3rater": 84.52,
         "dual_judge_t04": 87.55,
-        "faithfulness_t04": 91.07
+        "faithfulness_t04": 91.07,
+        "dual_judge_t00": 89.28,
+        "faithfulness_t00": 91.97
       },
       "llama3.2:1b": {
         "human_3rater": 41.05,
         "dual_judge_t04": 60.6,
-        "faithfulness_t04": 68.92
+        "faithfulness_t04": 68.92,
+        "dual_judge_t00": 63.98,
+        "faithfulness_t00": 75.57
       },
       "gemini-3.5-flash-lite": {
         "dual_judge_t00": 98.64,
@@ -1276,17 +1282,23 @@
       "gemma2:2b": {
         "human_3rater": 94.53,
         "dual_judge_t04": 95.38,
-        "faithfulness_t04": 100.0
+        "faithfulness_t04": 100.0,
+        "dual_judge_t00": 95.4,
+        "faithfulness_t00": 100.0
       },
       "qwen3:1.7b": {
         "human_3rater": 95.45,
         "dual_judge_t04": 95.92,
-        "faithfulness_t04": 100.0
+        "faithfulness_t04": 100.0,
+        "dual_judge_t00": 95.2,
+        "faithfulness_t00": 100.0
       },
       "llama3.2:1b": {
         "human_3rater": 61.82,
         "dual_judge_t04": 60.52,
-        "faithfulness_t04": 55.42
+        "faithfulness_t04": 55.42,
+        "dual_judge_t00": 79.7,
+        "faithfulness_t00": 95.0
       },
       "gemini-3.5-flash-lite": {
         "dual_judge_t00": 98.39,
@@ -1298,17 +1310,23 @@
       "gemma2:2b": {
         "human_3rater": 83.62,
         "dual_judge_t04": 84.47,
-        "faithfulness_t04": 92.79
+        "faithfulness_t04": 92.79,
+        "dual_judge_t00": 84.13,
+        "faithfulness_t00": 92.67
       },
       "qwen3:1.7b": {
         "human_3rater": 71.92,
         "dual_judge_t04": 69.97,
-        "faithfulness_t04": 63.62
+        "faithfulness_t04": 63.62,
+        "dual_judge_t00": 71.87,
+        "faithfulness_t00": 68.58
       },
       "llama3.2:1b": {
         "human_3rater": 52.26,
         "dual_judge_t04": 47.94,
-        "faithfulness_t04": 45.62
+        "faithfulness_t04": 45.62,
+        "dual_judge_t00": 53.65,
+        "faithfulness_t00": 46.04
       },
       "gemini-3.5-flash-lite": {
         "dual_judge_t00": 76.0,
@@ -1320,17 +1338,23 @@
       "gemma2:2b": {
         "human_3rater": 50.68,
         "dual_judge_t04": 52.63,
-        "faithfulness_t04": 65.17
+        "faithfulness_t04": 65.17,
+        "dual_judge_t00": 58.0,
+        "faithfulness_t00": 68.67
       },
       "qwen3:1.7b": {
         "human_3rater": 69.87,
         "dual_judge_t04": 65.87,
-        "faithfulness_t04": 70.17
+        "faithfulness_t04": 70.17,
+        "dual_judge_t00": 67.86,
+        "faithfulness_t00": 79.0
       },
       "llama3.2:1b": {
         "human_3rater": 18.74,
         "dual_judge_t04": 27.48,
-        "faithfulness_t04": 37.33
+        "faithfulness_t04": 37.33,
+        "dual_judge_t00": 44.6,
+        "faithfulness_t00": 48.9
       },
       "gemini-3.5-flash-lite": {
         "dual_judge_t00": 83.75,
@@ -1342,17 +1366,23 @@
       "gemma2:2b": {
         "human_3rater": 82.5,
         "dual_judge_t04": 86.2,
-        "faithfulness_t04": 92.08
+        "faithfulness_t04": 92.08,
+        "dual_judge_t00": 86.81,
+        "faithfulness_t00": 89.58
       },
       "qwen3:1.7b": {
         "human_3rater": 42.83,
         "dual_judge_t04": 50.95,
-        "faithfulness_t04": 54.0
+        "faithfulness_t04": 54.0,
+        "dual_judge_t00": 56.87,
+        "faithfulness_t00": 57.62
       },
       "llama3.2:1b": {
         "human_3rater": 41.29,
         "dual_judge_t04": 34.65,
-        "faithfulness_t04": 41.04
+        "faithfulness_t04": 41.04,
+        "dual_judge_t00": 51.87,
+        "faithfulness_t00": 57.92
       },
       "gemini-3.5-flash-lite": {
         "dual_judge_t00": 79.56,
@@ -1364,17 +1394,23 @@
       "gemma2:2b": {
         "human_3rater": 98.29,
         "dual_judge_t04": 98.31,
-        "faithfulness_t04": 99.83
+        "faithfulness_t04": 99.83,
+        "dual_judge_t00": 99.16,
+        "faithfulness_t00": 100.0
       },
       "qwen3:1.7b": {
         "human_3rater": 99.93,
         "dual_judge_t04": 99.48,
-        "faithfulness_t04": 100.0
+        "faithfulness_t04": 100.0,
+        "dual_judge_t00": 99.46,
+        "faithfulness_t00": 100.0
       },
       "llama3.2:1b": {
         "human_3rater": 42.23,
         "dual_judge_t04": 57.71,
-        "faithfulness_t04": 57.43
+        "faithfulness_t04": 57.43,
+        "dual_judge_t00": 50.65,
+        "faithfulness_t00": 44.5
       },
       "gemini-3.5-flash-lite": {
         "dual_judge_t00": 99.25,

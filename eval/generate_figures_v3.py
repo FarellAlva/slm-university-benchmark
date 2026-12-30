@@ -35,7 +35,7 @@ CLAUDE = {r["judge_id"]: r for r in [json.loads(l) for l in (V3_DIR / "llm_as_a_
 NEON = {r["judge_id"]: r for r in [json.loads(l) for l in (V3_DIR / "llm_as_a_judged" / "neon" / "scores_judge_neon_full_552.jsonl").read_text(encoding="utf-8").splitlines() if l.strip()]}
 
 plt.rcParams.update({
-    "font.family": "DejaVu Sans",
+    "font.family": "Arial",
     "font.size": 10,
     "axes.titlesize": 11.5,
     "axes.titleweight": "bold",
@@ -186,43 +186,67 @@ def fig2_five_experiments():
 def fig3_category_heatmap():
     cat = STATS["category_breakdown_30q"]
     cats = list(cat.keys())
-    cols = [
-        "gemma2:2b\n(3-Human)", "qwen3:1.7b\n(3-Human)", "llama3.2:1b\n(3-Human)",
-        "gemma2:2b\n(Faithfulness)", "qwen3:1.7b\n(Faithfulness)", "llama3.2:1b\n(Faithfulness)",
-        "Gemini 3.5\nFlash-Lite",
-    ]
-    mat = np.zeros((len(cats), len(cols)))
-    for i, c in enumerate(cats):
-        mat[i, 0] = cat[c]["gemma2:2b"]["human_3rater"]
-        mat[i, 1] = cat[c]["qwen3:1.7b"]["human_3rater"]
-        mat[i, 2] = cat[c]["llama3.2:1b"]["human_3rater"]
-        mat[i, 3] = cat[c]["gemma2:2b"]["faithfulness_t04"]
-        mat[i, 4] = cat[c]["qwen3:1.7b"]["faithfulness_t04"]
-        mat[i, 5] = cat[c]["llama3.2:1b"]["faithfulness_t04"]
-        mat[i, 6] = cat[c]["gemini-3.5-flash-lite"]["dual_judge_t00"]
-
-    fig, ax = plt.subplots(figsize=(10.5, 4.8))
-    im = ax.imshow(mat, cmap="RdYlGn", vmin=0, vmax=100, aspect="auto")
-    ax.set_xticks(np.arange(len(cols)))
-    ax.set_xticklabels(cols, fontsize=9)
     ylabels = [f"{c} (n={cat[c]['n_questions']})" for c in cats]
-    ax.set_yticks(np.arange(len(cats)))
-    ax.set_yticklabels(ylabels, fontsize=9.5)
-    ax.grid(False)
 
+    # Panel (a): Local SLMs only — 3-Human Consensus & RAG Faithfulness (Exp 1, T = 0.4)
+    cols_a = [
+        "gemma2:2b\n(3-Human)", "qwen3:1.7b\n(3-Human)", "llama3.2:1b\n(3-Human)",
+        "gemma2:2b\n(Faith.)", "qwen3:1.7b\n(Faith.)", "llama3.2:1b\n(Faith.)",
+    ]
+    mat_a = np.zeros((len(cats), len(cols_a)))
+    for i, c in enumerate(cats):
+        mat_a[i, 0] = cat[c]["gemma2:2b"]["human_3rater"]
+        mat_a[i, 1] = cat[c]["qwen3:1.7b"]["human_3rater"]
+        mat_a[i, 2] = cat[c]["llama3.2:1b"]["human_3rater"]
+        mat_a[i, 3] = cat[c]["gemma2:2b"]["faithfulness_t04"]
+        mat_a[i, 4] = cat[c]["qwen3:1.7b"]["faithfulness_t04"]
+        mat_a[i, 5] = cat[c]["llama3.2:1b"]["faithfulness_t04"]
+
+    # Panel (b): Apples-to-Apples Dual-Judge (T = 0.0: Exp 2 Local SLMs vs. Exp 5 Cloud API)
+    cols_b = [
+        "gemma2:2b\n(Dual T=0.0)", "qwen3:1.7b\n(Dual T=0.0)",
+        "llama3.2:1b\n(Dual T=0.0)", "Gemini 3.5\nFlash-Lite\n(Dual T=0.0)",
+    ]
+    mat_b = np.zeros((len(cats), len(cols_b)))
+    for i, c in enumerate(cats):
+        mat_b[i, 0] = cat[c]["gemma2:2b"]["dual_judge_t00"]
+        mat_b[i, 1] = cat[c]["qwen3:1.7b"]["dual_judge_t00"]
+        mat_b[i, 2] = cat[c]["llama3.2:1b"]["dual_judge_t00"]
+        mat_b[i, 3] = cat[c]["gemini-3.5-flash-lite"]["dual_judge_t00"]
+
+    fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(13.2, 4.9), gridspec_kw={"width_ratios": [1.35, 1.0]}, sharey=True)
+
+    im1 = ax1.imshow(mat_a, cmap="RdYlGn", vmin=0, vmax=100, aspect="auto")
+    ax1.set_xticks(np.arange(len(cols_a)))
+    ax1.set_xticklabels(cols_a, fontsize=8.5)
+    ax1.set_yticks(np.arange(len(cats)))
+    ax1.set_yticklabels(ylabels, fontsize=9.2)
+    ax1.grid(False)
     for i in range(len(cats)):
-        for j in range(len(cols)):
-            val = mat[i, j]
+        for j in range(len(cols_a)):
+            val = mat_a[i, j]
             txt_col = "white" if (val < 35 or val > 85) else "black"
-            ax.text(j, i, f"{val:.1f}", ha="center", va="center", color=txt_col, fontsize=9.5, fontweight="bold")
+            ax1.text(j, i, f"{val:.1f}", ha="center", va="center", color=txt_col, fontsize=9.0, fontweight="bold")
+    ax1.axvline(2.5, color="white", linewidth=2.5)
+    ax1.set_title("(a) Local SLMs: 3-Human Consensus & Faithfulness (Exp 1, T=0.4)", fontsize=10.5, fontweight="bold")
 
-    ax.axvline(2.5, color="white", linewidth=2.5)
-    ax.axvline(5.5, color="white", linewidth=2.5)
-    cbar = fig.colorbar(im, ax=ax, fraction=0.03, pad=0.02)
+    im2 = ax2.imshow(mat_b, cmap="RdYlGn", vmin=0, vmax=100, aspect="auto")
+    ax2.set_xticks(np.arange(len(cols_b)))
+    ax2.set_xticklabels(cols_b, fontsize=8.5)
+    ax2.grid(False)
+    for i in range(len(cats)):
+        for j in range(len(cols_b)):
+            val = mat_b[i, j]
+            txt_col = "white" if (val < 35 or val > 85) else "black"
+            ax2.text(j, i, f"{val:.1f}", ha="center", va="center", color=txt_col, fontsize=9.0, fontweight="bold")
+    ax2.axvline(2.5, color="white", linewidth=2.5)
+    ax2.set_title("(b) Local SLMs vs. Cloud API: Dual-Judge Only (T=0.0, Exp 2 vs. Exp 5)", fontsize=10.5, fontweight="bold")
+
+    fig.subplots_adjust(left=0.17, right=0.89, wspace=0.07, top=0.89, bottom=0.16)
+    cbar_ax = fig.add_axes([0.91, 0.16, 0.016, 0.73])
+    cbar = fig.colorbar(im2, cax=cbar_ax)
     cbar.set_label("Score (0–100)")
-    ax.set_title("Per-Category Quality (3-Human Consensus), RAG Faithfulness, and Cloud API Reference (30 Questions)")
 
-    fig.tight_layout()
     fig.savefig(FIG_DIR / "fig3_category_heatmap_30q.png", dpi=300, bbox_inches="tight")
     plt.close(fig)
 

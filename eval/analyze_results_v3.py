@@ -756,16 +756,20 @@ def main():
         "Direct Factual", "Moderate Cross-Ref", "Multi-Doc Synthesis",
         "Arithmetic / Numerical", "Colloquial / Ambiguous", "Unanswerable (Refusal)",
     ]
+    df_e2_all = df[df["experiment"] == "Exp2_Temp_T00"]
     cat_breakdown = {}
     for cg in cat_order:
         cat_breakdown[cg] = {"n_questions": int(df_e1_r1[df_e1_r1["complexity_group"] == cg]["question_id"].nunique())}
         for m in MODEL_ORDER:
             sub_h = df_e1_r1[(df_e1_r1["complexity_group"] == cg) & (df_e1_r1["model"] == m)]
             sub_j = df_e1[(df_e1["complexity_group"] == cg) & (df_e1["model"] == m)]
+            sub_j0 = df_e2_all[(df_e2_all["complexity_group"] == cg) & (df_e2_all["model"] == m)]
             cat_breakdown[cg][m] = {
                 "human_3rater": round(float(sub_h["human_3rater"].mean()), 2),
                 "dual_judge_t04": round(float(sub_j["dual_score"].mean()), 2),
                 "faithfulness_t04": round(float(sub_j["dual_faith"].mean()), 2),
+                "dual_judge_t00": round(float(sub_j0["dual_score"].mean()), 2),
+                "faithfulness_t00": round(float(sub_j0["dual_faith"].mean()), 2),
             }
         sub_api = df_e5[df_e5["complexity_group"] == cg]
         cat_breakdown[cg]["gemini-3.5-flash-lite"] = {
